@@ -189,29 +189,30 @@ rendering. The Hebrew was checked against the scan line by line; spelling and ab
     return len(units)
 
 
+def toc_html():
+    """The contents, in the shared layout (openseforim-site/tools/toc.py): one line per translated part."""
+    sys.path.insert(0, str(ROOT.parent / "openseforim-site" / "tools"))
+    import toc
+    items = [{"href": f"part-{k:02d}.html", "n": k, "title": e(PARTS[k][0])} for k in sorted(PARTS)]
+    return toc.render([{"title": None, "sections": [{"label": "", "items": items}]}],
+                      note=f"{C.REST}: not yet translated.")
+
+
 def index_page(counts):
-    rows = "\n".join(f'<tr class="done"><td><a href="part-{k:02d}.html">{k}</a></td><td><a href="part-{k:02d}.html">{e(PARTS[k][0])}</a>: '
-                     f'{e(PARTS[k][1])}</td><td>{", ".join(page_label(s) for s in PARTS[k][2])}</td><td>{counts[k]} units</td></tr>'
-                     for k in sorted(PARTS))
-    bg = ('<p><b><a href="background.html">Background for the reader</a></b>: ' + C.BACKGROUND_BLURB + "</p>"
+    bg = ('<p class="about-link"><a href="background.html">About the book →</a></p>'
           if (ROOT / "BACKGROUND.md").exists() else "")
-    page = HEAD.format(title=f"{C.SHORT}: Hebrew and English") + f"""<header>
+    page = HEAD.format(title=f"{C.SHORT}: Hebrew and English") + f"""<header class="home">
 <h1>{C.TITLE_HTML}</h1>
 <p class="sub">{C.SUBTITLE} · <span lang="he" dir="rtl">{C.TITLE_HE}</span></p>
-<p class="meta">{C.ABOUT}</p>
 </header>
 <article>
-<h2>Parts</h2>
-<div class="tablewrap">
-<table>
-<tr><th>Part</th><th>Contents</th><th>Pages</th><th>Status</th></tr>
-{rows}
-<tr><td>{max(PARTS) + 1}–</td><td>{C.REST}</td><td></td><td>OCR only, not checked or translated</td></tr>
-</table>
-</div>
-<a class="cta" href="part-01.html">Read part 1, side by side →</a>
 {bg}
+{toc_html()}
+
+<details class="os-edition"><summary>About this book and edition: the author, the Hebrew text, the method, other translations</summary>
+<p>{C.ABOUT}</p>
 {C.INDEX_BODY}
+</details>
 </article>
 </body>
 </html>
