@@ -14,8 +14,20 @@ REST = "The introduction to the Mishnah: the Oral Law, the tannaim, the redactio
 PAGES_DIR = "data/pages"
 
 
+# The HathiTrust viewer has 382 scans, the PDF 375 pages, so the offset between file pNNN and viewer seq changes.
+# Checked by the owner in the viewer (04-Dec-2026): seq 25 = p. 5, seq 50 = p. 28, seq 75 = p. 51, seq 100 = p. 76,
+# seq 178 = p. 154 (printed page = file number - 21). So up to p. 5 seq = file - 1; from p. 51 to p. 154 seq = file + 3;
+# HathiTrust has 2 extra scans between pp. 5 and 28 and 2 between pp. 28 and 51 (places not known). Where the seq is not
+# known, the link opens the book, not a wrong page. Add a checked range here to make more links exact.
+SEQ_RANGES = [(1, 26, -1), (72, 175, 3)]  # (first file, last file, seq - file)
+
+
 def scan_url(stem):
-    return f"https://babel.hathitrust.org/cgi/pt?id=hvd.hwmg1g&seq={int(stem[1:]) - 1}"
+    n = int(stem[1:])
+    for a, b, off in SEQ_RANGES:
+        if a <= n <= b:
+            return f"https://babel.hathitrust.org/cgi/pt?id=hvd.hwmg1g&seq={n + off}"
+    return "https://babel.hathitrust.org/cgi/pt?id=hvd.hwmg1g"
 
 
 PARTS = {

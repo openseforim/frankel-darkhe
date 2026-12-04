@@ -19,9 +19,7 @@ paragraph by paragraph, and the scripts that build the reader.
 ## Sources
 
 - **Base text:** the first edition, Leipzig 1859, Harvard copy at HathiTrust
-  ([hvd.hwmg1g](https://babel.hathitrust.org/cgi/pt?id=hvd.hwmg1g), public domain). Page files `pNNN` are the pages of
-  the HathiTrust PDF; its first page is HathiTrust's notice, so file `pNNN` is image `seq=NNN-1` in the viewer
-  (checked in the viewer, 24-Nov-2026). The supplement, *Tosafot u-mafteaḥ* (Leipzig 1867), is not included yet.
+  ([hvd.hwmg1g](https://babel.hathitrust.org/cgi/pt?id=hvd.hwmg1g), public domain). Page files `pNNN` are the pages of the HathiTrust PDF (375 pages; printed page = file number − 21). The viewer has 382 scans, so its seq is not a fixed offset: checked 04-Dec-2026, seq = file − 1 up to p. 5 and file + 3 for pp. 51–154; elsewhere the scan link opens the book (`SEQ_RANGES` in `scripts/config.py`). The supplement, *Tosafot u-mafteaḥ* (Leipzig 1867), is not included yet.
 - **Translations that exist:** none in English; studies only (for example D. Mackler, *Jewish Studies Quarterly* 28, 2021).
 
 ## Method
