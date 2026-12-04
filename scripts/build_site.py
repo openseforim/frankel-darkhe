@@ -67,7 +67,7 @@ def parse_pages(stems):
     """Units (('h'|'p', text)) and footnotes ((page stem, number, text)) of a run of checked pages."""
     units, notes, para = [], [], []
     # a call: a number and ')' right after a word; not a page reference "(ד' 21)", "צד 21)", "דף 21)"
-    call = re.compile(r"(?<=[א-ת׳״'\"“”„),?])(?<!ד')(?<!צד)(?<!דף)\s?(\d{1,2})\)")
+    call = re.compile(r"(?<=[א-ת׳״'\"“”„),?!])(?<!ד')(?<!צד)(?<!דף)\s?(\d{1,2})\)")
     nonlocal_seq = [0]  # the print numbers notes per page; the reader numbers them through the part
     cur = None  # a note may run on into the next page's footnote block
     CALLS.clear()

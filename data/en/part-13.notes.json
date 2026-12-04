@@ -1,0 +1,42 @@
+{
+ "1": {
+  "he": "דסנהדרין ד' ד' ע\"ב",
+  "note": "the folio number ד' is printed twice; the passage is Sanhedrin 4b."
+ },
+ "2": {
+  "he": "וכן שבת מ\"א",
+  "note": "as printed (Shabbat 41). The saying stands in Mishnah Shabbat 9:1 (פ\"ט מ\"א) and Bavli Shabbat 82b; perhaps פ\"ט fell out."
+ },
+ "3": {
+  "he": "לקנה ולאספתי",
+  "note": "Printed so; the Tosefta on disk (Oholot 14:4) reads לקנח ולא לצבתו. Rendered only the first word; the second is unclear."
+ },
+ "4": {
+  "he": "ת\"כ פ' תזריע פרק ה' פ\"ד",
+  "note": "Two chapter numbers as printed (chapter 5 and ch. 4); kept as printed."
+ },
+ "5": {
+  "he": "ב\"מ ד' ד' ע\"ב",
+  "note": "Printed with ד' twice, probably a doubling; the baraita is in Bava Metzia 4b. Kept as printed."
+ },
+ "6": {
+  "he": "אוכלין אותה זיפה",
+  "note": "זיפה is printed so (checked on the scan) but makes no sense here; Yoma 75b reads דברי רבי עקיבא there. Probably a misprint; left untranslated."
+ },
+ "7": {
+  "he": "ירושלמי נזיר פ\"ג הל' ז'",
+  "note": "In the Yerushalmi on disk R. Akiva's \"beginning of my service before the sages\" is at Nazir 7:1; kept as printed."
+ },
+ "8": {
+  "he": "ערכין ט\"ז ... לפני ר\"ג",
+  "note": "In the Bavli text on disk (Arakhin 16b) the complaint is made before \"Rabban Shimon beRabbi\", not Rabban Gamaliel; kept as Frankel gives it."
+ },
+ "9": {
+  "he": "שאין טומאת ידים כמקדש",
+  "note": "The print reads כמקדש (\"as in the Temple\"); the Bavli (Pesachim 19a) reads במקדש. Probably a כ/ב print confusion; translated by the Bavli wording."
+ },
+ "10": {
+  "he": "אותו ואת הורתו",
+  "note": "printed הורתו; the sense requires תורתו (His Torah)."
+ }
+}

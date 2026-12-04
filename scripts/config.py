@@ -52,6 +52,26 @@ PARTS.update({
         "Akavia ben Mahalalel, Rabban Gamaliel the Elder, R. Ḥanina the deputy high priest, the court of the priests, "
         "Admon, Ḥanan and Naḥum the Mede, Rabban Simeon ben Gamaliel, Rabban Yoḥanan ben Zakkai",
         _pages(77, 88) + ["p089-1"]),
+    8: ("The second generation: from Rabban Gamaliel to R. Eliezer ben Jacob",
+        "The sages of the second generation and the state of study after the destruction; Rabban Gamaliel, R. Ẓadok, "
+        "R. Papias, R. Dosa ben Harkinas, R. Eliezer ben Jacob",
+        ["p089+1"] + _pages(90, 95) + ["p096-1"]),
+    9: ("R. Eliezer ben Hyrcanus",
+        "His teachers and his way of study, his halakhot, his disputes, his strength in the a fortiori argument",
+        ["p096+1"] + _pages(97, 103) + ["p104-1"]),
+    10: ("R. Joshua ben Ḥananiah",
+         "His halakhot by order, his character, his opponents, the ban of R. Eliezer and the deposition of Rabban Gamaliel",
+         ["p104+1"] + _pages(105, 110) + ["p111-1"]),
+    11: ("The second generation: from R. Yose the Priest to R. Eliezer bar Ẓadok",
+         "R. Yose the Priest, R. Simeon ben Nethanel, R. Eleazar ben Arakh, R. Eleazar ben Azariah, R. Judah ben "
+         "Betera, R. Eliezer bar Ẓadok",
+         ["p111+1"] + _pages(112, 121) + ["p122-1"]),
+    12: ("The third generation: R. Tarfon and R. Ishmael",
+         "The sages of the third generation; R. Tarfon; R. Ishmael and his way of expounding",
+         ["p122+1"] + _pages(123, 131) + ["p132-1"]),
+    13: ("R. Akiva",
+         "His way of expounding Scripture, the order of his study, his halakhot, his life and death",
+         ["p132+1"] + _pages(133, 143) + ["p144-1"]),
 })
 
 ABOUT = """Zacharias Frankel (1801–1875), chief rabbi of Dresden and from 1854 the first head of the Jewish Theological
