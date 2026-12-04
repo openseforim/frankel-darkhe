@@ -1,0 +1,6 @@
+u2: H1=E1 | H2=E2 | H3=E3 | H4=E4 | H5=E5 | H6=E6 | H7=E7 | H8=E8
+u3: H1=E1 | H2=E2 | H3=E3 | H4=E4
+u4: H1=E1 | H2=E2 | H3=E3 | H4=E4 | H5=E5 | H6=E6 | H7=E7 | H8=E8 | H9=E9 | H10=E10 | H11=E11
+u5: H1=E1 | H2=E2 | H3=E3 | H4=E4 | H5=E5 | H6=E6
+u6: H1=E1 | H2=E2 | H3=E3 | H4=E4 | H5=E5 | H6=E6 | H7=E7
+u7: H1=E1 | H2=E2 | H3=E3 | H4=E4 | H5-7=E5 | H8=E6-12

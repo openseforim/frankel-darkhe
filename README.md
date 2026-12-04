@@ -33,6 +33,18 @@ paragraph by paragraph, and the scripts that build the reader.
 - **English:** close to the Hebrew; the rhymed prose of the preface is rendered for sense, with biblical phrases
   identified in [gray brackets]. The translation is by Claude (Anthropic), directed and reviewed by Ezra Brand.
 
+## Pipeline for a new part
+
+1. `py -3.13 -I scripts/f_units.py` (once): units of 5 pages in `data/work/`.
+2. One subagent per unit with `scripts/BRIEF.md`: `data/he/pNNN.txt` and `data/work/uNN.json`.
+3. Add the part to `PARTS` in `scripts/config.py` (a page `pNNN-1` / `pNNN+1` ends or begins the part at the page's
+   first heading); `py -3.13 -I scripts/f_assemble.py N`; `py -3.13 -I scripts/f_check_calls.py`.
+4. Sentence pairs: `py -3.13 -I scripts/seg_align.py dump N`, then one subagent per part with
+   `data/seg/AGENT_BRIEF.md` (align, check, apply, refine). Pieces are cut at full stops and spaced em dashes.
+   Any later change to a row's text drops its pairs until the row is aligned again (the build says so).
+5. `py -3.13 -I scripts/make_scans.py pNNN ...`, `py -3.13 -I scripts/build_site.py`, commit, push, then
+   `py -3.13 build.py --only frankel-darkhe` in `openseforim-site`.
+
 ## Files
 
 - `data/he/pNNN.txt`: checked Hebrew, one file per page (`@ N` printed page; `#` heading; blank line = paragraph break;
