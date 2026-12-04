@@ -154,8 +154,13 @@ def fmt_he(text, stem_for_calls):
     return re.sub(r"⟦(\d+)⟧", lambda m: f'<sup class="fn"><a href="#fn-{m.group(1)}">{m.group(1)}</a></sup>', out)
 
 
+def italics(text):
+    """*word* (as the agents write titles and transliterations) becomes <i>word</i>."""
+    return re.sub(r"\*([^*\n]+)\*", r"<i>\1</i>", text)
+
+
 def fmt_en(text):
-    text = e(text, quote=False)
+    text = italics(e(text, quote=False))
     text = re.sub(r"\[([^\]]+)\]", r'<span class="ref">[\1]</span>', text)
     text = re.sub(r"\{(\d{1,2})\}", r'<sup class="fn" id="fnref-\1"><a href="#fn-\1">\1</a></sup>', text)
     return re.sub(r"\s*⚠(\d+)", r' <a class="warn" href="#n\1" id="r\1" title="uncertain rendering">⚠\1</a>', text)
@@ -204,7 +209,7 @@ def part_page(num):
     if marks - set(warn):
         sys.exit(f"part {num}: notes missing for ⚠{sorted(marks - set(warn))}")
     warn_rows = "\n".join(f'<li id="n{k}"><a href="#r{k}">⚠{k}</a> <span lang="he" dir="rtl" class="he-inline">{e(v["he"])}</span>'
-                          f' — {e(v["note"], quote=False)}</li>' for k, v in warn.items())
+                          f' — {italics(e(v["note"], quote=False))}</li>' for k, v in warn.items())
     pages = ", ".join(page_label(s) for s in dict.fromkeys(split_spec(x)[0] for x in stems))
     page = HEAD.format(title=f"{e(title)} — {C.SHORT}") + f"""<header class="chapter">
 <nav class="crumb" aria-label="Parts"><span><a href="index.html">All parts</a> · Part {num}</span></nav>
