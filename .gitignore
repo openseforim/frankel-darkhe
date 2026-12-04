@@ -8,3 +8,4 @@ data/*.png
 logs/
 __pycache__/
 LOCAL_RUN_CANCELLED.txt
+data/work/u*/

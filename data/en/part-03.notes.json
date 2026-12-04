@@ -1,0 +1,38 @@
+{
+ "1": {
+  "he": "ועם מי מחכמי זמנם היו רוב עסקי המופלאים בהם",
+  "note": "The syntax of the clause is loose; rendered as: with which sages of their time the most distinguished among them mostly dealt."
+ },
+ "2": {
+  "he": "היתה תהנות של תנא פלוני",
+  "note": "Printed תהנות (ה is clear on the scan); read תחנות, 'station', the ה/ח confusion that Frankel warns of in the preface."
+ },
+ "3": {
+  "he": "והרב ר' יחיאל לוריא",
+  "note": "So printed. The author of *Seder ha-Dorot* is R. Jehiel Heilprin; 'Luria' looks like Frankel's slip."
+ },
+ "4": {
+  "he": "ר' שמעון פייזר",
+  "note": "Transliteration of the surname פייזר uncertain (Feiser / Peiser)."
+ },
+ "5": {
+  "he": "הגהת רי\"פ",
+  "note": "רי\"פ expanded as R. Isaiah Pick (Berlin), author of glosses on the Talmud; the expansion is the translator's."
+ },
+ "6": {
+  "he": "רמוני בראן",
+  "note": "Printed בראן (clear in the scan); the Mishnah (Kelim 17:5) reads רמוני באדן, the pomegranates of Baddan. Translated as Baddan."
+ },
+ "7": {
+  "he": "תקכ\"ז (ו') או תקמ\"ז (ו) שנים",
+  "note": "Printed with only the alternative units in parentheses, (ו') and (ו): read as 527 or 526, and 547 or 546, matching 407/406 + 120 and 427/426 + 120."
+ },
+ "8": {
+  "he": "ר' אלעזר בן פרת",
+  "note": "Printed פרת; read פדת (ר/ד), R. Eleazar ben Pedat."
+ },
+ "9": {
+  "he": "פרק כ\"ד ל\"ו",
+  "note": "Printed כ\"ד ל\"ו without a mark; perhaps chapter 24 and chapter 36, or chapter 24, folio 36, of de Rossi's *Imrei Binah*. Kept as printed."
+ }
+}

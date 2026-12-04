@@ -25,6 +25,35 @@ PARTS = {
         ["p018", "p019", "p020", "p021"]),
 }
 
+
+def _pages(a, b):
+    return [f"p{i:03d}" for i in range(a, b + 1)]
+
+
+# A page given as 'p043-1' is the page up to its first heading; 'p043+1' is the page from its first heading.
+PARTS.update({
+    2: ("Chapter One: The history of the Mishnah",
+        "From Ezra and the Scribes to the redaction of the Mishnah by Rabbi; the name and the sense of the word mishnah",
+        _pages(22, 42) + ["p043-1"]),
+    3: ("Chapter Two: The order of the Tannaim and the course of their study",
+        "The generations of the sages; how their teachings were handed down; errors of the copyists in the names",
+        ["p043+1"] + _pages(44, 49) + ["p050-1"]),
+    4: ("The early sages: from Simeon the Just to Hillel and Shammai",
+        "Simeon the Just, Antigonus of Sokho, the pairs, Yoḥanan the High Priest, Shemaiah and Avtalyon, Hillel and "
+        "Shammai, the first pious men and the first elders",
+        ["p050+1"] + _pages(51, 61) + ["p062-1"]),
+    5: ("The Court of the Hasmoneans and the makers of takkanot",
+        "The decrees of the Hasmonean court; the takkanot of the early generations as a whole",
+        ["p062+1"] + _pages(63, 65) + ["p066-1"]),
+    6: ("The sages of the halakhah, the first generation: Beit Shammai and Beit Hillel",
+        "The first generation; the disputes of Beit Shammai and Beit Hillel in three divisions",
+        ["p066+1"] + _pages(67, 76)),
+    7: ("The first generation: from Akavia ben Mahalalel to Rabban Yoḥanan ben Zakkai",
+        "Akavia ben Mahalalel, Rabban Gamaliel the Elder, R. Ḥanina the deputy high priest, the court of the priests, "
+        "Admon, Ḥanan and Naḥum the Mede, Rabban Simeon ben Gamaliel, Rabban Yoḥanan ben Zakkai",
+        _pages(77, 88) + ["p089-1"]),
+})
+
 ABOUT = """Zacharias Frankel (1801–1875), chief rabbi of Dresden and from 1854 the first head of the Jewish Theological
 Seminary at Breslau, published <i>Darkhe ha-Mishnah</i> (Leipzig 1859; Latin title <i>Hodegetica in Mischnam</i>) as the
 first critical history of the Mishnah and its sages. Its historical account of the Oral Law set off one of the great
