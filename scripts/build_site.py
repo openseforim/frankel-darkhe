@@ -10,6 +10,7 @@ Hebrew: checked pages data/he/pNNN.txt (page files of the scan PDF), line for li
   '---'      the footnote rule: the lines after it are the page's footnotes, each starting 'N)'
 English: data/en/part-NN.en.txt, one block per Hebrew unit, blank lines between; data/en/part-NN.fn.en.txt, one block
 per footnote ('N) ...'), in order; ⚠n uncertain, explained in part-NN.notes.json."""
+import hashlib
 import html
 import json
 import re
@@ -123,6 +124,21 @@ def parse_pages(stems):
     return units, notes
 
 
+def seg_hash(s):
+    return hashlib.sha1(s.encode("utf-8")).hexdigest()[:12]
+
+
+def seg_rows(num):
+    """Sentence alignment of a part (data/seg/part-NN.seg.json, made by scripts/seg_align.py); {} if none."""
+    f = ROOT / "data" / "seg" / f"part-{num:02d}.seg.json"
+    return json.loads(f.read_text(encoding="utf-8"))["rows"] if f.exists() else {}
+
+
+def seg_split(text, cs):
+    b = [0] + cs + [len(text)]
+    return [text[b[k]:b[k + 1]].strip() for k in range(len(b) - 1)]
+
+
 def page_label(stem):
     return PRINTED.get(stem) or str(int(stem[1:]))
 
@@ -157,6 +173,7 @@ def part_page(num):
         if not (DOCS / "scans" / f"{stem}.jpg").exists():
             sys.exit(f"part {num}: no page image docs/scans/{stem}.jpg; run scripts/make_scans.py")
     rows, cur = [], None
+    segs = seg_rows(num)
     for i, ((kind, h), x) in enumerate(zip(units, en), 1):
         cls = "row head" if kind == "h" else "row"
         starts = [m.group(1) for m in TOK.finditer(h)]
@@ -164,8 +181,19 @@ def part_page(num):
         cur = starts[-1] if starts else cur
         nums = [page_label(x) for x in pg]
         lab = f"row {i}, " + (f"p. {nums[0]}" if len(nums) == 1 else f"pp. {nums[0]}–{nums[-1]}")
+        sg = segs.get(f"u{i}")
+        if sg and (sg["he"] != seg_hash(h) or sg["en"] != seg_hash(x)):
+            print(f"part {num}: row u{i} changed since it was aligned; shown as one paragraph (run scripts/seg_align.py)")
+            sg = None
+        if sg:
+            hp, ep = seg_split(h, sg["he_cuts"]), seg_split(x, sg["en_cuts"])
+            he_html = " ".join(f'<span class="s" data-s="{k}">{fmt_he(s, None)}</span>' for k, s in enumerate(hp, 1))
+            en_html = " ".join(f'<span class="s" data-s="{k}">{fmt_en(s)}</span>' for k, s in enumerate(ep, 1))
+            cls += " segd"
+        else:
+            he_html, en_html = fmt_he(h, None), fmt_en(x)
         rows.append(f'<div class="{cls}" id="u{i}" data-label="{lab}"><a class="ln" href="#u{i}">{i}</a>'
-                    f'<p class="en">{fmt_en(x)}</p><p class="he" lang="he" dir="rtl">{fmt_he(h, None)}</p></div>')
+                    f'<p class="en">{en_html}</p><p class="he" lang="he" dir="rtl">{he_html}</p></div>')
     fnrows = []
     for (stem, n, h), x in zip(notes, fn_en):
         x = re.sub(r"^\d+\)\s*", "", x)
