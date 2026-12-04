@@ -13,7 +13,8 @@ paragraph by paragraph, and the scripts that build the reader.
 | Part | Pages | Status |
 |---|---|---|
 | 1. The author's preface | VII–X (files p018–p021) | 24-Nov-2026. Hebrew checked against the scan line by line; 12 rows translated; 1 uncertain rendering. |
-| 2– | the introduction to the Mishnah | OCR only (`data/he_raw/`), not checked or translated |
+| 2–18 | pp. 1–164 (files p022–p185): Chapters One and Two, the early sages, the first to fourth generations to the opening of R. Yose | 04-Dec-2026. Hebrew checked against the scan; translated by 33 subagents in 5-page units (`scripts/BRIEF.md`, `data/work/uNN.json`), assembled by `scripts/f_assemble.py`; uncertain readings and doubtful references marked ⚠ |
+| 19– | pp. 164–343 (files p185–p364) | OCR only (`data/he_raw/`); units 34–69 in `data/work/units.json`. Unit 34 must skip p187 and p188 lines 1–3 (unit 33 translated that paragraph); the R. Yose rows of unit 33 (from p185 line 31) go into the next part |
 
 ## Sources
 

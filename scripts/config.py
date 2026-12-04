@@ -72,6 +72,23 @@ PARTS.update({
     13: ("R. Akiva",
          "His way of expounding Scripture, the order of his study, his halakhot, his life and death",
          ["p132+1"] + _pages(133, 143) + ["p144-1"]),
+    14: ("The third generation: from R. Yoḥanan ben Nuri to R. Simeon Shezuri",
+         "R. Yoḥanan ben Nuri, R. Yose the Galilean, R. Eleazar ha-Moda'i, R. Ḥanina ben Antigonus, R. Simeon ben "
+         "Nanas, R. Judah ben Bava, R. Ḥanina ben Gamaliel, R. Mattia ben Ḥeresh, R. Yoḥanan ben Beroka, R. Simeon "
+         "Shezuri, and other sages of the generation",
+         ["p144+1"] + _pages(145, 154) + ["p155-1"]),
+    15: ("The first disciples of R. Akiva; \"at first\" and \"the first Mishnah\"",
+         "Ben Azzai, Ben Zoma, Simeon the Temanite; the halakhot introduced with \"at first\"; the first Mishnah",
+         ["p155+1"] + _pages(156, 163) + ["p164-1"]),
+    16: ("The fourth generation: the school of R. Ishmael and the later disciples of R. Akiva",
+         "The sages of the fourth generation; Tanna de-Vei R. Ishmael; the later disciples of R. Akiva",
+         ["p164+1"] + _pages(165, 174) + ["p175-1"]),
+    17: ("R. Meir",
+         "His teachers, his halakhot, his aggadah and ethics, his colleagues, the sources of his halakhot",
+         ["p175+1"] + _pages(176, 178) + ["p179-1"]),
+    18: ("R. Judah",
+         "His name and title, the Sifra, his ways of reasoning, the traditions he reports, his halakhot",
+         ["p179+1"] + _pages(180, 184) + ["p185-1"]),
 })
 
 ABOUT = """Zacharias Frankel (1801–1875), chief rabbi of Dresden and from 1854 the first head of the Jewish Theological
@@ -105,7 +122,7 @@ phrases identified in gray brackets.</li>
 WORK = {"schema": 1, "slug": "frankel-darkhe", "order": 37, "kind": "translation",
         "title": "Zacharias Frankel, *Darkhe ha-Mishnah*", "short_title": "*Darkhe ha-Mishnah*", "title_he": TITLE_HE,
         "author": "Zacharias Frankel (1801–1875)",
-        "status_label": "In progress · preface (pilot)",
+        "status_label": "In progress · preface and pp. 1–164 of 343",
         "start": "part-01.html", "start_label": "The author's preface",
         "summary": "The first critical history of the Mishnah and its sages, with an English translation paragraph by paragraph.",
         "base_edition": {"label": "Leipzig 1859; HathiTrust scan", "scan_url": "https://babel.hathitrust.org/cgi/pt?id=hvd.hwmg1g"},

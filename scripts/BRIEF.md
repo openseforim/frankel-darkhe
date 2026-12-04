@@ -19,7 +19,9 @@ ones named under "Output". Do not run git and do not use the network.
   horizontal strips with a small overlap (PIL): the body (large type) in about 5 strips of 8–9 lines at full width,
   the footnotes (small type) in strips of about 6 lines, enlarged 1.5× (LANCZOS). Save the crops in your unit folder
   and Read them, at most about 8 images per Read batch. Enlarge a single word further when you are in doubt. Make
-  only the crops you need (one set per page, no loops that write thousands of files).
+  only the crops you need (one set per page, no loops that write thousands of files). Earlier agents' crop
+  scripts ran in endless `while` loops and wrote 26,000–76,000 files: use `for` loops over fixed ranges only, and
+  count the files after the first page.
 - Style model: read `REPO\data\he\p019.txt`, the first two paragraphs of `REPO\data\en\part-01.en.txt`, and
   `C:\Users\ezrab\Ezra Brandt\Claude\judaica\weiss-dor-dor\data\work\u402.json` (a unit of a sister work, same format,
   same period of scholarship) before you start.
