@@ -1,0 +1,603 @@
+# Part 28: The versions of the Mishnah; variants in Berakhot
+# Write the alignment to part-28.align.txt (see scripts/seg_align.py)
+
+======== u2  (3 H, 4 E)
+H1: ברבות הימים כאשר קמו מלכים בפרס אשר הרעו לישראל והכבידו עליהם עול הגלות והלבבות נתמעטו, נתיעצו חכמי הדור להביא התורה שבע"פ על הספר ובחנו וחקרו ודרשו למצוא נוסחאות מיושרות של משנה כאשר יצאה מידי רבי ובית דינו, ולא שינו הנוסחאות ע"פ התירוצים וההגהות של האמוראים, והניחו אותן כאשר הן וכאשר יאות לכל מסדר ספרים קדמונים.
+H2: ופירושי האמוראים והגהותיהם סידרו אצל המשנה, ומקומות מעטים יוצאים מן הכלל אשר הוגהו במשנה ע"פ הגהת הש"ס וכאשר יבוא להלן.
+H3: ויש בידינו ג' נוסחאות: המשנה בתלמוד בבלי, המשנה בתלמוד ירושלמי, המשנה שבספרי משניות.
+
+E1: In the course of time, when kings arose in Persia who did evil to Israel and made the yoke of exile heavy upon them, and hearts grew fewer, the sages of the generation took counsel to bring the Oral Torah into a book; and they tested and examined and searched to find correct versions of the Mishnah as it had come forth from Rabbi and his court.
+E2: They did not change the versions according to the answers and emendations of the Amoraim, but left them as they were, as befits every arranger of ancient books.
+E3: And the explanations of the Amoraim and their emendations they arranged beside the Mishnah; and there are a few places, exceptions to the rule, which were emended in the Mishnah according to the emendation of the Talmud, as will come below.
+E4: And we have three versions: the Mishnah in the Babylonian Talmud, the Mishnah in the Jerusalem Talmud, and the Mishnah in the books of Mishnayot.
+
+======== u3  (4 H, 4 E)
+H1: המשנה בתלמוד בבלי סדורה לסירוגין במסכתות אשר יש להן גמרא, והגמרא המפרשת המשנה השייכה לה נלוה אל המשנה ומפסיק בין משנה למשנה.
+H2: ובמסכתות אשר אין להן גמרא
+H3: — והן המסכתות דס' זרעים חוץ ממס' ברכות וס' טהרות חוץ ממס' נדה
+H4: — המשניות מחוברות בלי הפסק.
+
+E1: The Mishnah in the Babylonian Talmud is arranged piece by piece in the tractates that have Gemara, and the Gemara that explains the Mishnah belonging to it accompanies the Mishnah and separates one mishnah from the next.
+E2: And in the tractates that have no Gemara
+E3: — these are the tractates of the order Zera'im except tractate Berakhot, and of the order Tohorot except tractate Niddah
+E4: — the mishnayot are joined without interruption.
+
+======== u4  (5 H, 5 E)
+H1: המשנה בתלמוד ירושלמי מסודרת בדפוס הראשון לפרקים, כלו' בראש כל פרק ופרק באות כל משניות הפרק תכופות זו בזו בלי הפסק ביניהן, וכל משנה מצויינת במ' הלכה, ובמס' ברכות ובאיזה מס' אחרות לא נמצאה מ' הלכה לפני כל משנה.
+H2: ואח"כ באה הגמ' החוזרת על המשנה, ומציינת הל' א' ומפרשת אותה, הלכה ב' ומפרשת אותה וכן לכל הלכה והלכה.
+H3: ולפעמים בא בגמ' הלכה א' הלכה ב' בלי שום מאמר המשנה, ולפעמים הובאו בהציון איזה מלות מהמשנה כאשר הוא כציוני תלמיד בבלי.
+H4: ומס' ברכות יוצאת מן הכלל, המשנה מובאה לרוב בשלמות בהציון, והיא משונה לפעמים בנוסחתה מן המשנה בראש הפרק עיי' לקמן⟦1⟧.
+H5: ואין בידינו משנה בתלמוד ירושלמי כ"א בד' סדרים זרעים מועד נשים נזיקין, ובס' נזיקין נפקדו מס' עדיות ואבות; ובס' קדשים אין בידינו לא המשנה ולא התלמוד⟦2⟧, ובס' טהרות אין בידינו מהמשנה כ"א ד' פרקים הראשונים ממס' נדה⟦3⟧.
+
+E1: The Mishnah in the Jerusalem Talmud is arranged in the first printing by chapters; that is, at the head of each chapter come all the mishnayot of the chapter, close one after another without interruption between them, and each mishnah is marked with the word *halakhah*; in tractate Berakhot and in some other tractates the word *halakhah* is not found before each mishnah.
+E2: After that comes the Gemara, which returns to the Mishnah and marks "halakhah 1" and explains it, "halakhah 2" and explains it, and so for each and every halakhah.
+E3: Sometimes there comes in the Gemara "halakhah 1", "halakhah 2" without any words of the Mishnah, and sometimes some words of the Mishnah are given in the heading, as in the headings of the Babylonian Talmud⚠1.
+E4: Tractate Berakhot is an exception: the Mishnah is mostly given complete in the heading, and its version sometimes differs from the Mishnah at the head of the chapter; see below{1}.
+E5: And we have the Mishnah in the Jerusalem Talmud only in the four orders Zera'im, Mo'ed, Nashim, Nezikin, and in the order Nezikin the tractates Eduyot and Avot are missing; in the order Kodashim we have neither the Mishnah nor the Talmud{2}, and in the order Tohorot we have of the Mishnah only the first four chapters of tractate Niddah{3}.
+
+======== u5  (1 H, 1 E)
+H1: המשנה שבמשניות מביאה בלי הפסק כל ששה סדרים.
+
+E1: The Mishnah in the Mishnayot gives all six orders without interruption.
+
+======== u6  (19 H, 21 E)
+H1: ונחזור עתה בפרט על אלה הנוסחאות והצטרפותן זאת לזאת.
+H2: נוסחת המשנה לא הובאה לפעמים בש"ס כצורתה ולפעמים הוסיפו עליה איזה מלות או קצרו, וכבר העירו התו' על זה בהרבה מקומות⟦4⟧.
+H3: ולפעמים נמצא המשנה מוגה ע"פ הגהת הש"ס.
+H4: עיי' עירובין פ"א מ"ג רחבה כדי לקבל אריח ובריאה וכו' והוא ע"פ מה ששנאו רב שם י"ד (עיי"ש בתו').
+H5: סוטה פ"ג מ"ג כאילו לומדה תפלות, והנוסחא הישנה היתה לומדה תפלות (עיי"ש בתיו"ט).
+H6: נגעים פי"ב מ"א כל הבתים מטמאים בנגעים חוץ משל נכרים, ועיקר הגי' הישנה (עיי"ש בר"ש) אלא משל נכרים.
+H7: — ולפעמים הובאה המשנה בש"ס במסכתא מן המסכתות בנוסחא אחרת מאשר היא במקומה עיי' יומא י"ד ופרה פי"ב מ"ג, יומא מ"א ומס' פרה פ"ג מי"א, כריתות ט"ו ומכשירין פ"א מ"ה⟦5⟧.
+H8: ולפעמים השינויים הם מכח אשיגרא דלישנא, ולפעמים נראה לעין שנוסחת התלמוד היתה משונה מנוסחת המשנה כאשר היא לפנינו.
+H9: — והנה גם אחר חתימת המשנה והגמרא מיד האמוראים והגאונים בכתב נמצאו עוד שינויי נוסחאות המשנה למפרשי המשנה.
+H10: עיי' ר"ש פאה פ"ו מ"ב שכתב ,,ומשנתנו לא מצינו בעדיות" והיא לפנינו משנה ערוכה עדיות פ"ד מ"ד, והרמב"ם והראב"ד פירשו אותה שם.
+H11: — ועל המשנה נגעים פ"ד ח' העיד הכ"מ פ"ד מהל' טומאת צרעת הל' ה' שלא היתה להרמב"ם בנוסחתו.
+H12: — ובנגעים שם פי"א מ"ו הגי' להר"ש והרע"ב מציל את המטלית, ולרבינו הלל וכן בת"כ הגי' שורף (עיי"ש בתיו"ט).
+H13: — וכן נמצאו שנויים אין מספר בס' זרעים וטהרות, ולא לבד באלה הסדרים אשר למדו אותם אך לפרקים, גם במסכתות אשר יש להן גמרא והן גם להלכתא נמצאים שינויי נוסחאות להראשונים.
+H14: עיי' סוכה פ"ג מ"ז כדי שיאחז שנים בידו אחת כן היא גי' רש"י, והר"ן הביא גי' ישנה כדי שיאחז שניהן בידו אחת.
+H15: — גיטין פ"ט מ"ח וכך היו נקיי דעת עושין וכו' עיי"ש בתו' ל"ד וד' פ"ח שינוי גי' בזה.
+H16: — ועיי' ב"מ ס"ב ע"ב תו' ד"ה והתניא הגי' במשנה ד' ע"ב שם.
+H17: — פסחים פ"ב מ"א יש שינוי גי' במ' אף (עיי' מג"א ריש סימן תמ"ה).
+H18: — וגדולה מזה מצינו הגי' להרמב"ם בפירושו ליבמות פ"ט מ"א כשר שנשא כשרה ויש לו אח חלל וכו' (וכן הגי' בירושלמי) ומהש"ס שם פ"ד ע"ב מוכח בהדיא שהגי' במשנתנו היא חלל שנשא כשרה ויש לו אח כשר וע"ש בנ"י.
+H19: ובלתי ספק היה להרמב"ם גי' אחרת גם במשנה גם בגמרא.
+
+E1: Let us now return to these versions one by one and to their relation to one another.
+E2: The version of the Mishnah is sometimes not given in the Talmud in its form, and sometimes they added some words to it or shortened it; and Tosafot have already remarked on this in many places{4}.
+E3: And sometimes the Mishnah is found emended according to the emendation of the Talmud.
+E4: See Eruvin 1:3: "wide enough to receive a half-brick, and sturdy etc.", and this follows what Rav taught there, 14 (see Tosafot there).
+E5: Sotah 3:3: "as if he taught her lewdness", and the old version was "taught her lewdness" (see *Tosafot Yom Tov* there).
+E6: Nega'im 12:1: "All houses become impure through plagues except those of gentiles", and the chief old reading (see R. Samson of Sens there) is "but those of gentiles".
+E7: — And sometimes the Mishnah is given in the Talmud in one of the tractates in another version than it has in its own place; see Yoma 14 and Parah 12:3⚠2; Yoma 41 and tractate Parah 3:11; Keritot 15 and Makhshirin 1:5{5}.
+E8: Sometimes the changes are due to the habit of the tongue, and sometimes it is plain to see that the version of the Talmud differed from the version of the Mishnah as we have it.
+E9: — And even after the sealing of the Mishnah and the Gemara in writing by the Amoraim and the Geonim, there were still variant versions of the Mishnah among the commentators on the Mishnah.
+E10: See R. Samson of Sens, Pe'ah 6:2, who wrote: "And our mishnah we have not found in Eduyot", while before us it is a set mishnah, Eduyot 4:4, and Maimonides and the Rabad explained it there.
+E11: — And concerning the mishnah Nega'im 4:8, the *Kesef Mishneh* testified, chapter 4 of Hilkhot Tum'at Tzara'at, halakhah 5, that it was not in Maimonides' version.
+E12: — And in Nega'im there, 11:6, the reading of R. Samson of Sens and R. Obadiah of Bertinoro is "he saves the patch", while that of Rabbenu Hillel, and likewise in the Sifra, the reading is "he burns" (see *Tosafot Yom Tov* there).
+E13: — And likewise numberless variants are found in the orders Zera'im and Tohorot; and not only in these orders, which they studied only at times, but also in the tractates that have Gemara and are also for practical halakhah, variant readings are found among the early authorities.
+E14: See Sukkah 3:7: "so that he may hold two in one hand"
+E15: — so is Rashi's reading; and the Ran cited an old reading, "so that he may hold both of them in one hand".
+E16: — Gittin 9:8: "And so the clean-minded used to do etc."; see there in Tosafot, 34, and 88, a variant reading in this.
+E17: — And see Bava Metzia 62b, Tosafot s.v.
+E18: *ve-ha-tanya*, the reading in the mishnah, 4b there⚠3.
+E19: — Pesachim 2:1: there is a variant reading in the word *af* (see *Magen Avraham*, beginning of section 445).
+E20: — And greater than this, we find Maimonides' reading in his commentary on Yevamot 9:1: "A fit man who married a fit woman and has a brother who is a *ḥalal* etc." (and so is the reading in the Yerushalmi), while from the Talmud there, 84b, it is clearly proven that the reading in our mishnah is "a *ḥalal* who married a fit woman and has a brother who is fit"; and see there in the *Nimmukei Yosef*.
+E21: Without doubt Maimonides had another reading both in the Mishnah and in the Gemara.
+
+======== u7  (4 H, 4 E)
+H1: והנה במשנה בבבלי נמצא לפעמים כתוב על הצד ,,נ"א".
+H2: ואלה נ"א והגי' הכתובה שם לא יצאו מידי הראשונים כי באמת בדפוסים ישנים לא נמצאו, ואך חדשים מקרוב באו אשר עמדו על הדפוס הם העתיקו על הצד נ"א ושינו הגי' אשר מצאו⟦6⟧.
+H3: — עוד יש לדעת כי המשנה אשר לה גמרא היא לרוב מדויקת יותר מהמשנה אשר אין לה גמרא, ובפרט ממס' טהרות אשר אין לה גם גמרא ירושלמית.
+H4: ונוסחת המשנה אשר הובאה ברב אלפסי היא לרוב העיקרית.
+
+E1: Now in the Mishnah in the Bavli one sometimes finds written in the margin "*n"a*" [another version].
+E2: These "other versions" and the readings written there did not come from the hands of the early authorities, for in truth they are not found in the old printings; only new ones, lately come, who took charge of the printing, copied "another version" into the margin and altered the reading they found.{6}
+E3: — One should further know that the Mishnah that has a Gemara is for the most part more exact than the Mishnah that has none, and especially than tractate Tohorot, which does not even have a Yerushalmi Gemara.
+E4: And the version of the Mishnah brought by R. Isaac Alfasi is for the most part the principal one.
+
+======== u8  (7 H, 8 E)
+H1: המשנה שבירושלמי היא משונה לפעמים מאשר היא בציון וכמו שזכרנו.
+H2: גם כתבנו לעיל שהיו בה מקדם נוסחאות שונות.
+H3: וראה זה חדש הוא שלפעמים נראה המשנה שבירושלמי מוגה ע"פ מסקנת הבבלי, עיי' סוטה פ"ד מ"ג בירושלמי וב"ה אומרים לא שותות ולא נוטלות כתובה, והוא ע"פ מסקנת הש"ס יבמות ל"ח ועיקר גי' המשנה היא או שותות או נוטלות כתובה עיי"ש.
+H4: — ועיי' סוטה פ"ח מ"ו בבבלי שתחילת ניסה נפילה והש"ס שם מ"ד מגיה שתחילת נפילה ניסה, ובמשנה ירושלמית איתא שתחילת נפילה ניסה.
+H5: — ועיי' שבת פכ"א מ"ג בבבלי ב"ש אומרים מגביהין מן השלהן עצמות וקליפין וב"ה אומרים נוטל את הטבלא כולה ומנערה ובש"ס שם קמ"ג איתא אמר רב נחמן אנו אין לנו אלא ב"ש כרבי יהודה וב"ה כר"ש, ובמשנה שבירושלמי איתא בה"א מעבירין מעל השלחן עצמות וקליפין ובש"א מסלק את הטבלא כולה ומנערה.
+H6: ואפשר שהיו באלה ב' המשניות נוסחאות ישנות, האחת ירושלמית כתקנה והאחת בבלית אינה מוגה והש"ס מישב אותה על נכונה.
+H7: והל' של רב נחמן אנו אין לנו אלא וכו' מורה קצת על ב' נוסחאות, וגם בתוספתא שבת פי"ז איתא כגי' הירושלמית.
+
+E1: The Mishnah in the Yerushalmi sometimes differs from the way it stands in the citation [of the Mishnah at the head of the discussion in the Yerushalmi Gemara], as we have mentioned.
+E2: We also wrote above that it had different versions from early times.
+E3: And see this new thing: sometimes the Mishnah in the Yerushalmi appears to have been corrected according to the conclusion of the Bavli.
+E4: See Sotah 4:3 in the Yerushalmi: "and Beit Hillel say: they neither drink nor receive their ketubbah", and that is according to the conclusion of the Talmud, Yevamot 38, while the principal reading of the Mishnah is "they either drink or receive their ketubbah"; see there.
+E5: — And see Sotah 8:6 in the Bavli: "for the beginning of falling is flight", and the Talmud there, 44, corrects it to "for the beginning of flight is falling"; and in the Yerushalmi Mishnah it reads "for the beginning of flight is falling".
+E6: — And see Shabbat 21:3 in the Bavli: "Beit Shammai say: one lifts bones and shells off the table, and Beit Hillel say: one takes the whole tray and shakes it"; and in the Talmud there, 143, it reads: "Rav Naḥman said: we have only that Beit Shammai follow R. Judah and Beit Hillel follow R. Simeon"; while in the Mishnah in the Yerushalmi it reads: "Beit Hillel say: one removes bones and shells from the table, and Beit Shammai say: one takes away the whole tray and shakes it."
+E7: It is possible that in these two Mishnayot there were old versions, the one Palestinian, in proper order, and the other Babylonian, not corrected, which the Talmud explains in a fitting way.
+E8: And the language of Rav Naḥman, "we have only" etc., points somewhat to two versions; and in Tosefta Shabbat 17 too it reads as in the Yerushalmi reading.
+
+======== u9  (5 H, 5 E)
+H1: המשנה שבספרי משניות היא לפעמים בנוסחתה כגי' המשנה בבבלי ולפעמים כגי' המשנה בירושלמי.
+H2: והנ"א הנמצאות בה הן ג"כ מידי מדפיסים אחרונים⟦7⟧.
+H3: וגם בס' טהרות המשנה שבמשניות היא משונה לפעמים מן המשנה שבגמרא, ונראה שהיא מועתקת במקומות אלה מן המשנה ירושלמית אשר אבדה באורך הימים.
+H4: — ובידי קצת המפרשים הראשונים (וגם בידי קצת האחרונים) היתה ג"כ משנה מנוקדת⟦8⟧.
+H5: — ולא נודע העת מתי יצאה המשנה שבמשניות בפני עצמה (ורחוק להאמין שהיא היא אשר יצאה מרבי).
+
+E1: The Mishnah in the books of Mishnayot is sometimes in its version like the reading of the Mishnah in the Bavli, and sometimes like the reading of the Mishnah in the Yerushalmi.
+E2: And the "other versions" found in it also come from the hands of late printers.{7}
+E3: In the order Tohorot too the Mishnah in the Mishnayot sometimes differs from the Mishnah in the Gemara, and it appears that in these places it was copied from the Palestinian Mishnah, which was lost in the course of time.
+E4: — Some of the early commentators (and also some of the later ones) also had a vocalized Mishnah.{8}
+E5: — It is not known at what time the Mishnah of the Mishnayot came out by itself (and it is hard to believe that it is the very one that came out from Rabbi).
+
+======== u10  (7 H, 4 E)
+H1: ובענין הצטרפות המשנה בבלית וירושלמית כבר זכרנו שנסחאותיהן הן לפעמים משונות זו מזו.
+H2: ויש עוד להעיר על ל' המשנה בהנך ב' נוסחאות.
+H3: הנה ידוע שהירושלמי יש לו בכלל לשנא קלילא, ולכן משמיט הא"לף בראש התיבה כמו ר' בא במקום ר' אבא, בון במ' אבין, מר במ' אמר, לא במ' אלא וכו' וכן משמיט ה"א לפני וי"ו נח נסתר, וגם בא הרבה פעמים וי"ו נח נסתר במ' אל"ף וכו'.
+H4: וזה ימצא ג"כ במשנה ירושלמית: ר' לעזר במ' ר' אלעזר, ר' יודא או ר' יודה במ' ר' יהודה, לוכל במ' לאכול וכו'.
+H5: ורוב שמות עצמיים הבאים בבבלי באל"ף בסוף הם בירושלמי בה"א: עקיבה חנניה וכו'.
+H6: — והמשנה בבלית היא על הסדר הנהוג בש"ס בבלי והוא קרוב ללשון המקרא, אלעזר, יהודה, לאכול וכו'.
+H7: ועוד בנויה המשנה בבלית ע"פ דרכי הלשון אשר קבעו להם אחר חתימת ספרי קודש (ונדבר מזה אי"ה בחלק ג') והמשנה ירושלמית יש לה לפעמים בזה דרך אחרת; ולכן אמרו ב"ק ו' על ל' המשנה חב המזיק ולא תני חייב (וכמו שבנו זה השורש בימי המשנה והתלמוד) האי תנא ירושלמי הוא דתני לישנא קלילא.
+
+E1: As to the relation between the Babylonian and the Palestinian Mishnah, we have already mentioned that their versions sometimes differ from each other.
+E2: One should further remark on the language of the Mishnah in these two versions.
+E3: It is known that the Yerushalmi in general has a light language; therefore it drops the alef at the beginning of a word, as R. Ba instead of R. Abba, Bun instead of Avin, *mar* instead of *amar*, *la* instead of *ella* etc.; it likewise drops the he before a quiescent vav, and often a quiescent vav also comes in place of an alef etc. This is found in the Palestinian Mishnah too: R. Le'azar instead of R. Eleazar, R. Yuda or R. Yudah instead of R. Judah, *lokhal* instead of *le'ekhol* etc. And most proper names that come in the Bavli with an alef at the end are in the Yerushalmi with a he: Akivah, Ḥananiah etc.
+E4: — The Babylonian Mishnah follows the order customary in the Babylonian Talmud, and this is close to the language of Scripture: Eleazar, Judah, *le'ekhol* etc. Moreover the Babylonian Mishnah is built on the ways of the language that were fixed after the close of the Holy Scriptures (we will speak of this, God willing, in Part Three), while the Palestinian Mishnah sometimes has another way in this; and therefore they said, Bava Kamma 6, on the language of the Mishnah "*ḥav* the one who does damage", and not "*ḥayyav*" (and in the same way they built this root in the days of the Mishnah and the Talmud): "this Tanna is a Palestinian, who teaches a light language."
+
+======== u11  (2 H, 2 E)
+H1: וגם בענין הכתיבה במלאים וחסרים יש חילוף בין המשנה ירושלמית למשנה בבלית.
+H2: המשנה ירושלמית כותבת לרוב נח נסתר גם אחר תנועה קטנה, כמו שניים, עביין, תיזרע שניטייבה נידיירה וכו', והמשנה בבלית שומרת סדר הלשון לכן בא בה שנים, עבין, תזרע, שנטייבה נדיירה וכו'.
+
+E1: In the matter of writing with full and defective spellings too there is a difference between the Palestinian Mishnah and the Babylonian Mishnah.
+E2: The Palestinian Mishnah for the most part writes a quiescent letter even after a short vowel, as *shniyyim*, *avyin*, *tizzara*, *shenitaivah*, *nidyirah* etc., while the Babylonian Mishnah keeps the order of the language; therefore it has *shenayim*, *avin*, *tizzara*, *shenittaivah*, *nidyerah* etc.
+
+======== u12  (3 H, 3 E)
+H1: עוד יש חילוף בהברה בין המשנה ירושלמית לבבלית, והחילוף זה נובע מהברת בני גלילאי, אשר היא רפויה ומהברת הבבליים והיא חוקה.
+H2: הגלילאי מרפין החי"ת והעי"ן, וכן מבטין לפעמים הבי"ת כמו וי"ו, וכן הפ"א כמו וי"ו או בי"ת, מ"ם כמו בי"ת; והבבליים שומרים המבטא הראוי להתיבות⟦9⟧.
+H3: והמשנה שבמשניות הולכת בענין הכתיבה וההברה בעקבות הבבלי.
+
+E1: There is further a difference in pronunciation between the Palestinian and the Babylonian Mishnah, and this difference stems from the pronunciation of the Galileans, which is slack, and from the pronunciation of the Babylonians, which is strong.
+E2: The Galileans soften the ḥet and the ayin, and they likewise sometimes pronounce the bet like a vav, the pe like a vav or a bet, and the mem like a bet; while the Babylonians keep the proper pronunciation of the words.{9}
+E3: And the Mishnah of the Mishnayot follows the Bavli in writing and pronunciation.
+
+======== u13  (2 H, 2 E)
+H1: והנה השינויים בכתב והברה אינם נובעים מנוסחאות קדמוניות שונות כ"א מידי הסופרים לפי מה שהיו בני א"י או בני בבל.
+H2: ואפשר שהשינויים במלאים תחת חסרים יצאו מידי סופרים אחרונים אשר הרגילו בזה, כידוע לקוראי כ"י, ומהמשנה בבלית אשר נדפסה לרוב וכן המשנה שבמשניות תקנו והסירו המלאים נגד דרכי הלשון.
+
+E1: Now the changes in writing and pronunciation do not stem from different ancient versions, but from the hands of the scribes, according to whether they were men of the Land of Israel or men of Babylonia.
+E2: It is possible that the changes of full for defective spellings came from the hands of late scribes who were accustomed to this, as is known to readers of manuscripts; and from the Babylonian Mishnah, which was printed often, and likewise from the Mishnah of the Mishnayot, they corrected and removed the full spellings that went against the ways of the language.
+
+======== u14  (2 H, 2 E)
+H1: ולמען יבין הקורא שינוי הנוסחאות בין הבבלי והירושלמי והמשנה שבמשניות הצגנו פה (אף שעיקר מקום השער הוא בחלק ב') השינויים הנמצאים בנוסחאות אלה בס' זרעים כפי סדר המסכתות, וגם השינויים הנמצאים בהנוסחאות אשר היו לפני המפרשים הראשונים.
+H2: ולא רשמנו השינויים בין בבלי וירושלמי במלאים וחסרים, כן במ' שבירושלמי איתא לעזר לוכל וכו' כי כל אלה מובנים מעצמן ממה שזכרנו.
+
+E1: So that the reader may understand the difference of the versions between the Bavli, the Yerushalmi and the Mishnah of the Mishnayot, we have set out here (although the chief place of this section is in Part Two) the differences found in these versions in the order Zera'im, following the order of the tractates, and also the differences found in the versions that lay before the early commentators.
+E2: We have not recorded the differences between the Bavli and the Yerushalmi in full and defective spellings, as when the Mishnah of the Yerushalmi reads Le'azar, *lokhal* etc., for all these are understood by themselves from what we have mentioned.
+
+======== u16  (2 H, 2 E)
+H1: פרק א' משנה א' ולא זו בלבד אמרו.
+H2: כן הוא במשנה בגמ' בבלית וירושלמית (אך במשנה ירושלמית איתא לא ובציון ולא עיי' לקמן); ובמשנה שבמשניות ולא זו בלבד אלא, ובמשנה דפוס ראשון לא זו בלבד.
+
+E1: Chapter 1, Mishnah 1: "And not only this did they say."
+E2: So it is in the Mishnah in the Babylonian and the Palestinian Gemara (but in the Palestinian Mishnah it reads "not", and in the citation [of the Mishnah at the head of the discussion in the Yerushalmi Gemara] "and not"; see below); in the Mishnah of the Mishnayot "and not only this, but"; and in the Mishnah of the first printing "not only this".
+
+======== u17  (2 H, 2 E)
+H1: שם. אלא כל מה שאמרו חכמים כן, הוא במ' בבלית ובמשבמ"ש.
+H2: אבל בירושלמי ובמ' ד"ר אלא כל שאמרו.
+
+E1: Ibid.: "But everything about which the Sages said": so it is in the Babylonian Mishnah and in the Mishnah of the Mishnayot.
+E2: But in the Yerushalmi and in the Mishnah of the first printing: "but all that they said".
+
+======== u18  (4 H, 8 E)
+H1: שם. הקטר חלבים ואיברים מצותן וכו' כן הוא במשבמ"ש ובמ' ד"ר ובמ' בבלית וירושלמית, אך בירושלמי איתא בהציון: ולא זו אלא וכו' הקטר חלבים ואיברים ואכילת פסחים מצותן עד שיעלה עמוד השחר, אנן תנינן אכילת פסחים אית דלא תני אכילת פסחים מאן תנא אכילת פסחים רבנן ומאן דלא תנא אכילת פסחים ר' אליעזר (עיי' בבלי ט').
+H2: הנה לך בבירור שבמ' ירושלמית היתה הגי' ,,ואכילת פסחים" ובכל מקום דאיתא בירושלמי אמתני' אנן תנינן הכוונה הוא אמשנה כאשר היא לפנינו, (עיי' לעיל ד' 217 אמשנה דפאה פ"ג א' ושבת פ"ד מ"א).
+H3: והסופרים הגיהו והשמיטו במשנה הנך תיבות ואכילת פסחים.
+H4: — וע"ע שם בירושלמי אמר רב חונה ולית אכילת פסחים אפי' כרבנן דתנינן הפסח אחר חצות מטמא את הידים, ובזה הגי' ואכילת פסחים היא אליבא דכולי עלמא.
+
+E1: Ibid.: "The burning of fats and limbs, their commandment" etc.: so it is in the Mishnah of the Mishnayot, in the Mishnah of the first printing and in the Babylonian and Palestinian Mishnah; but in the Yerushalmi the citation reads: "And not only this, but etc.: the burning of fats and limbs and the eating of the Passover offerings, their commandment is until dawn rises.
+E2: We teach 'the eating of the Passover offerings'; some do not teach 'the eating of the Passover offerings'.
+E3: Who teaches 'the eating of the Passover offerings'?
+E4: The Sages. And who does not teach 'the eating of the Passover offerings'?
+E5: R. Eliezer" (see Bavli 9).
+E6: Here you have it clearly that in the Palestinian Mishnah the reading was "and the eating of the Passover offerings"; and wherever the Yerushalmi says on the Mishnah "we teach", the intention is the Mishnah as it lies before us (see above, p. 217, on the Mishnah of Pe'ah 3:1 and Shabbat 4:1).
+E7: And the scribes corrected and dropped these words "and the eating of the Passover offerings" from the Mishnah.
+E8: — See further there in the Yerushalmi: "Rav Huna said: and there is no 'eating of the Passover offerings' even according to the Sages, for we teach: the Passover offering after midnight renders the hands unclean"; and by this the reading "and the eating of the Passover offerings" holds according to all opinions.
+
+======== u19  (3 H, 2 E)
+H1: שם. מ"ב. בין תכלת לכרתי.
+H2: בבלי ד' ט' ובמשבמ"ש וד"ר.
+H3: ובירושלמי בין תכלת לכרתן וכן הוא בהציון.
+
+E1: Ibid., Mishnah 2: "Between blue and *karti*": Bavli fol. 9, and the Mishnah of the Mishnayot and the first printing.
+E2: And in the Yerushalmi "between blue and *karatan*", and so it is in the citation.
+
+======== u20  (2 H, 2 E)
+H1: שם. וגומרה עד הנץ החמה כן הוא בבבלי, ובמשבמ"ש וד"ר.
+H2: ובמ' ירושלמית ר"א אומר בין תכלת לכרתן עם הנץ החמה, ובציון לכרתן עד הנץ החמה.
+
+E1: Ibid.: "And completes it until sunrise": so it is in the Bavli, and in the Mishnah of the Mishnayot and the first printing.
+E2: And in the Palestinian Mishnah: "R. Eliezer says: between blue and *karatan*, with sunrise"; and in the citation "*karatan*, until sunrise".
+
+======== u21  (2 H, 2 E)
+H1: שם. כאדם הקורא בתורה, משנה בבלית ובמשבמ"ש.
+H2: ובירושלמי ובמש' ד"ר כאדם שקורא וכו'.
+
+E1: Ibid.: "Like a man who reads in the Torah": the Babylonian Mishnah and the Mishnah of the Mishnayot.
+E2: And in the Yerushalmi and in the Mishnah of the first printing "like a man that reads" etc.
+
+======== u22  (1 H, 1 E)
+H1: שם. מ"ג. בבלי ד' י' בש"א בערב וכו' יטה ויקרא יעמוד ובה"א קורא וכו' תמיד בל' יחיד, ובירושלמי יטו יקרו יעמודו, קורין בל' רבים, וכן הוא במ' ד"ר (וגם שם ,,יקרו") ובמשבמ"ש יטו יקראו ויעמדו ובדברי ב"ה ל' יחיד כל אדם קורא.
+
+E1: Ibid., Mishnah 3: Bavli fol. 10: "Beit Shammai say: in the evening etc. he should recline and recite; [in the morning] he should stand; and Beit Hillel say: he recites" etc., always in the singular; and in the Yerushalmi "they should recline, they should recite, they should stand", "they recite", in the plural; and so it is in the Mishnah of the first printing (there too "*yikru*"); and in the Mishnah of the Mishnayot "they should recline, they should recite, and they should stand", and in the words of Beit Hillel the singular: "every man recites".
+
+======== u23  (1 H, 1 E)
+H1: עוד שם אמר ר"ט אני הייתי וכו' כל זה אינו במשנה ירושלמית, אבל נראה בבירור שנפל מחמת שגיאת הסופרים, כי בהציון בא מתני' אמר ר"ט אני הייתי וכו' כאשר הוא במשנה בבבלי.
+
+E1: Further there: "R. Tarfon said: I was" etc. All this is not in the Palestinian Mishnah, but it appears clearly that it fell out through an error of the scribes, for in the citation the Mishnah has "R. Tarfon said: I was" etc., as it is in the Mishnah in the Bavli.
+
+======== u24  (1 H, 1 E)
+H1: שם מ"ה אמר ראב"ע כן הוא בכל משניות שלנו, ובמ' ירושלמית אמר להן ראב"ע.
+
+E1: Ibid., Mishnah 5: "R. Eleazar ben Azariah said": so it is in all our Mishnayot; and in the Palestinian Mishnah "R. Eleazar ben Azariah said to them".
+
+======== u25  (2 H, 4 E)
+H1: שם כל ימי חייך להביא לימות המשיח כן הוא בכל משניות שלנו, אבל במשנה ירושלמית וכן בהציון כל ימי חייך העולם הבא להביא לימות המשיח.
+H2: וזה דבר חדש כי לפי גי' הירושלמי עה"ב וימות המשיח אחד הוא, ומהש"ס שלנו יצא מכמה מקומות בבירור שימות המשיח ועה"ב מובדלין זה מזה וכאשר האריכו בזה המפרשים.
+
+E1: Ibid.: "'All the days of your life'
+E2: — to include the days of the Messiah": so it is in all our Mishnayot; but in the Palestinian Mishnah, and likewise in the citation: "'All the days of your life'
+E3: — the world to come; to include the days of the Messiah".
+E4: And this is a new thing, for according to the reading of the Yerushalmi the world to come and the days of the Messiah are one, while from our Talmud it follows clearly in several places that the days of the Messiah and the world to come are distinct from each other, as the commentators have discussed at length.
+
+======== u26  (2 H, 2 E)
+H1: פ"ב מ"א אם כיון לבו יצא במשנה בבלית ד' י"ט.
+H2: ובמשבמ"ש ובמ' ד"ר ובמ' ירושלמית מוסיף ואם לאו לא יצא.
+
+E1: Chapter 2, Mishnah 1: "If he directed his heart, he has fulfilled his obligation": in the Babylonian Mishnah, fol. 19.⚠4
+E2: And the Mishnah of the Mishnayot, the Mishnah of the first printing and the Palestinian Mishnah add: "and if not, he has not fulfilled his obligation".
+
+======== u27  (2 H, 2 E)
+H1: מ"ב כדי שיקבל עליו כן הוא במשנה בבלית ובמ' ד"ר ובמש' ירושלמית.
+H2: ובמשב"ש אלא כדי שיקבל, ובציון בירושלמי אלא שיקבל, ונראה שהמשנה שבמ"ש מורכבת מן המשנה ירושלמית ומן המשנה שבציון.
+
+E1: Mishnah 2: "So that he may accept upon himself": so it is in the Babylonian Mishnah, in the Mishnah of the first printing and in the Palestinian Mishnah.
+E2: And in the Mishnah of the Mishnayot "but so that he may accept", and in the citation in the Yerushalmi "but that he may accept"; and it appears that the Mishnah of the Mishnayot is composed of the Palestinian Mishnah and of the Mishnah of the citation.
+
+======== u28  (5 H, 21 E)
+H1: מ"ג הקורא את שמע ולא השמיע לאזנו יצא ר' יוסי אומר וכו' כן הוא בכל משניות שלנו ובמשנה ירושלמית ובציון שם הובא המשנה בזה"ל: הקורא את שמע ר' יודא אומר יצא ר' יוסי אומר לא יצא קרא ולא דקדק באותיותיה ר' יוסי אומר יצא ר' יהודה אומר לא יצא וכו' רב אמר הלכה כדברי שניהן להקל דלכן מה כן אמרין (כלו' בלאו הכי מאי הוי אמרינן, ולמה לי' לרב להשמיענו זאת) סתמה ור' יוסי הלכה כסתמא, ר' יוסי ור' יהודה כר' יוסי ומה צריכה למימר רב הלכה כדברי שניהן להקל אלא בגין שמע דתני לה ר' חייא בשם ר' מאיר לפום כן צריך למימרא הלכה כדברי שניהן להקל ע"כ.
+H2: והנה כל רואה ישתומם על הערבוב שיש כאן, הציון מביא המשנה הקורא את שמע וכו' ר' יודא אומר לא יצא, והש"ס מקשה ארב דלכן וכו' סתמה ור' יוסי הלכה כסתמא, הרי שלא היה לפני המקשן הגי' במשנה ר' יודא אומר יצא, וגם לדברי המתרץ בגין דתני לה ר' חייא בשם ר"מ וכו' הגי' ר' יודא אינה נכונה (ורא"פ מביא במשנה ר"מ אומר יצא, ולא הועיל כלום, דהמקשין ודאי לא היה גורס במשנה לא ר"מ ולא ר' יודא. גם שגה בזה עד מאוד שלא הביא המשנה כאשר היא בירושלמי בראש הפרק ושם לא נזכר לא ר"מ ולא ר"י).
+H3: והנראה ברור שהמשנה אשר בציון בירושלמי היא משנת ר' חייא, וצ"ל בש"ס ירושלמי בגין מה דשמע דתני לה ר' חייא בשם ר' יהודה, וכן מוכח עוד מההוא דלקמן בירושלמי שם מתניתא לר' יודה דהגי' היא ר' יהודה וכן הובא בש"ס בבלי ברכות ט"ו הקורא את שמע ולא השמיע לאזנו יצא דברי ר' יהודה, וכן מוכח מסוגיא דברכות ומגילה י"ט שהיה ידוע להם שהך ת"ק דר' יוסי הוא ר' יהודה.
+H4: — והך מימרא דרב והקושיא והתירוצא דירושלמי שייך למשנה השנוייה בראש הפרק ועיי' לקמן בסוף מס' זו.
+H5: — והנה ב' נוסחאות אלה נשתרבבו ג"כ בבבלי, במתני' ד' ט"ו איתא הקורא וכו' יצא בלי שם אומר ובש"ס שם דתנן הקורא וכו' יצא דברי ר' יהודה, ואפשר שמ' דתנן טעות וצ"ל דתניא (ובמשנה שבגמ' שם נרשם על הצד ס"א דברי ר' יהודה), ונראה שהאחת היא משנת רבי והאחרת היא הך נוסחא שנית דירושלמי והיא משנת ר' חייא.
+
+E1: Mishnah 3: "One who recites the Shema and did not make it audible to his ear has fulfilled his obligation; R. Yose says" etc.: so it is in all our Mishnayot and in the Palestinian Mishnah.
+E2: And in the citation there the Mishnah is brought in these words: "One who recites the Shema: R. Yuda says, he has fulfilled his obligation; R. Yose says, he has not fulfilled his obligation.
+E3: If he recited and was not exact in its letters: R. Yose says, he has fulfilled his obligation; R. Judah says, he has not fulfilled his obligation" etc. "Rav said: the halakhah follows the words of both of them, to be lenient.
+E4: Why so? What do we say?"
+E5: (that is: without this, what would we say, and why did Rav need to let us hear this?) "The anonymous Mishnah and R. Yose
+E6: — the halakhah follows the anonymous Mishnah; R. Yose and R. Judah
+E7: — [the halakhah follows] R. Yose.
+E8: So why did Rav need to say 'the halakhah follows the words of both of them, to be lenient'?
+E9: Only because he heard that R. Ḥiyya teaches it in the name of R. Meir; for that reason he needed to say 'the halakhah follows the words of both of them, to be lenient'."
+E10: Thus far. Now everyone who sees it will be astonished at the confusion here.
+E11: The citation brings the Mishnah "One who recites the Shema etc.: R. Yuda says, he has not fulfilled his obligation", and the Talmud objects against Rav "Why so" etc., "The anonymous Mishnah and R. Yose
+E12: — the halakhah follows the anonymous Mishnah"; so the objector did not have before him the reading in the Mishnah "R. Yuda says, he has fulfilled his obligation".
+E13: And also according to the words of the one who answers, "because R. Ḥiyya teaches it in the name of R. Meir" etc., the reading "R. Yuda" is not correct (and R. Isaac Alfasi brings in the Mishnah "R. Meir says, he has fulfilled his obligation", and that helps nothing, for the objector certainly read in the Mishnah neither R. Meir nor R. Yuda. He also erred greatly in this, that he did not bring the Mishnah as it stands in the Yerushalmi at the head of the chapter, where neither R. Meir nor R. Judah is mentioned).
+E14: It appears clear that the Mishnah in the citation in the Yerushalmi is the Mishnah of R. Ḥiyya, and in the Yerushalmi Talmud read: "because he heard that R. Ḥiyya teaches it in the name of R. Judah".
+E15: This is further proved by the passage below in the Yerushalmi there, "a baraita according to R. Yudah", where the reading is R. Judah; and so it is brought in the Babylonian Talmud, Berakhot 15: "One who recites the Shema and did not make it audible to his ear has fulfilled his obligation
+E16: — the words of R. Judah"; and so it is proved from the discussion in Berakhot and Megillah 19, that it was known to them that this first Tanna opposite R. Yose is R. Judah.
+E17: — And this saying of Rav, and the objection and the answer of the Yerushalmi, belong to the Mishnah taught at the head of the chapter; see below at the end of this tractate.
+E18: — Now these two versions also crept into the Bavli: in the Mishnah, fol. 15, it reads "One who recites etc. has fulfilled his obligation" without the name of the speaker, and in the Talmud there: "for we have learned [in the Mishnah]: One who recites etc. has fulfilled his obligation
+E19: — the words of R. Judah".
+E20: It is possible that the word "we have learned" is an error, and read "it was taught [in a baraita]" (and in the Mishnah in the Gemara there the margin notes "another version: the words of R. Judah").
+E21: And it appears that the one is the Mishnah of Rabbi, and the other is this second version of the Yerushalmi, which is the Mishnah of R. Ḥiyya.
+
+======== u29  (4 H, 4 E)
+H1: שם מ"ה ומעשה בר"ג שנשא אשה וקרא לילה הראשונה אמרו לו וכו' שחתן פטור מק"ש, כן הוא במשנה בבלית.
+H2: ובמשנה ירושלמית מעשה וכו' וקרא לילה הראשון שנשא וכו' שחתן פטור מק"ש לילה הראשון.
+H3: ובמשב"מ מעשה בר"ג שקרא בלילה הראשון שנשא וכו' שחתן פטור מק"ש בלילה הראשון.
+H4: ובמ' ד"ר וכשנשא ר"ג את אשתו קרא לילה הראשונה שנשא אמרו לו וכו' שחתן פטור מק"ש לילה הראשון.
+
+E1: Ibid., Mishnah 5: "And it happened that Rabban Gamaliel married a wife and recited [the Shema] on the first night; they said to him" etc., "that a bridegroom is exempt from reciting the Shema": so it is in the Babylonian Mishnah.
+E2: And in the Palestinian Mishnah: "It happened etc. and he recited on the first night that he married etc., that a bridegroom is exempt from reciting the Shema on the first night".
+E3: And in the Mishnah of the Mishnayot: "It happened that Rabban Gamaliel recited on the first night that he married etc., that a bridegroom is exempt from reciting the Shema on the first night".
+E4: And in the Mishnah of the first printing: "And when Rabban Gamaliel married his wife, he recited on the first night that he married; they said to him etc., that a bridegroom is exempt from reciting the Shema on the first night".
+
+======== u30  (4 H, 3 E)
+H1: שם מ"ו מ"ז למדתנו רבינו כן הוא במשנה בבלית.
+H2: ובמשב"ש ומ' ד"ר לא למדתנו וכו'.
+H3: ובמ' ירושלמית רבינו לא כך לימדתנו.
+H4: ובציון שם אמשנה ו' למדתנו רבינו, ואמשנה ז' לא לימדתנו רבינו. —
+
+E1: Ibid., Mishnayot 6 and 7: "You taught us, our master": so it is in the Babylonian Mishnah.
+E2: And in the Mishnah of the Mishnayot and the Mishnah of the first printing "Did you not teach us" etc. And in the Palestinian Mishnah "Our master, did you not teach us thus?"
+E3: And in the citation there, on Mishnah 6: "You taught us, our master", and on Mishnah 7: "Did you not teach us, our master?" —
+
+======== u31  (1 H, 1 E)
+H1: שם מ"ז שאין מקבלין תנחומין על העבדים, ובמשנה ד"ר מוסיף: ועל השפחות.
+
+E1: Ibid., Mishnah 7: "That one does not accept condolences for slaves"; and the Mishnah of the first printing adds: "and for maidservants".
+
+======== u32  (2 H, 2 E)
+H1: פ"ג מ"א מי שמתו וכו'.
+H2: לדעת רש"י הוא פרק ד' ותפלת השחר הוא פ"ג עיי' תו' י"ז ד"ה מי שמתו אבל בכל הנוסחאות שלפנינו מי שמתו הוא פ"ג.
+
+E1: Chapter 3, Mishnah 1: "One whose dead" etc. In the opinion of Rashi this is Chapter 4, and "The morning prayer" is Chapter 3; see Tosafot 17, s.v.
+E2: *Mi she-meto*. But in all the versions before us "One whose dead" is Chapter 3.
+
+======== u33  (4 H, 6 E)
+H1: שם פטור מק"ש ומן התפלה ומן התפילין כן הוא במשנה שבגמ' ובמשב"מ ובמ' ד"ר.
+H2: ובמשנה שבג' יש עוד ,,ומכל מצות האמורות בתורה" ולא נמצא בכל שאר הנוסחאות, ותלמידי ר"י כתבו שכן הוא בס' מדויק.
+H3: ומדברי התו' ד"ה אלו ואלו נראה שלא היו גורסין ומן התפלה וכן הוא במ' ירושלמית וכן הבין התיו"ט, אבל המעיין בש"ס שם יראה שהגי' הנכונה במשנה ירושלמית היא פטור מק"ש ומן התפלה, ולא גרסינן כלל במתני' ומן התפילין.
+H4: דהכי איתא בש"ס ירושלמי שם מי שמתו מוטל לפניו וכו' תני ומן התפילין אבל ביום א' אינו נותן תפילין וכו' הרי לך שהירושלמי לא גרס במשנה ומן התפילין; אם לא נאמר שנפל טעות בגמ' וצ"ל ומן התפילה, אבל מן ההמשך אבל ביום א' וכו' נראה שהגי' כאשר היא במשנה שם עיקרית.
+
+E1: Ibid.: "Is exempt from the recitation of the Shema, from prayer and from tefillin": so it is in the Mishnah in the Gemara, in the Mishnah of the Mishnayot and in the Mishnah of the first printing.
+E2: And in the Mishnah in the Gemara⚠5 there is further "and from all the commandments stated in the Torah", and this is not found in any of the other versions; and the students of R. Jonah wrote that so it is in an exact copy.
+E3: And from the words of Tosafot, s.v.
+E4: *Ellu ve-ellu*, it appears that they did not read "and from prayer", and so it is in the Palestinian Mishnah, and so *Tosafot Yom Tov* understood it; but whoever studies the Talmud there will see that the correct reading in the Palestinian Mishnah is "is exempt from the recitation of the Shema and from prayer", and that we do not read in the Mishnah at all "and from tefillin".
+E5: For so it reads in the Yerushalmi Talmud there: "One whose dead lies before him etc. It was taught: 'and from tefillin'; but on the first day he does not put on tefillin" etc. Here you have it that the Yerushalmi did not read "and from tefillin" in the Mishnah; unless we say that an error fell into the Gemara and one should read "and from prayer".
+E6: But from the continuation, "but on the first day" etc., it appears that the reading as it is in the Mishnah there is the principal one.
+
+======== u34  (3 H, 4 E)
+H1: שם את שלפני המטה וכו' את שלפני המטה צורך בהם פטורים ואת שלאחר המטה צורך בהם חייבין, כן הוא במשנה שבגמ' והוגה ע"פ רש"י.
+H2: אבל במשבמ"ש ובמ' ד"ר ובירושלמי הגי' את שלפני המטה ואת שלאחר המטה את שהמטה צורך בהם פטורין ואת שאין המטה צורך בהם חייבין וכמו שהביאו התו' ד"ה הכי.
+H3: והגי' זאת היתה לפני הרמב"ם בפי' למשנה ובחיבורו הל' ק"ש פ"ד.
+
+E1: Ibid.: "those in front of the bier etc.": "those in front of the bier who are needed for it are exempt, and those behind the bier who are needed for it are liable."
+E2: So it is in the Mishnah in the Gemara, and it was corrected according to Rashi.
+E3: But in the Mishnah of the Mishnayot, in the Mishnah of the first printed edition and in the Yerushalmi the reading is: "those in front of the bier and those behind the bier: those whom the bier needs are exempt, and those whom the bier does not need are liable," as Tosafot cited it, s.v.
+E4: *hakhi*. This reading was before Maimonides in his Commentary on the Mishnah and in his Code, Hilkhot Keri'at Shema 4.
+
+======== u35  (2 H, 4 E)
+H1: פ"ד מ"א ושל מוספין וכו' רי"א עד ז' שעות כבר כתבו התו' כ"ז ד"ה ת"ש שהך מאמר אינו במשנה לפי הספרים הישנים ועיי' בתוי"ט.
+H2: ובמ' ד"ר איתא להך מאמר במשנה, אבל מהרמב"ם בפירושו נראה שלא גרס ליה.
+
+E1: 4:1: "and [the prayer] of the additional offerings etc.; R. Judah says: until seven hours."
+E2: Tosafot already wrote, 27, s.v.
+E3: *ta shema*, that this saying is not in the Mishnah according to the old books; and see *Tosafot Yom Tov*.
+E4: In the Mishnah of the first printed edition this saying is in the Mishnah, but from Maimonides in his Commentary it appears that he did not have it in his text.
+
+======== u36  (1 H, 1 E)
+H1: שם מ"ב מה מקום וכו' כן הוא בכל הנוסחאות בבליות וירושלמית, אבל בציון בירושלמי שם מה טיבה.
+
+E1: Ibid. 4:2: "what is the place (*mah makom*) etc." So it is in all the versions, Babylonian and Jerusalem; but in the lemma in the Yerushalmi there: "what is its nature (*mah tivah*)."
+
+======== u37  (1 H, 2 E)
+H1: שם מ"ד ר' יהושע אומר המהלך מקום סכנה מתפלל תפלה קצרה כן הוא בבלי ובמשב"ם, אבל בירושלמי במשנה ובציון תפלה קצרה מעין שמונה עשרה.
+
+E1: Ibid. 4:4: "R. Joshua says: one who walks in a place of danger prays a short prayer."
+E2: So it is in the Bavli and in the Mishnah of the Mishnayot; but in the Yerushalmi, in the Mishnah and in the lemma: "a short prayer, an abstract of the Eighteen [Benedictions]."
+
+======== u38  (2 H, 3 E)
+H1: שם את שארית ישראל, כן הוא בנוסחאות שלנו, ובירושלמי במשנה ובציון את ישראל, ובציון מוסיף אחר בא"י שומע תפלה ומ' ,,ותחנונים“, אבל במשנה ירושלמית איתא לבד ,,שומע תפלה“.
+H2: כאשר הוא בנוסחאות המשנה בבלית ובמשניות וד"ר.
+
+E1: Ibid.: "the remnant of Israel."
+E2: So it is in our versions; in the Yerushalmi, in the Mishnah and in the lemma: "Israel"; and the lemma adds, after "Blessed are You, O Lord, who hears prayer," the word "and supplications".
+E3: But in the Jerusalem Mishnah there is only "who hears prayer", as it is in the versions of the Babylonian Mishnah and in the Mishnayot and the first printed edition.
+
+======== u39  (2 H, 3 E)
+H1: שם מ"ה ירד ויתפלל, כן הוא בבלי (כ"ח) אבל במשב"מ ובמ' ד"ר ובירושלמי ,,ירד“ (בלא ויתפלל).
+H2: — (מ"ו איתא בירושלמי במשנה היה רוכב בספינה והוא טעות נראה לעינים, ונתחלף במ"ה היה רוכב על ההמור.)
+
+E1: Ibid. 4:5: "he should dismount and pray."
+E2: So it is in the Bavli (28); but in the Mishnah of the Mishnayot, in the Mishnah of the first printed edition and in the Yerushalmi: "he should dismount" (without "and pray").
+E3: — (In 4:6 the Yerushalmi has in the Mishnah "if he was riding in a ship"; that is an error plain to the eye: it was exchanged with 4:5, "if he was riding on an ass".)
+
+======== u40  (1 H, 2 E)
+H1: פ"ה מ"א כדי שיכוונו לבם לאביהם שבשמים, כן הוא בבבלי (ד' ל') וירושלמי, אבל במשב"מ ומשנה ד"ר כדי שיכוונו לבם למקום.
+
+E1: 5:1: "that they might direct their hearts to their Father in heaven."
+E2: So it is in the Bavli (folio 30) and the Yerushalmi; but in the Mishnah of the Mishnayot and in the Mishnah of the first printed edition: "that they might direct their hearts to the Omnipresent."
+
+======== u41  (1 H, 1 E)
+H1: שם מ"ב בבבלי (ל"ג) ושאלה בברכת השנים, אבל במשב"מ ובמ' ד"ר ובירושלמי הגי' ושואלין הגשמים וכו' (ובציון בירושלמי ושואלין גשמים). —
+
+E1: Ibid. 5:2: in the Bavli (33): "and the request [for rain] in the blessing of the years"; but in the Mishnah of the Mishnayot, in the Mishnah of the first printed edition and in the Yerushalmi the reading is "and they request the rains etc." (and in the lemma in the Yerushalmi: "and they request rains"). —
+
+======== u42  (5 H, 4 E)
+H1: עוד שם ר' אליעזר אומר בהודאה כן הוא בכל נוסחאות בבליות.
+H2: וכן הוא לקמן בגמ' ל"ג.
+H3: וכן מוכח נדה ח'.
+H4: ובירושלמי במשנה ר' יהושע אומר בהודאה והוא ט"ס.
+H5: ובציון שם ר' אליעזר וכן הוא שם בש"ס ירושלמי.
+
+E1: Further there: "R. Eliezer says: in the thanksgiving [benediction]."
+E2: So it is in all the Babylonian versions; and so it is below in the Gemara, 33, and so it is proven from Niddah 8.
+E3: In the Yerushalmi, in the Mishnah: "R. Joshua says: in the thanksgiving", and that is a scribal error.
+E4: In the lemma there: "R. Eliezer", and so it is there in the Yerushalmi Talmud.
+
+======== u43  (2 H, 3 E)
+H1: מ"ג האומר על קן צפור וכו' כן הוא בכל נוסחאות בבליות וירושלמיות וכן נראה שהיתה נוסחת רש"י ורמב"ם בפי' למשנה, אבל ברי"ף וברא"ש הובא המשנה בזה"ל האומר יברכוך טובים הרי זה דרך המינות האומר וכו' ועיי' בתיו"ט ובהגהת רי"פ.
+H2: — וע"ע בירושלמי שם בש"ס אית תניי תני על (קן צפור) ואית תניי תני עד.
+
+E1: 5:3: "one who says: [Your mercies extend] to a bird's nest etc." So it is in all the versions, Babylonian and Jerusalem, and so it appears was the version of Rashi and of Maimonides in his Commentary on the Mishnah; but in Alfasi and in the Rosh the Mishnah is cited in these words: "one who says: the good shall bless You
+E2: — this is the way of heresy; one who says etc."; and see *Tosafot Yom Tov* and the glosses of R. Isaiah Pick.
+E3: — And see further in the Yerushalmi there, in the Talmud: "Some Tannaim teach *al* (a bird's nest), and some Tannaim teach *ad*."
+
+======== u44  (2 H, 2 E)
+H1: שם מתחלת הברכה שטעה בה, כן הוא בכל נוסחאות בבליות.
+H2: אבל בירושלמי שטעה זה (וע"ז ציינו נ"א בצד המשנה).
+
+E1: Ibid.: "from the beginning of the blessing in which he erred."
+E2: So it is in all the Babylonian versions; but in the Yerushalmi: "in which this one erred" (and to this they marked "another reading" at the side of the Mishnah).
+
+======== u45  (1 H, 2 E)
+H1: פ"ו מ"א חוץ מן הפת שעל הפת הוא אומר, כן הוא בכל נוסחאות בבליות, ובירושלמי חוץ מן הפת הוא אומר, ונראה שמלות שעל הפת נשמטו ע"י שגיאת הסופר אשר טעה בתיבות הדומות ,,הפת“.
+
+E1: 6:1: "except for bread, for over bread he says."
+E2: So it is in all the Babylonian versions; in the Yerushalmi: "except for bread he says"; and it appears that the words "for over bread" dropped out through the mistake of a scribe, who erred over the like words "bread".
+
+======== u46  (3 H, 5 E)
+H1: מ"ג על החומץ ועל הנובלות ועל הגובאי, כן הוא בבבלי ובמשב"מ ובמ' ד"ר.
+H2: ובירושלמי במשנה ובציון על החומץ ועל הגוביי ועל הנובלות (ובמשנה שם הטבלות הוא טעות הדפוס).
+H3: — עוד הוסיפו במשנה בבבלי ובמשב"מ על החלב ועל הגבינה ועל הבצים אומר שהכל, וכתבו בצדה נ"א, ולא מצאתי עד עתה מקור הנוסחא, ובירושלמי ובמשנה ד"ר אין זכר לה, וגם התיו"ט לא הזכירה.
+
+E1: 6:3: "over vinegar, over unripe fallen fruit and over locusts."
+E2: So it is in the Bavli, in the Mishnah of the Mishnayot and in the Mishnah of the first printed edition.
+E3: In the Yerushalmi, in the Mishnah and in the lemma: "over vinegar, over locusts (*govai*) and over unripe fallen fruit" (and in the Mishnah there *ha-tevalot* is a printer's error).
+E4: — Further, they added in the Mishnah in the Bavli and in the Mishnah of the Mishnayot: "over milk, over cheese and over eggs he says 'by whose word all things exist'", and wrote beside it "another reading".
+E5: I have not yet found the source of this reading; in the Yerushalmi and in the Mishnah of the first printed edition there is no trace of it, and *Tosafot Yom Tov* too does not mention it.
+
+======== u47  (2 H, 2 E)
+H1: מ"ד היו וכו' אם יש ביניהם וכו' עליו הוא מברך, בבלי מ' וירושלמי בציון המשנה.
+H2: ובמשב"מ ובמשנה בירושלמי מברך עליו.
+
+E1: 6:4: "if there were etc.; if there is among them etc., over it he says the blessing": Bavli 40, and the Yerushalmi in the lemma of the Mishnah.
+E2: In the Mishnah of the Mishnayot and in the Mishnah in the Yerushalmi: "he says the blessing over it".
+
+======== u48  (2 H, 2 E)
+H1: מ"ו היו יושבין, בבלי מ"ב וכן הוא בירושלמי במשנה ובציון.
+H2: ובמשב"מ ובמ' ד"ר היו יושבין לאכול ועיי' בהגהת רי"פ למשנה שבגמרא.
+
+E1: 6:6: "if they were sitting": Bavli 42, and so it is in the Yerushalmi, in the Mishnah and in the lemma.
+E2: In the Mishnah of the Mishnayot and in the Mishnah of the first printed edition: "if they were sitting to eat"; and see the glosses of R. Isaiah Pick on the Mishnah in the Gemara.
+
+======== u49  (2 H, 3 E)
+H1: מ"ח ברכה אחת, כן הוא בבבלי ובמשב"מ ובמשנה ד"ר ובציון שבירושלמי.
+H2: ובמשנה בירושלמי ברכה א' מעין שלוש, והנך ב' תיבות מעין שלוש הן מוסגרות בב' חצאי לבנה במשנה בבלית ובמשב"מ וכתוב בצדו נ"א, ונראה שהן לקוחות מהמשנה בירושלמי.
+
+E1: 6:8: "one blessing."
+E2: So it is in the Bavli, in the Mishnah of the Mishnayot, in the Mishnah of the first printed edition and in the lemma in the Yerushalmi.
+E3: In the Mishnah in the Yerushalmi: "one blessing, an abstract of the three"; and these two words, "abstract of the three", are enclosed in two half-moons in the Babylonian Mishnah and in the Mishnah of the Mishnayot, with "another reading" written beside them; and it appears that they were taken from the Mishnah in the Yerushalmi.
+
+======== u50  (5 H, 5 E)
+H1: שם בורא נפשות רבות, כן הוא במשב"מ ובמשנה בירושלמי; אבל במשנה בבלית ובמשנה ד"ר ובציון שבירושלמי נוסף עוד ,,וחסרונן“.
+H2: ובציון ירושלמי איתא ר' יהודה אומר בורא נפשות וכו'.
+H3: ובודאי בעל המאמר הוא ר"ט באשר הוא במשניות שלנו וגם במשנה ירושלמית, עיי' מכילתא פ' בשלח פ"ד תוספתא ברכות פ"ד.
+H4: ונראה שצ"ל ר' יהודה בשם ר' טרפון, ומצינו בהרבה מקומות שר"י אמר בשם ר"ט, וכמו שכתבנו לעיל פרק ב' (מאמר ר' יהודה).
+H5: והנה בעירובין י"ד הובא הך בבא ונוסף עוד ,,על כל מה שבראת וכו'“ וכבר הערנו לעיל שהוספות כאלה לבאר יצאו מידי בני הישיבה, ואינם בכלל שינוי נוסחאות.
+
+E1: Ibid.: "Creator of many living beings."
+E2: So it is in the Mishnah of the Mishnayot and in the Mishnah in the Yerushalmi; but in the Babylonian Mishnah, in the Mishnah of the first printed edition and in the lemma in the Yerushalmi there is added "and their needs".
+E3: And in the lemma of the Yerushalmi it reads: "R. Judah says: Creator of living beings etc." Surely the author of the saying is R. Tarfon, as it is in our Mishnayot and also in the Jerusalem Mishnah; see Mekhilta, Beshallaḥ 4; Tosefta Berakhot 4.
+E4: It seems that one should read "R. Judah in the name of R. Tarfon"; we find in many places that R. Judah spoke in the name of R. Tarfon, as we wrote above, chapter 2 (the article on R. Judah).
+E5: Now in Eruvin 14 this clause is cited with the addition "for all that You have created etc."; and we have already remarked above that such additions, made to explain, came from the hands of the members of the academy, and they are not to be counted among the variant readings.
+
+======== u51  (2 H, 2 E)
+H1: פ"ז מ"ג (בבלי מ"ט) ברבוא והוא אומר ברכו כענין שהוא מברך כך עונים וכו' עד על המזון שאכלנו כל זה חסר בירושלמי במשנה.
+H2: — גם יש במשנה זאת שינוי קצת בין המשנה שבבבלי ובין המשב"ם וירושלמית במ' הוא אומר, וגם במשנה שבג' הוא שלא בדיוק עיי"ש.
+
+E1: 7:3 (Bavli 49): "with ten thousand, and he says 'Bless'; as he blesses, so they respond etc.", up to "for the food that we have eaten": all this is missing in the Yerushalmi in the Mishnah.
+E2: — There is also in this Mishnah some difference between the Mishnah in the Bavli and the Mishnah of the Mishnayot and the Jerusalem [Mishnah] in the words "he says"; and in the Mishnah in the Gemara too it is not exact; see there.
+
+======== u52  (1 H, 2 E)
+H1: מ"ד וכן ארבעה וכן חמשה ששה נחלקין כן הוא בכל הנוסחאות שלנו, אבל במשנה בירושלמי וכן ארבעה וכן חמשה וכן ששה נחלקין והוא ט"ס ושיבוש גמור.
+
+E1: 7:4: "and so four, and so five; six may divide."
+E2: So it is in all our versions; but in the Mishnah in the Yerushalmi: "and so four, and so five, and so six may divide", and that is a scribal error and an utter corruption.
+
+======== u53  (1 H, 2 E)
+H1: פ"ח מ"א ובה"א מוזגין את הכוס כן חוא בכל הנוסחאות שלנו ובירושלמי מוסיף ,,תחילה“.
+
+E1: 8:1⚠6: "and Beit Hillel say: one mixes the cup."
+E2: So it is in all our versions; and the Yerushalmi adds "first".
+
+======== u54  (2 H, 2 E)
+H1: מ"ו אין מברכין לא על הנר ולא וכו' (תמיד בב' שלילות) אבל בירושלמי אין מברכין על הנר ועל הבשמים של גוים, ועל הנר ועל הבשמים של מתים, ועל הנר ועל הבשמים שלפני ע"ז.
+H2: — והנה במקום ,,שלפני ע"ז“, וכן הוא במשב"מ, הבבלי גורס של ע"ז וכן הוא במשנה ד"ר.
+
+E1: 8:6: "one does not bless either over the lamp or etc." (always with two negatives); but in the Yerushalmi: "one does not bless over the lamp and over the spices of gentiles, and over the lamp and over the spices of the dead, and over the lamp and over the spices that are before an idol."
+E2: — And in place of "that are before an idol", which is also the reading of the Mishnah of the Mishnayot, the Bavli reads "of an idol", and so it is in the Mishnah of the first printed edition.
+
+======== u55  (3 H, 3 E)
+H1: מ"ז כדי שיתעכל וכו', כן הוא בבלי ובמשב"מ וכבר העיר התיו"ט יומא פ"ד מ"ג שלפעמים הגי' מעוכלות ופעמים מאוכלות.
+H2: והוא העיקר כי השורש הוא אכל.
+H3: ובירושלמי במשנתנו עד שיתאכל, וכן במשנה ד"ר, אבל ביומא גם בירושלמי מן המעוכלות (ובמשנה ד"ר לא גרס לה כלל שם עיי' תיו"ט יומא שם, ובתמיד סוף פ"א איתא במשנה ד"ר מן המאוכלות).
+
+E1: 8:7: "until it is digested (*she-yitʿakkel*) etc." So it is in the Bavli and in the Mishnah of the Mishnayot.
+E2: *Tosafot Yom Tov* already remarked on Yoma 4:3 that sometimes the reading is *meʿukkalot* [with *ayin*] and sometimes *me'ukkalot* [with *alef*]; and the latter is correct, for the root is *akhal* [to eat].
+E3: In the Yerushalmi, in our Mishnah: "until it is digested (*she-yit'akkel*, with *alef*)", and so in the Mishnah of the first printed edition; but in Yoma the Yerushalmi too has "from the digested (*min ha-meʿukkalot*)" (and the Mishnah of the first printed edition does not have it there at all; see *Tosafot Yom Tov* on Yoma there; and in Tamid, end of chapter 1, the Mishnah of the first printed edition has "*min ha-me'ukkalot*").
+
+======== u56  (1 H, 1 E)
+H1: מ"ח עד שישמע כל הברכה, במשב"ם ובמשנה ד"ר וירושלמי, ובמשנה שבגמ' מוסיף ,,כולה“.
+
+E1: 8:8: "until he hears the whole blessing": in the Mishnah of the Mishnayot, in the Mishnah of the first printed edition and in the Yerushalmi; and the Mishnah in the Gemara adds "all of it".
+
+======== u57  (1 H, 2 E)
+H1: פ"ט מ"ב ברוך שכחו וגבורתו, כן היא בבבלי, אבל במשב"ם ובמ' ד"ר ובירושלמי ברוך שכוחו מלא עולם (ובציון בירושלמי מלא העולמים).
+
+E1: 9:2: "Blessed is He whose power and might."
+E2: So it is in the Bavli; but in the Mishnah of the Mishnayot, in the Mishnah of the first printed edition and in the Yerushalmi: "Blessed is He whose power fills the world" (and in the lemma in the Yerushalmi: "fills the worlds").
+
+======== u58  (1 H, 2 E)
+H1: ושם ועל הרעמים ועל הרוחות ועל הברקים, בבבלי, ובמשב"ם ובמ' ד"ר ובירושלמי ועל הרעמים ועל הברקים ועל הרוחות, והוא מסודר יותר כי רעמים וברקים שייכין זה לזה.
+
+E1: Ibid.: "and over thunder, over winds and over lightning": in the Bavli.
+E2: In the Mishnah of the Mishnayot, in the Mishnah of the first printed edition and in the Yerushalmi: "and over thunder, over lightning and over winds"; and that is better ordered, for thunder and lightning belong together.
+
+======== u59  (1 H, 2 E)
+H1: שם ברוך עושה בראשית, כן הוא בבבלי ובירושלמי ובציון ובש"ס ירושלמי ובמ' ד"ר, אבל במשב"מ עושה מעשה בראשית.
+
+E1: Ibid.: "Blessed is He who makes creation (*oseh bereshit*)."
+E2: So it is in the Bavli, in the Yerushalmi, in the lemma, in the Yerushalmi Talmud and in the Mishnah of the first printed edition; but in the Mishnah of the Mishnayot: "who makes the work of creation".
+
+======== u60  (2 H, 3 E)
+H1: שם הרואה את הים הגדול אומר ברוך שעשה את הים הגדול בזמן שרואה אותו לפרקים, כן הוא בכל נוסחאות המשנה.
+H2: אבל בציון בירושלמי איתא: רי"א הרואה את הים הגדול יאמר ברוך שברא את הים, בזמן שרואהו לפרקים אומר ברוך עושה בראשית.
+
+E1: Ibid.: "one who sees the Great Sea says: Blessed is He who made the Great Sea, when he sees it at intervals."
+E2: So it is in all the versions of the Mishnah.
+E3: But in the lemma in the Yerushalmi it reads: "R. Judah says: one who sees the Great Sea should say: Blessed is He who created the sea; when he sees it at intervals he says: Blessed is He who makes creation."
+
+======== u61  (1 H, 2 E)
+H1: שם על בשורות רעות כן הוא במשנה שבגמ' ובמ' ד"ר, ובמשב"ם ובירושלמי במ' ובציון שמועות רעות.
+
+E1: Ibid.: "over bad tidings (*besorot*)."
+E2: So it is in the Mishnah in the Gemara and in the Mishnah of the first printed edition; in the Mishnah of the Mishnayot and in the Yerushalmi, in the Mishnah and in the lemma: "bad reports (*shemuʿot*)".
+
+======== u62  (1 H, 1 E)
+H1: שם כיצד היתה אשתו וכו' כן הוא במשבמ' ובמ' ד"ר ובירושלמי, ובמ' בבבלי חסר מל' ,,כיצד“.
+
+E1: Ibid.: "how, if his wife was etc." So it is in the Mishnah of the Mishnayot, in the Mishnah of the first printed edition and in the Yerushalmi; and in the Mishnah in the Bavli the word "how" is missing.
+
+======== u63  (1 H, 1 E)
+H1: שם שלא תהא בתוך ביתי וכו', בבלי וירושלמי (וירושלמי שלא יהיה), ובמשב"מ ובמ' ד"ר שלא יהיו אלו בני ביתי.
+
+E1: Ibid.: "that it should not be within my house etc.": Bavli and Yerushalmi (the Yerushalmi: *she-lo yihyeh*); and in the Mishnah of the Mishnayot and in the Mishnah of the first printed edition: "that these should not be the members of my household".
+
+======== u64  (2 H, 2 E)
+H1: מ"ד נותן הודאה על שעבר בבלי ובמ' ד"ר, ובמשב"מ וירושלמי נותן וכו' לשעבר.
+H2: — עוד בבלי וצועק לעתיד, ובמשב"מ וירושלמי ומ' ד"ר לעתיד לבוא.
+
+E1: 9:4: "he gives thanks for what has passed (*al she-avar*)": Bavli and the Mishnah of the first printed edition; in the Mishnah of the Mishnayot and the Yerushalmi: "he gives etc. for the past (*le-she-avar*)".
+E2: — Further, Bavli: "and cries out for the future (*le-atid*)"; in the Mishnah of the Mishnayot, the Yerushalmi and the Mishnah of the first printed edition: "for the time to come (*le-atid lavo*)".
+
+======== u65  (1 H, 1 E)
+H1: מ"ה ד"א בכל מאודך בכל מדה ומדה וכו' הוי מודה לו, בבלי, אבל במשב"ם ובמ' ד"ר ובירושלמי בכל מדה וכו' הוי מודה לו מאוד מאוד.
+
+E1: 9:5: "Another interpretation: 'with all your might' [Deut 6:5]: with every measure etc., give thanks to Him": Bavli; but in the Mishnah of the Mishnayot, in the Mishnah of the first printed edition and in the Yerushalmi: "with every measure etc., give thanks to Him exceedingly (*me'od me'od*)".
+
+======== u66  (2 H, 2 E)
+H1: שם במ' ירושלמית איתא לבד והנה בועז עד ויאמר לקוצרים ה' עמכם ר"נ אומר, וכל שאר המקראות המובאים בנוסחאות שלנו חסרו ממ' ירושלמית.
+H2: ועיי' בבלי ס"ג שמפרש הש"ס מאי ואומר וכו' ואפשר שהנך מקראות נפלו בט"ס ממ' ירושלמית.
+
+E1: Ibid.: in the Jerusalem Mishnah there is only "And behold, Boaz" up to "and he said to the reapers: The Lord be with you" [Ruth 2:4], [then] "R. Nathan says"; all the other verses cited in our versions are missing from the Jerusalem Mishnah.
+E2: And see Bavli 63, where the Talmud explains: "What is [the point of] 'and it says' etc."; and it is possible that these verses fell out of the Jerusalem Mishnah through a scribal error.
+
+======== u67  (1 H, 1 E)
+H1: שם ר"נ אומר הפרו וכו' משום וכו', בבלי, אבל במשב"מ ובמ' ד"ר וירושלמית חסר מ' משום, ואפשר שהוסיפו מ' משום מתוך הך דרבא בבלי ס"ג האי קרא מרישא לסיפא מדריש וכו'.
+
+E1: Ibid.: "R. Nathan says: 'they have made void [Your Torah]' [Ps 119:126] etc. because of etc.": Bavli; but in the Mishnah of the Mishnayot, in the Mishnah of the first printed edition and in the Jerusalem [Mishnah] the word "because of" (*mishum*) is missing; and it is possible that they added the word *mishum* from that saying of Rava, Bavli 63: "this verse is expounded from its beginning to its end etc."
+
+======== u68  (12 H, 12 E)
+H1: ונחזור עוד על נוסחאות הירושלמי במס' ברכות.
+H2: רוב המשניות מובאות בשלמות בהציון (בפסקא) ובפרט במקום שיש בהציון שינוי מהנוסחא במשנה.
+H3: ואך לפעמים באים קצת דברי המשנה ומסיים במ' וכו'.
+H4: ולפני הציון בא מ' מתני' (ואז באה המשנה בשלמות) ולפעמים פיס' (והפיסקא לפעמים גם אהמשנה אשר בציון עיי' פ"ב אמשנה הקורא את שמע ולא השמיע לאזנו), ובפ"ט נמצא ,,הלכה“ בלי שום פיסקא ושייך להמשנה כיצד היתה אשתו מעוברת וכו' עיי"ש.
+H5: — ונראה שהיו לפני מסדרי הש"ס ב' נוסחאות האחת הציגו במשנה בראש הפרק והאחרת לסירוגין בהפיסקא.
+H6: ובמקום אשר ב' נוסחאות שוות לגמרי קיצרו לפעמים בפיסקא.
+H7: ואחר המשנה בפיסקא סידרו הגמרא אף שהיא שייכת לנוסחת המשנה בראש הפרק ולא לנוסחת המשנה בפסקא.
+H8: ובזה יובן המאמר אשר הבאנו לעיל פ"ב מ"ג רב אמר הלכה וכו' דלכן וכו' והוא שייך להמשנה בראש הפרק ולא להפיסקא.
+H9: — וחנה גם לבני הישיבה הקדמונים היו ב' נוסהאות באיזה משניות בהך מסכתא וכמו שהערנו לפ"א מ"א.
+H10: — ושינוי הנוסחאות היו לפעמים בעיקרי הלכות ולפעמים לבד באיזה תיבה.
+H11: וגם אלה השינוים הקטנים הם מן המניין, כי לפעמים נובעים מהם החילופים בין המשנה שבתלמוד בבלי ובין המשנה שבמשניות, האחת הלכה בדרך זאת הנוסחא והאחרת בדרך הנוסחא האחרת.
+H12: ולא נמצאו בירושלמי ב' נוסחאות כלו' אחת במשנה ואחת בפיסקא כ"א במס' ברכות, ובלתי ספק היו גם כן במקומות רבים בשאר מסכתות, וחבל על דאבדין.
+
+E1: Let us return once more to the versions of the Yerushalmi in tractate Berakhot.
+E2: Most of the mishnayot are cited in full in the lemma (in the *piska*), especially where the lemma differs from the version in the Mishnah.
+E3: Only sometimes a few words of the Mishnah come, and it ends with the word "etc.".
+E4: Before the lemma comes the word *matnitin* (and then the Mishnah comes in full), and sometimes *pis[ka]* (and the *piska* sometimes [refers] also to the Mishnah that is in the lemma; see chapter 2, on the Mishnah "one who recites the Shema and did not make it audible to his ear"); and in chapter 9 there is found "halakhah" without any *piska*, and it belongs to the Mishnah "how, if his wife was pregnant etc."; see there.
+E5: — It seems that the arrangers of the Talmud had two versions before them: one they set in the Mishnah at the head of the chapter, and the other, piece by piece, in the *piska*.
+E6: Where the two versions agreed entirely, they sometimes abbreviated in the *piska*.
+E7: And after the Mishnah in the *piska* they arranged the Gemara, although it belongs to the version of the Mishnah at the head of the chapter and not to the version of the Mishnah in the *piska*.
+E8: In this way the saying we cited above on 2:3, "Rav said: the halakhah etc.; therefore etc.", is understood: it belongs to the Mishnah at the head of the chapter and not to the *piska*.
+E9: — Moreover, the early members of the academy too had two versions of some mishnayot in this tractate, as we remarked on 1:1.
+E10: — The variant readings were sometimes in the essentials of the halakhot and sometimes only in some word.
+E11: And these small variants too count, for at times the differences between the Mishnah in the Babylonian Talmud and the Mishnah of the Mishnayot flow from them, the one following this version and the other the other version.
+E12: Two versions in the Yerushalmi, that is, one in the Mishnah and one in the *piska*, are found only in tractate Berakhot; but without doubt they were also in many places in the other tractates, and alas for those that are lost.

@@ -1,0 +1,242 @@
+# Part 20: R. Simeon
+# Write the alignment to part-20.align.txt (see scripts/seg_align.py)
+
+======== u2  (21 H, 20 E)
+H1: ר' שמעון בן יוחי או יוחאי⟦1⟧ דבק עד מאוד בר"ע רבו, וגם בבית האסורים לא עזבו וחשקה נפשו לשמוע תורה מפיו (פסחים קי"ב).
+H2: ונראה שיוחי אביו היה קצת קרוב למלכות ולזה נתנו לו רשיון לבוא פנימה אל ר"ע הנאסר בבית האסורים (שם), אף שלא הניחו איש לבוא אצלו ללמוד ממנו תורה (עיי' יבמות ק"ט וירושלמי שם פי"ב הל' ו').
+H3: — ומימי נערותו למד אצל ר"ע ולא אצל רב אחר ושימש אותו י"ג שנה בבני ברק (ויקרא רבה פכ"א).
+H4: — לפי המאמר הנמצא בבבלי שאל בבחרותו שאלה מר' יהושע בענין תפילת ערבית ושאל ג"כ השאלה זאת מר"ג, ויותר מזה לא מצינו שראה פני ר"ג ור' יהושע או דיבר עמהם וגם במאמר הנזכר יש קצת לפקפק⟦2⟧.
+H5: — וגם עם ר' ישמעאל ור' אלעזר בן עזריה ור' טרפון לא היו דבריו כ"א עם ר"ע ומשמו אמר הלכות וגם מספר לפעמים התשובה אשר השיב הוא לר"ע.
+H6: עיי' סוף מכשירין אמר ר"ש מכאן ואילך היינו משיבין לפניו וכו'.
+H7: — ור"ע חיבבו וסמכו אותו ואת ר"מ, אך הושיב ר"מ תחילה ונתכרכמו פני ר"ש, ואמר לו ר"ע דייך שאני ובוראך מכירין כחך (ירושלמי סנהדרין פ"א הל' ב').
+H8: וגם ר"י בן בבא סמכו (סנהדרין י"ד), ומפחד הגזרה אשר נגזרה על הנסמכים ברח עם חבריו לדרום, ובכלות עת הצרה שב עמהם ונכנס לאושא (לעיל ר"מ).
+H9: ואחר איזה זמן ישב עם ר' יהודה ור' יוסי, ור' יהודה דיבר בשבח הרומיים ור"ש הפך השבח לגנות; וכאשר נשמעו דבריו למלכות גזר עליו מיתה ונחבא ר"ש במערה (שבת ל"ג).
+H10: ומלכות הנאמר פה הכוונה על הנציב הרומי (פראקאנזול) אשר היה בסוריא⟦3⟧.
+H11: ולאחר י"ב שנה שמע שנתבטלה הגזרה ויצא מהמערה⟦4⟧.
+H12: — ובמשך הימים אחר צאתו מהמערה גזרה המלכות גזרה שלא ישמרו את השבת ושלא ימולו את בניהם ושיבעלו נדות.
+H13: ואז נסע ר"ש לרומי אל הקיסר להתחנן לו ולבקש מפניו להעביר הגזרה, ושמע המלך לדבריו (מעילה י"ז עיי"ש).
+H14: ולא ידענו עת הנסיעה ואל איזה מהקיסר כיוונו; כי הקיסרים אשר קמו אחר אדריאַנוס, אנטאנינוס פיוס ואחריו מארקוס אוירעליוס אנטאנינוס היו מלכי חסד.
+H15: ואף שמארק אוירעל לא אהב את היהודים (עיי' לקמן רבי), לא נתנו מזגו הרך ורוחב בינתו הידועים לחוקרי קדמוניות לגזור גזרות כאלה.
+H16: אך בחקרנו בדתי הרומיים אשר נתנו בעת ההיא יבורר לנו שהגזרה זאת היתה תחת ממשלת אנטאנינוס פיוס ואף שלא נגזרו מאתו.
+H17: הנה ימים רבים קודם הקיסר הזה נחקק חוק בענין רציחות וחבלות ומשקים סם המות ומעידי שקר וכו'⟦5⟧.
+H18: ואדריאנוס הרחיב החוק ההוא גם על הסירוס בכל מדינות מלכותו⟦6⟧, והוא נשאר גם אחרי מות אדריאנוס כל ימי הקיסרים אשר קמו אחריו.
+H19: ובאמצעות החוק הזה גזר הפראקאנזול אשר בסוריא על ישראל שלא ימולו את בניהם, וכיון שניתן רשות למשחית גזר ג"כ על השבת ועל הנדה⟦7⟧.
+H20: ולכן הלך ר"ש לרומי אל הקיסר עצמו, והראה לו בבירור כי החוק של הסירוס אין לו ענין כלל עם המילה.
+H21: ודבריו עשו פרי להועיל, כי באמת מצינו לאנטאנינוס פיוס שהרשה היהודים בחוק מיוחד למול את בניהם⟦8⟧.
+
+E1: R. Simeon ben Yoḥi, or Yoḥai{1}, clung exceedingly to R. Akiva his master; even in prison he did not leave him, and his soul longed to hear Torah from his mouth (Pesachim 112).
+E2: And it appears that Yoḥi his father was somewhat close to the government, and therefore they gave him permission to come inside to R. Akiva, who was held in the prison (ibid.), although they let no one come to him to learn Torah from him (see Yevamot 109 and the Yerushalmi there 12:6).
+E3: — From the days of his youth he studied with R. Akiva and not with any other master, and served him thirteen years in Bnei Brak (Vayikra Rabbah 21).
+E4: — According to the saying found in the Bavli, he asked in his youth a question of R. Joshua concerning the evening prayer, and asked the same question also of Rabban Gamaliel; beyond this we do not find that he saw the face of Rabban Gamaliel and R. Joshua or spoke with them, and even about the saying mentioned there is some room for doubt{2}.
+E5: — With R. Ishmael, R. Eleazar ben Azariah and R. Tarfon too he had no dealings, but only with R. Akiva; in his name he stated halakhot, and he also relates at times the answer that he himself gave to R. Akiva.
+E6: See the end of Makhshirin: "R. Simeon said: From here on we used to answer before him etc."
+E7: — And R. Akiva held him dear and ordained him and R. Meir, but he seated R. Meir first, and R. Simeon's face fell; and R. Akiva said to him: "It is enough for you that I and your Creator know your strength" (Yerushalmi Sanhedrin 1:2).
+E8: R. Judah ben Bava also ordained him (Sanhedrin 14); and for fear of the decree that was decreed against the ordained, he fled with his colleagues to the South, and when the time of trouble was over he returned with them and entered Usha (above, R. Meir).
+E9: And after some time he sat with R. Judah and R. Yose; R. Judah spoke in praise of the Romans, and R. Simeon turned the praise into disparagement; and when his words were heard by the government, it decreed death against him, and R. Simeon hid in a cave (Shabbat 33).
+E10: The "government" spoken of here means the Roman governor (proconsul) who was in Syria{3}.
+E11: And after twelve years he heard that the decree had been annulled, and came out of the cave{4}.
+E12: — And in the course of time, after he came out of the cave, the government decreed that they should not keep the Sabbath, and should not circumcise their sons, and should have intercourse with menstruant women.
+E13: Then R. Simeon travelled to Rome to the emperor to entreat him and to ask of him to annul the decree, and the king listened to his words (Me'ilah 17; see there).
+E14: We do not know the time of the journey, nor to which of the emperors they directed themselves; for the emperors who arose after Hadrian, Antoninus Pius and after him Marcus Aurelius Antoninus, were kindly kings.
+E15: And although Marcus Aurelius did not love the Jews (see below, Rabbi), his gentle temperament and the breadth of his understanding, known to the students of antiquity, did not allow him to decree such decrees.
+E16: But when we examine the laws of the Romans that were given at that time, it becomes clear to us that this decree was under the rule of Antoninus Pius, though it was not decreed by him.
+E17: Many years before this emperor a law had been enacted concerning murders and injuries and those who administer deadly poison and those who bear false witness etc.{5} And Hadrian extended that law also to castration in all the provinces of his empire{6}, and it remained in force after the death of Hadrian, through all the days of the emperors who arose after him.
+E18: And by means of this law the proconsul in Syria decreed against Israel that they should not circumcise their sons; and since the destroyer had been given leave, he decreed also concerning the Sabbath and the menstruant{7}.
+E19: Therefore R. Simeon went to Rome to the emperor himself and showed him clearly that the law of castration has no connection at all with circumcision.
+E20: And his words bore fruit and were of benefit; for indeed we find of Antoninus Pius that he permitted the Jews by a special law to circumcise their sons{8}.
+
+======== u3  (4 H, 4 E)
+H1: ונחזור עתה לתורתו של ר"ש.
+H2: ר"ש לא השיב ידו אחור מלומר הלכות עמוקות בכל ענין וענין, אף שלא באו מאמריו באיזה מסכתות במשנה (ברכות, חלה, תענית, נדרים, תמיד, מדות).
+H3: ונודע עוצם חריפותו בלימודו ובתשובותיו עד שאמר עליו המחודד באמוראים, רבא, דילדא אימא כוותיה דר"ש תלד (מכות י"ז).
+H4: — ואם נרד לדרך לימודו נמצא לו ד' אופנים:
+
+E1: Let us now return to the teaching of R. Simeon.
+E2: R. Simeon did not hold back his hand from stating profound halakhot in every subject, although his sayings do not appear in some tractates of the Mishnah (Berakhot, Challah, Ta'anit, Nedarim, Tamid, Middot).
+E3: The power of his acuteness in his study and in his answers is known, so that the sharpest of the Amoraim, Rava, said of him: "Let her who gives birth give birth to one like R. Simeon" (Makkot 17).
+E4: — And if we go down into his way of study, we find in him four manners:
+
+======== u4  (4 H, 6 E)
+H1: א) ר"ש אוהב לתת כלל ראשי אשר בו יכנסו הפרטיים אשר נפרדו קצת בענפיהם זה מזה.
+H2: עיי' מנחות פ"ה מ"ז רש"א ג' מינים טעונים ג' מצות, שתים בכל אחת ואחת והשלישית אין בהן, ואלו הן זבחי שלמי יחיד וזבחי שלמי צבור ואשם מצורע, זבחי שלמי יחיד טעונים סמיכה חיים ותנופה שחוטים ואין בהם תנופה חיים, זבחי שלמי צבור טעונים תנופה חיים ושחוטים ואין בהם סמיכה, ואשם מצורע טעון סמיכה ותנופה מחיים ואין בו תנופה שחוט.
+H3: — קידושין ט"ז ר"ש אומר ד' מעניקין להן ג' באיש וג' באשה ואי אתה יכול לומר ד' באחד וכו'.
+H4: — חולין קכ"ז רש"א ג' טומאות פורשות מן המת ב' בכל אחת ושלישית אין בהן ואלו הן מלא תרווד רקב ועצם כשעורה וגולל ודופק וכו'. — ומזה,
+
+E1: a) R. Simeon loves to give a chief rule, under which particulars enter that have parted somewhat from one another in their branches.
+E2: See Menachot 5:7: "R. Simeon says: Three kinds require three commandments, two in each one, and the third is not in them; and these are they: individual peace-offerings, communal peace-offerings and the guilt-offering of the leper.
+E3: Individual peace-offerings require laying on of hands while alive and waving when slaughtered, and have no waving while alive; communal peace-offerings require waving while alive and when slaughtered, and have no laying on of hands; and the guilt-offering of the leper requires laying on of hands and waving while alive, and has no waving when slaughtered."
+E4: — Kiddushin 16: "R. Simeon says: Four are given a gratuity, three among men and three among women, and you cannot say four in one etc."
+E5: — Chullin 127: "R. Simeon says: Three uncleannesses separate from the dead, two in each one and the third is not in them; and these are they: a ladleful of corpse-mould, and a bone the size of a barley grain, and the covering stone and the supporting stone etc."
+E6: — And from this,⚠1
+
+======== u5  (7 H, 8 E)
+H1: ב) ר"ש אוהב לתת כללים ומדות.
+H2: עיי' בכורים פ"ג מ"י ר"ש אומר ג' מדות בבכורים הבכורים ותוספות בכורים ועטור בכורים וכו'.
+H3: — זבחים קי"ט ארבע כללות היה ר"ש אומר בקדשים הקדישן בשעת איסור הבמות ושחט והעלה בשעת איסור הבמות, הקדישן בשעת היתר הבמות ושחט והעלה בשעת איסור הבמות, הקדישן בשעת איסור הבמות ושחט וכו' בשעת היתר הבמות וכו'.
+H4: — ולפעמים בא הכלל במה שיש בנושא א' או בב' נושאים פרטים מתנגדים זה לזה (ועיי' לקמן פ"ד).
+H5: כתובות פ"ח מ"ד ר"ש אומר מקום שיפה כוחו בכניסתה הורע כוחו ביציאתה מקום שהורע כוחו בכניסתה יפה כוחו ביציאתה.
+H6: — תוספתא זבחים פ"ה היה ר"ש אומר יפה כח המזבח מכח הכהנים וכח הכהנים מכח המזבח כח המזבח בקטורת ולבונה וכו' ויפה כח הכהנים בשתי הלחם ובלחם הפנים וכו' (עיי' מנחות פ"ו מ"ב ושם איתא סתם ובסגנון אחר.)
+H7: — מעילה פ"ג מ"ג ר"ש (לפי גי' המשנה שבגמרא וכן הוא בתוספתא שם פ"א) אומר הדם קל בתחילתו וחמור בסופו והנסכים חומר בתחילתן וקל בסופן.
+
+E1: b) R. Simeon loves to give rules and measures.
+E2: See Bikkurim 3:10: "R. Simeon says: There are three measures in first fruits: the first fruits, the addition to the first fruits, and the adornment of the first fruits etc."
+E3: — Zevachim 119: "Four rules R. Simeon used to state concerning holy things: if he consecrated them at the time of the prohibition of the high places, and slaughtered and offered them up at the time of the prohibition of the high places; if he consecrated them at the time of the permission of the high places, and slaughtered and offered them up at the time of the prohibition of the high places; if he consecrated them at the time of the prohibition of the high places, and slaughtered etc. at the time of the permission of the high places etc."
+E4: — And sometimes the rule concerns what there is in one subject, or in two subjects, of particulars opposed to one another (and see below, chapter 4).
+E5: Ketubot 8:4: "R. Simeon says: Where her power is good at her entry, her power is weak at her exit; where her power is weak at her entry, her power is good at her exit."
+E6: — Tosefta Zevachim 5: "R. Simeon used to say: The power of the altar is better than the power of the priests, and the power of the priests than the power of the altar.
+E7: The power of the altar [is better] in the incense and the frankincense etc., and the power of the priests is better in the two loaves and in the showbread etc." (see Menachot 6:2; there it is given anonymously and in another wording).
+E8: — Me'ilah 3:3: R. Simeon (according to the reading of the Mishnah in the Gemara, and so it is in the Tosefta there, chapter 1) says: "Blood is lenient at its beginning and stringent at its end, and the libations are stringent at their beginning and lenient at their end."
+
+======== u6  (6 H, 9 E)
+H1: ג) ר"ש אוהב דרך ההחלט גם בספק, כלו' אם לא הוברר הדין ויש בו ספק לכאן ולכאן לא נתפוס קצת הספק מצד זה וקצת הספק מצד זה לחומרא אלא או זה צד הספק לגמרי או זה צד הספק לגמרי.
+H2: עיי' יבמות פ"ג מ"ט ג' אחין נשואין ג' נכריות וכו' ר"ש אומר מיבם לאיזה שירצה וחולץ השנייה.
+H3: ובברייתא שם י"ט מפרש ר"ש טעמו באמרו לחכמים, אם מאמרו של שני מאמר אשת שני הוא בועל ואם מאמרו של שני אינו מאמר אשת ראשון הוא בועל.
+H4: — עוד שם פ"י מ"ז בן ט' שנים ויום אחד שבא על יבמתו ואח"כ בא עליה אחיו שהוא בן ט' שנים ויום אחד וכו' ר"ש אומר לא פסל.
+H5: ואיתא שם בש"ס צ"ו אמר להם ר"ש לחכמים אם ביאה ראשונה ביאה ביאה שנייה אינה ביאה ואם ביאה ראשונה אינה ביאה ביאה שנייה נמי אינה ביאה ע"כ, הרי לך שר"ש מחליט הספק או זה הצד או זה הצד, אבל קצת צד זה הספק וקצת צד זה הספק היא בעיניו כאוחז החבל בב' ראשים.
+H6: — ומזה הענין ג"כ טהרות פ"ו מ"א המסוכן ברה"י והוציאוהו לרה"ר והחזירוהו לרה"י כשהוא ברה"י ספקו טמא כשהיא ברה"ר ספקו טהור ר"ש אומר רה"ר מפסקת, ובתוספתא שם ריש פ"ז איתא שהיה ר"ש אומר רה"ר מפסקת למפרע שאיני יכול לומר מת היה ברה"י וחי ברה"ר.
+
+E1: c) R. Simeon loves the way of absolute decision even in a doubt; that is, if the law has not been clarified and there is a doubt in it, this way and that, we do not take part of the doubt from this side and part of the doubt from that side for stringency, but either this side of the doubt entirely or that side of the doubt entirely.
+E2: See Yevamot 3:9: "Three brothers married to three unrelated women etc.; R. Simeon says: He performs levirate marriage with whichever he wishes and performs ḥalitzah with the second."
+E3: And in the baraita there, 19, R. Simeon explains his reason, saying to the Sages: "If the betrothal-declaration (*ma'amar*) of the second is a declaration, he has intercourse with the wife of the second; and if the declaration of the second is not a declaration, he has intercourse with the wife of the first."
+E4: — Further there, 10:7: "A boy of nine years and one day who had intercourse with his yevamah, and afterwards his brother, who is nine years and one day, had intercourse with her etc.; R. Simeon says: He did not disqualify [her]."
+E5: And it says there in the Talmud, 96: "R. Simeon said to the Sages: If the first intercourse is intercourse, the second intercourse is not intercourse; and if the first intercourse is not intercourse, the second intercourse is also not intercourse," end of quotation.
+E6: Thus you see that R. Simeon decides the doubt absolutely, either this side or that side; but part of this side of the doubt and part of that side of the doubt is in his eyes like one who holds the rope by both ends.
+E7: — And of this kind too is Tohorot 6:1: "If one in danger of death was in the private domain and they carried him out into the public domain and brought him back into the private domain: while he is in the private domain, his doubt is unclean; while he is in the public domain, his doubt is clean.
+E8: R. Simeon says: The public domain interrupts."
+E9: And in the Tosefta there, at the beginning of chapter 7, it says that R. Simeon used to say: "The public domain interrupts retroactively, for I cannot say that he was dead in the private domain and alive in the public domain."
+
+======== u7  (6 H, 7 E)
+H1: ד) ר"ש דורש טעמיה דקרא כלו' הוא מפרש המצוה על פי הנמצא בפירוש במקרא או יוכל להמצא בקל⟦9⟧, עיי' ב"מ קט"ו ר"ש אומר עשירה ממשכנין אותה וכו'.
+H2: סנהדרין כ"א במשנה ר"ש אומר אפי' אחת ומסירה את לבו וכו'.
+H3: — קידושין כ' אמר ר"ש מה טעם לפי שמצינו במוכר שדה אחוזה וכו', והש"ס מחליט בהרבה מקומות שר"ש דורש טעמי' דקרא קידושין ס"ח סוטה ח' ובמ"א.
+H4: — וגם בהגדה נותן ר"ש טעם לקרא עיי' קידושין ב' מפני מה אמרה תורה כי יקח איש אשה מפני שדרכו של איש וכו'.
+H5: ועיי' יומא ע"ו בענין המן ונדה ל"א בענין קרבן יולדת.
+H6: — וקרוב לזה הוא אשר ר"ש עומד על משמעות הקרא סוטה פ"ג מ"ב ועיי"ש מ"ה, גם מה שייחסו לו (ב"מ ל"א ובמ"א) הכלל, דברה תורה כלשון בני אדם.
+
+E1: d) R. Simeon expounds the reason of the verse; that is, he explains the commandment according to what is found explicitly in Scripture or can easily be found there{9}.
+E2: See Bava Metzia 115: "R. Simeon says: A rich [widow], one takes a pledge from her etc." Sanhedrin 21, in the Mishnah: "R. Simeon says: Even one, if she turns away his heart etc."
+E3: — Kiddushin 20: "R. Simeon said: What is the reason?
+E4: Because we find with one who sells an ancestral field etc."; and the Talmud states decisively in many places that R. Simeon expounds the reason of the verse: Kiddushin 68, Sotah 8 and elsewhere.
+E5: — In aggadah too R. Simeon gives a reason for a verse; see Kiddushin 2: "Why did the Torah say, 'When a man takes a wife' [Deut 22:13]?
+E6: Because it is the way of a man etc." And see Yoma 76 on the matter of the manna, and Niddah 31 on the matter of the offering of a woman after childbirth.
+E7: — Close to this is R. Simeon's standing on the plain sense of the verse, Sotah 3:2, and see there 3:5; also the rule ascribed to him (Bava Metzia 31 and elsewhere): "The Torah spoke in the language of people."
+
+======== u8  (14 H, 18 E)
+H1: מהלכותיו של ר"ש המפורסמות: שבת פ"ג מ"ו כל הנרות מטלטלין חוץ מן הנר הדולק בשבת (ר"ש לית לי' מוקצה).
+H2: — שם פ"י מ"ה המוציא ככר וכו' ולא יכול אחד להוציאו והוציאוהו שנים ר"ש פוטר (דסבירא לי' ב' שעשו מלאכה פטורים אפי' כשאין אחד יכול לעשותה).
+H3: — שם ק"ו מקלקל בחבורה חייב.
+H4: — פסחים כ"ח חמץ אינו עובר עליו אלא תוך זמנו.
+H5: — ב"ק פ"ז מ"ד קדשים שחייב באחריותם חייב משום ד' וה' (ומזה בא בכל הש"ס ר"ש סבירא לי' דבר הגורם לממון כממון דמי), ויש להן אונאה ב"מ פ"ד מ"ט.
+H6: — ב"מ פ"ה מ"י ר"ש אומר יש רבית דברים לא יאמר לו דע כי בא איש פלוני ממקום פלוני.
+H7: — זבחים פ"ח מ"ג אשם שנתערב בשלמים ר"ש אומר שניהם ישחטו בצפון (סבירא ליה מותר להביא קדשים לבית הפסול).
+H8: — חולין פ"ה מ"ג השוחט ונמצא טרפה וכו' ר"ש פוטר (ומזה בכל מקום ר"ש סובר שחיטה שאינה ראויה לא שמה שחיטה).
+H9: — תמורה פ"ז מ"ג ר"ש אומר קדשי בדק הבית אם מתו יפדו (לר"ש קדשי בדק הבית לא היו בכלל העמדה והערכה עיי"ש בש"ס).
+H10: — נגעים פי"ד מ"ט אין לו בהן יד בהן רגל וכו' ר"ש אומר אם נתן על של שמאל יצא (ועיי' סנהדרין מ"ה ר"ש לא בעי קרא כדכתוב, והוא כעין הך דלעיל ר"ש דריש טעמיה דקרא).
+H11: — נדה ב' מקוה שנמדד ונמצא חסר כל טהרות שנעשו על גביו ברה"ר טהורות.
+H12: — ועוד מצינו לו הלכות גדולות.
+H13: ועירובין פ"י מט"ו נאמרה לו הלכה אחת ברוב קיצור, והיא קצת משוללת הבנה עיי"ש בש"ס.
+H14: — ר"ש מיקל לרוב בהלכותיו.
+
+E1: Among R. Simeon's well-known halakhot: Shabbat 3:6: "All lamps may be moved, except a lamp that was lit on the Sabbath" (R. Simeon does not hold [the law of] *muktzeh*).
+E2: — There, 10:5: "One who carries out a loaf etc., and one could not carry it out and two carried it out, R. Simeon exempts" (for he holds that two who did a labour are exempt even when one cannot do it).
+E3: — There, 106: one who damages by wounding is liable.
+E4: — Pesachim 28: leaven
+E5: — one transgresses over it only within its time.
+E6: — Bava Kamma 7:4: consecrated animals for which he bears responsibility
+E7: — he is liable for the fourfold and fivefold [payment] (and from this comes, in the whole Talmud: R. Simeon holds that a thing that causes money is like money), and they are subject to [the law of] overreaching, Bava Metzia 4:9.
+E8: — Bava Metzia 5:10: "R. Simeon says: There is usury of words: he should not say to him: Know that so-and-so has come from such-and-such a place."
+E9: — Zevachim 8:3: a guilt offering that was mixed with peace offerings
+E10: — "R. Simeon says: Both of them shall be slaughtered in the north" (he holds that it is permitted to bring consecrated things to disqualification).
+E11: — Chullin 5:3: "One who slaughters and it is found to be terefah etc., R. Simeon exempts" (and from this, everywhere, R. Simeon holds that a slaughter that is not fit is not called a slaughter).
+E12: — Temurah 7:3: "R. Simeon says: Things consecrated for the upkeep of the Temple, if they died, shall be redeemed" (for R. Simeon, things consecrated for the upkeep of the Temple were not included in [the law of] standing and valuation; see there in the Talmud).
+E13: — Nega'im 14:9: "If he has no thumb, no big toe etc., R. Simeon says: If he put it on the left one, he has fulfilled his obligation" (and see Sanhedrin 45: R. Simeon does not require the verse as written; and this is like the one above, that R. Simeon expounds the reason of the verse).
+E14: — Niddah 2: a mikveh that was measured and found lacking
+E15: — all the purities that were done on the strength of it in the public domain are clean.
+E16: — And we find other great halakhot of his.
+E17: And in Eruvin 10:15 a halakhah of his is stated with great brevity, and it is somewhat lacking in intelligibility; see there in the Talmud.
+E18: — R. Simeon is mostly lenient in his halakhot.
+
+======== u9  (12 H, 13 E)
+H1: דבריו בהגדה יקרים מאוד.
+H2: ברכות ה' ג' מתנות נתן הקב"ה לישראל וכולן לא נתנן אלא ע"י יסורין ואלו הן תורה ארץ ישראל ועולם הבא.
+H3: — שם ז' קשה תרבות רעה בתוך ביתו של אדם יותר ממלחמות גוג ומגוג.
+H4: — עוד שם גדולה שמושה של תורה יותר מלימודה.
+H5: — שם ל"ג אין לו להקב"ה בבית גנזיו אלא אוצר יראת שמים.
+H6: — שם מ"ג נוח לו לאדם שיפיל עצמו לתוך כבשן האש ואל ילבין פני חברו ברבים.
+H7: — פסחים פ"ז אל תלשן עבד אל אדוניו וכו' אפי' דור שאביו יקלל אל תלשן.
+H8: והוא מאמר עמוק ומלא נחמה כעין ההוא דר"מ קידושין ל"ו בין כך ובין כך אתם קרויים בנים (עיי' לעיל ד' 156).
+H9: — סוכה ל' מאי דכתיב כי אני ה' שונא גזל בעולה משל למלך שעובר על בית המכס וכו' (מצוה הבאה בעבירה).
+H10: — סוטה ד' כל מי שיש בו גסות רוח כאילו עע"ז.
+H11: — ב"מ נ"ח גדול אונאת דברים מאונאת ממון וכו'.
+H12: — וידוע נועם מאמרו אבות פ"ד מי"ג ג' כתרים הם כתר תורה וכתר כהונה וכו'.
+
+E1: His words in aggadah are very precious.
+E2: Berakhot 5: "The Holy One, blessed be He, gave Israel three gifts, and He gave all of them only through sufferings; and these are they: Torah, the Land of Israel and the World to Come."
+E3: — There, 7: "A bad upbringing in a man's house is worse than the war of Gog and Magog."
+E4: — Further there: "Greater is the service of Torah than its study."
+E5: — There, 33: "The Holy One, blessed be He, has in His treasure-house nothing but a treasure of the fear of Heaven."
+E6: — There, 43: "It is better for a man to throw himself into a fiery furnace than to whiten the face of his fellow in public."
+E7: — Pesachim 87: "'Do not slander a servant to his master' [Prov 30:10] etc.: even 'a generation that curses its father' [Prov 30:11], do not slander."
+E8: And this is a deep saying, full of comfort, like that of R. Meir, Kiddushin 36: "Either way you are called children" (see above, p. 156).
+E9: — Sukkah 30: "What is [the meaning of] that which is written, 'For I the Lord ... hate robbery in a burnt offering' [Isa 61:8]?
+E10: A parable of a king who passed by the customs house etc." (a commandment that comes through a transgression).
+E11: — Sotah 4: "Whoever has arrogance in him is as though he worshipped idols."
+E12: — Bava Metzia 58: "Wronging with words is greater than wronging with money etc."
+E13: — And well known is the pleasantness of his saying, Avot 4:13: "There are three crowns: the crown of Torah, the crown of priesthood etc."
+
+======== u10  (5 H, 5 E)
+H1: ר"ש היה תלמיד מובהק לר"ע כאשר זכרנו, ואעפ"כ חולק עליו לפעמים.
+H2: עיי' ר"ה י"ח אמר ר"ש ד' דברים היה ר"ע דורש ואני אין דורש כמותו.
+H3: ועיי' ג"כ נגעים פי"ד מ"י, אך בת"כ פ' מצורע פ"ג איתא ר' ישמעאל⟦10⟧.
+H4: ומנחות פ"ד מ"ג מכריע בין ר"ע ור"ש בן ננס.
+H5: ועיי' נזיר נ"ב שנתחרט הרבה במה שתמה על ר"ע.
+
+E1: R. Simeon was a distinguished disciple of R. Akiva, as we have mentioned, and nevertheless he sometimes disputes him.
+E2: See Rosh Hashanah 18: "R. Simeon said: Four things R. Akiva used to expound, and I do not expound as he does."
+E3: And see also Nega'im 14:10; but in the Sifra, Metzora, chapter 3, it reads R. Ishmael{10}.
+E4: And Menachot 4:3: he decides between R. Akiva and R. Simeon ben Nanas.
+E5: And see Nazir 52, that he greatly regretted having wondered at R. Akiva.
+
+======== u11  (6 H, 5 E)
+H1: לא מצינו לר"ש שדיבר עם תלמידי ר"ע הראשונים, ואך ר' חנינא בן חכינאי מצאו בצידן ואמר לו לשאול שאלה מר"ע כשיגיע אצלו (נדה נ"ב) ומצינו בהרבה מקומות שהיה ר"ש בצידן.
+H2: גיטין י"א, ע"ז פ"ג מ"ז.
+H3: חולין מ"ט, תוספתא זבחים פ"א.
+H4: והיה ג"כ בגליל עיי' מעילה ז' (ובמ' כפר פאני איתא בתוספתא שם פ"א כפר עכו).
+H5: ובהמ"ד שלו היה בתקוע עיי' עירובין צ"א ובמ"א.
+H6: — ובית מדרשו נקרא על שמו יומא נ"ט (ועיי"ש וזבחים נ"ג קי"ט משכוה גברי לגברא וברש"י ותו' שם).
+
+E1: We do not find that R. Simeon spoke with the first disciples of R. Akiva; only R. Ḥanina ben Ḥakhinai found him in Sidon and told him to ask a question of R. Akiva when he reached him (Niddah 52).
+E2: And we find in many places that R. Simeon was in Sidon: Gittin 11, Avodah Zarah 3:7, Chullin 49, Tosefta Zevachim 1.
+E3: He was also in the Galilee; see Me'ilah 7 (and instead of Kefar Pani, the Tosefta there, chapter 1, has Kefar Akko).
+E4: His house of study was in Tekoa; see Eruvin 91 and elsewhere.
+E5: — And his house of study was called by his name, Yoma 59 (and see there, and Zevachim 53 [and] 119: "they drew the men after the man"⚠2, and Rashi and Tosafot there).
+
+======== u12  (3 H, 3 E)
+H1: ר"ש נחלק הרבה פעמים עם חבריו ר"מ ר' יהודה ר' יוסי, אבל אך במקומות מעטים מצינו לו משא ומתן פה אל פה בהלכה עמהם.
+H2: — ובמקום שאלה ד' חכמים נזכרים בהלכה יחד ר' יוסי ור"ש עומדים לרוב בשיטה אחת.
+H3: — ולפעמים מצינו ר"מ ור"ש בשיטה א': מעילה י"א, כלים פ"ג מ"ה.
+
+E1: R. Simeon disputed many times with his colleagues R. Meir, R. Judah, R. Yose; but only in a few places do we find him in face-to-face discussion of halakhah with them.
+E2: — And where these four sages are mentioned together in a halakhah, R. Yose and R. Simeon mostly stand on one view.
+E3: — And sometimes we find R. Meir and R. Simeon on one view: Me'ilah 11, Kelim 3:5.
+
+======== u13  (1 H, 1 E)
+H1: על ר"ש אמרו טוחן הרבה ומוציא קמעא (גיטין ס"ז, ועיי' אבות דר"נ סוף פי"ח).
+
+E1: Of R. Simeon they said: He grinds much and brings out little (Gittin 67; and see Avot de-Rabbi Natan, end of chapter 18).
+
+======== u14  (2 H, 2 E)
+H1: סתם ספרי ר"ש סנהדרין פ"ח ועיי' לקמן ח"ג.
+H2: — וגם ס' הזוהר העמיסו האחרונים עליו ורבים יצאו להראות כי שקר ענו בו, וכבר זכרנו בהרבה מקומות כי אין לנו עסק בספרים אשר לא נזכרו בש"ס.
+
+E1: An anonymous Sifrei is R. Simeon, Sanhedrin 86; and see below, part 3.
+E2: — The later authorities also loaded the book of the Zohar onto him, and many have come forward to show that it bears false witness against him; and we have already mentioned in many places that we have no concern with books that are not mentioned in the Talmud.
+
+======== u15  (3 H, 3 E)
+H1: ר"ש בן יהודה אמר הרבה פעמים הלכות בשמו עיי' כתובות ל"ט מ"א ע"ג, סוטה מ"ה, מכות פ"ג מ"ו, שבועות פ"א מ"ה וד' י"ט, בכורות כ"ח נ"ו נ"ז נ"ט, ובמקומות בתוספתא.
+H2: ונראה קצת שהיה תלמידו.
+H3: — גם מצינו הרבה פעמים אמר ר' יוחנן משום ר"ש בן יוחי.
+
+E1: R. Simeon ben Judah said halakhot many times in his name; see Ketubot 39, 41, 73; Sotah 45; Makkot 3:6; Shevuot 1:5 and folio 19; Bekhorot 28, 56, 57, 59; and in places in the Tosefta.
+E2: And it seems somewhat that he was his disciple.
+E3: — We also find many times: R. Yoḥanan said in the name of R. Simeon ben Yoḥai.

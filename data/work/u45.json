@@ -1,0 +1,216 @@
+{
+ "unit": 45,
+ "pages": [
+  "p242",
+  "p243",
+  "p244",
+  "p245",
+  "p246"
+ ],
+ "rows": [
+  {
+   "start": "p242:17",
+   "kind": "p",
+   "en": "Now in the Mishnah in the Bavli one sometimes finds written in the margin \"*n\"a*\" [another version]. These \"other versions\" and the readings written there did not come from the hands of the early authorities, for in truth they are not found in the old printings; only new ones, lately come, who took charge of the printing, copied \"another version\" into the margin and altered the reading they found.{p242:4} — One should further know that the Mishnah that has a Gemara is for the most part more exact than the Mishnah that has none, and especially than tractate Tohorot, which does not even have a Yerushalmi Gemara. And the version of the Mishnah brought by R. Isaac Alfasi is for the most part the principal one.",
+   "notes": {}
+  },
+  {
+   "start": "p242:24",
+   "kind": "p",
+   "en": "The Mishnah in the Yerushalmi sometimes differs from the way it stands in the citation [of the Mishnah at the head of the discussion in the Yerushalmi Gemara], as we have mentioned. We also wrote above that it had different versions from early times. And see this new thing: sometimes the Mishnah in the Yerushalmi appears to have been corrected according to the conclusion of the Bavli. See Sotah 4:3 in the Yerushalmi: \"and Beit Hillel say: they neither drink nor receive their ketubbah\", and that is according to the conclusion of the Talmud, Yevamot 38, while the principal reading of the Mishnah is \"they either drink or receive their ketubbah\"; see there. — And see Sotah 8:6 in the Bavli: \"for the beginning of falling is flight\", and the Talmud there, 44, corrects it to \"for the beginning of flight is falling\"; and in the Yerushalmi Mishnah it reads \"for the beginning of flight is falling\". — And see Shabbat 21:3 in the Bavli: \"Beit Shammai say: one lifts bones and shells off the table, and Beit Hillel say: one takes the whole tray and shakes it\"; and in the Talmud there, 143, it reads: \"Rav Naḥman said: we have only that Beit Shammai follow R. Judah and Beit Hillel follow R. Simeon\"; while in the Mishnah in the Yerushalmi it reads: \"Beit Hillel say: one removes bones and shells from the table, and Beit Shammai say: one takes away the whole tray and shakes it.\" It is possible that in these two Mishnayot there were old versions, the one Palestinian, in proper order, and the other Babylonian, not corrected, which the Talmud explains in a fitting way. And the language of Rav Naḥman, \"we have only\" etc., points somewhat to two versions; and in Tosefta Shabbat 17 too it reads as in the Yerushalmi reading.",
+   "notes": {}
+  },
+  {
+   "start": "p243:5",
+   "kind": "p",
+   "en": "The Mishnah in the books of Mishnayot is sometimes in its version like the reading of the Mishnah in the Bavli, and sometimes like the reading of the Mishnah in the Yerushalmi. And the \"other versions\" found in it also come from the hands of late printers.{p243:5} In the order Tohorot too the Mishnah in the Mishnayot sometimes differs from the Mishnah in the Gemara, and it appears that in these places it was copied from the Palestinian Mishnah, which was lost in the course of time. — Some of the early commentators (and also some of the later ones) also had a vocalized Mishnah.{p243:6} — It is not known at what time the Mishnah editions came out by itself (and it is hard to believe that it is the very one that came out from Rabbi).",
+   "notes": {}
+  },
+  {
+   "start": "p243:13",
+   "kind": "p",
+   "en": "As to the relation between the Babylonian and the Palestinian Mishnah, we have already mentioned that their versions sometimes differ from each other. One should further remark on the language of the Mishnah in these two versions. It is known that the Yerushalmi in general has a light language; therefore it drops the alef at the beginning of a word, as R. Ba instead of R. Abba, Bun instead of Avin, *mar* instead of *amar*, *la* instead of *ella* etc.; it likewise drops the he before a quiescent vav, and often a quiescent vav also comes in place of an alef etc. This is found in the Palestinian Mishnah too: R. Le'azar instead of R. Eleazar, R. Yuda or R. Yudah instead of R. Judah, *lokhal* instead of *le'ekhol* etc. And most proper names that come in the Bavli with an alef at the end are in the Yerushalmi with a he: Akivah, Ḥananiah etc. — The Babylonian Mishnah follows the order customary in the Babylonian Talmud, and this is close to the language of Scripture: Eleazar, Judah, *le'ekhol* etc. Moreover the Babylonian Mishnah is built on the ways of the language that were fixed after the close of the Holy Scriptures (we will speak of this, God willing, in Part Three), while the Palestinian Mishnah sometimes has another way in this; and therefore they said, Bava Kamma 6, on the language of the Mishnah \"*ḥav* the one who does damage\", and not \"*ḥayyav*\" (and in the same way they built this root in the days of the Mishnah and the Talmud): \"this Tanna is a Palestinian, who teaches a light language.\"",
+   "notes": {}
+  },
+  {
+   "start": "p243:28",
+   "kind": "p",
+   "en": "In the matter of writing with full and defective spellings too there is a difference between the Palestinian Mishnah and the Babylonian Mishnah. The Palestinian Mishnah for the most part writes a quiescent letter even after a short vowel, as *shniyyim*, *avyin*, *tizzara*, *shenitaivah*, *nidyirah* etc., while the Babylonian Mishnah keeps the order of the language; therefore it has *shenayim*, *avin*, *tizzara*, *shenittaivah*, *nidyerah* etc.",
+   "notes": {}
+  },
+  {
+   "start": "p244:2",
+   "kind": "p",
+   "en": "There is further a difference in pronunciation between the Palestinian and the Babylonian Mishnah, and this difference stems from the pronunciation of the Galileans, which is slack, and from the pronunciation of the Babylonians, which is strong. The Galileans soften the ḥet and the ayin, and they likewise sometimes pronounce the bet like a vav, the pe like a vav or a bet, and the mem like a bet; while the Babylonians keep the proper pronunciation of the words.{p244:7} And the Mishnah editions follows the Bavli in writing and pronunciation.",
+   "notes": {}
+  },
+  {
+   "start": "p244:8",
+   "kind": "p",
+   "en": "Now the changes in writing and pronunciation do not stem from different ancient versions, but from the hands of the scribes, according to whether they were men of the Land of Israel or men of Babylonia. It is possible that the changes of full for defective spellings came from the hands of late scribes who were accustomed to this, as is known to readers of manuscripts; and from the Babylonian Mishnah, which was printed often, and likewise from the Mishnah editions, they corrected and removed the full spellings that went against the ways of the language.",
+   "notes": {}
+  },
+  {
+   "start": "p244:13",
+   "kind": "p",
+   "en": "So that the reader may understand the difference of the versions between the Bavli, the Yerushalmi and the Mishnah editions, we have set out here (although the chief place of this section is in Part Two) the differences found in these versions in the order Zera'im, following the order of the tractates, and also the differences found in the versions that lay before the early commentators. We have not recorded the differences between the Bavli and the Yerushalmi in full and defective spellings, as when the Mishnah of the Yerushalmi reads Le'azar, *lokhal* etc., for all these are understood by themselves from what we have mentioned.",
+   "notes": {}
+  },
+  {
+   "start": "p244:19",
+   "kind": "h",
+   "en": "Berakhot, Chapters 1 and 2",
+   "notes": {}
+  },
+  {
+   "start": "p244:20",
+   "kind": "p",
+   "en": "Chapter 1, Mishnah 1: \"And not only this did they say.\" So it is in the Mishnah in the Babylonian and the Palestinian Gemara (but in the Palestinian Mishnah it reads \"not\", and in the citation [of the Mishnah at the head of the discussion in the Yerushalmi Gemara] \"and not\"; see below); in the Mishnah editions \"and not only this, but\"; and in the Mishnah of the first printed edition \"not only this\".",
+   "notes": {}
+  },
+  {
+   "start": "p244:24",
+   "kind": "p",
+   "en": "Ibid.: \"But everything about which the Sages said\": so it is in the Babylonian Mishnah and in the Mishnah editions. But in the Yerushalmi and in the Mishnah of the first printed edition: \"but all that they said\".",
+   "notes": {}
+  },
+  {
+   "start": "p244:26",
+   "kind": "p",
+   "en": "Ibid.: \"The burning of fats and limbs, their commandment\" etc.: so it is in the Mishnah editions, in the Mishnah of the first printed edition and in the Babylonian and Palestinian Mishnah; but in the Yerushalmi the citation reads: \"And not only this, but etc.: the burning of fats and limbs and the eating of the Passover offerings, their commandment is until dawn rises. We teach 'the eating of the Passover offerings'; some do not teach 'the eating of the Passover offerings'. Who teaches 'the eating of the Passover offerings'? The Sages. And who does not teach 'the eating of the Passover offerings'? R. Eliezer\" (see Bavli 9). Here you have it clearly that in the Palestinian Mishnah the reading was \"and the eating of the Passover offerings\"; and wherever the Yerushalmi says on the Mishnah \"we teach\", the intention is the Mishnah as it lies before us (see above, p. 217, on the Mishnah of Pe'ah 3:1 and Shabbat 4:1). And the scribes corrected and dropped these words \"and the eating of the Passover offerings\" from the Mishnah. — See further there in the Yerushalmi: \"Rav Huna said: and there is no 'eating of the Passover offerings' even according to the Sages, for we teach: the Passover offering after midnight renders the hands unclean\"; and by this the reading \"and the eating of the Passover offerings\" holds according to all opinions.",
+   "notes": {}
+  },
+  {
+   "start": "p245:2",
+   "kind": "p",
+   "en": "Ibid., Mishnah 2: \"Between blue and *karti*\": Bavli fol. 9, and the Mishnah editions and the first printing. And in the Yerushalmi \"between blue and *karatan*\", and so it is in the citation.",
+   "notes": {}
+  },
+  {
+   "start": "p245:4",
+   "kind": "p",
+   "en": "Ibid.: \"And completes it until sunrise\": so it is in the Bavli, and in the Mishnah editions and the first printing. And in the Palestinian Mishnah: \"R. Eliezer says: between blue and *karatan*, with sunrise\"; and in the citation \"*karatan*, until sunrise\".",
+   "notes": {}
+  },
+  {
+   "start": "p245:7",
+   "kind": "p",
+   "en": "Ibid.: \"Like a man who reads in the Torah\": the Babylonian Mishnah and the Mishnah editions. And in the Yerushalmi and in the Mishnah of the first printed edition \"like a man that reads\" etc.",
+   "notes": {}
+  },
+  {
+   "start": "p245:9",
+   "kind": "p",
+   "en": "Ibid., Mishnah 3: Bavli fol. 10: \"Beit Shammai say: in the evening etc. he should recline and recite; [in the morning] he should stand; and Beit Hillel say: he recites\" etc., always in the singular; and in the Yerushalmi \"they should recline, they should recite, they should stand\", \"they recite\", in the plural; and so it is in the Mishnah of the first printed edition (there too \"*yikru*\"); and in the Mishnah editions \"they should recline, they should recite, and they should stand\", and in the words of Beit Hillel the singular: \"every man recites\".",
+   "notes": {}
+  },
+  {
+   "start": "p245:13",
+   "kind": "p",
+   "en": "Further there: \"R. Tarfon said: I was\" etc. All this is not in the Palestinian Mishnah, but it appears clearly that it fell out through an error of the scribes, for in the citation the Mishnah has \"R. Tarfon said: I was\" etc., as it is in the Mishnah in the Bavli.",
+   "notes": {}
+  },
+  {
+   "start": "p245:16",
+   "kind": "p",
+   "en": "Ibid., Mishnah 5: \"R. Eleazar ben Azariah said\": so it is in all our Mishnayot; and in the Palestinian Mishnah \"R. Eleazar ben Azariah said to them\".",
+   "notes": {}
+  },
+  {
+   "start": "p245:18",
+   "kind": "p",
+   "en": "Ibid.: \"'All the days of your life' — to include the days of the Messiah\": so it is in all our Mishnayot; but in the Palestinian Mishnah, and likewise in the citation: \"'All the days of your life' — the world to come; to include the days of the Messiah\". And this is a new thing, for according to the reading of the Yerushalmi the world to come and the days of the Messiah are one, while from our Talmud it follows clearly in several places that the days of the Messiah and the world to come are distinct from each other, as the commentators have discussed at length.",
+   "notes": {}
+  },
+  {
+   "start": "p245:23",
+   "kind": "p",
+   "en": "Chapter 2, Mishnah 1: \"If he directed his heart, he has fulfilled his obligation\": in the Babylonian Mishnah, fol. 19.⚠1 And the Mishnah editions, the Mishnah of the first printed edition and the Palestinian Mishnah add: \"and if not, he has not fulfilled his obligation\".",
+   "notes": {
+    "1": {
+     "he": "במשנה בבלית ד' י\"ט",
+     "note": "Printed י\"ט (19); in the Bavli this mishnah (Berakhot 2:1) stands at 13a. Kept as printed."
+    }
+   }
+  },
+  {
+   "start": "p245:25",
+   "kind": "p",
+   "en": "Mishnah 2: \"So that he may accept upon himself\": so it is in the Babylonian Mishnah, in the Mishnah of the first printed edition and in the Palestinian Mishnah. And in the Mishnah editions \"but so that he may accept\", and in the citation in the Yerushalmi \"but that he may accept\"; and it appears that the Mishnah editions is composed of the Palestinian Mishnah and of the Mishnah of the citation.",
+   "notes": {}
+  },
+  {
+   "start": "p245:28",
+   "kind": "p",
+   "en": "Mishnah 3: \"One who recites the Shema and did not make it audible to his ear has fulfilled his obligation; R. Yose says\" etc.: so it is in all our Mishnayot and in the Palestinian Mishnah. And in the citation there the Mishnah is brought in these words: \"One who recites the Shema: R. Yuda says, he has fulfilled his obligation; R. Yose says, he has not fulfilled his obligation. If he recited and was not exact in its letters: R. Yose says, he has fulfilled his obligation; R. Judah says, he has not fulfilled his obligation\" etc. \"Rav said: the halakhah follows the words of both of them, to be lenient. Why so? What do we say?\" (that is: without this, what would we say, and why did Rav need to let us hear this?) \"The anonymous Mishnah and R. Yose — the halakhah follows the anonymous Mishnah; R. Yose and R. Judah — [the halakhah follows] R. Yose. So why did Rav need to say 'the halakhah follows the words of both of them, to be lenient'? Only because he heard that R. Ḥiyya teaches it in the name of R. Meir; for that reason he needed to say 'the halakhah follows the words of both of them, to be lenient'.\" Thus far. Now everyone who sees it will be astonished at the confusion here. The citation brings the Mishnah \"One who recites the Shema etc.: R. Yuda says, he has not fulfilled his obligation\", and the Talmud objects against Rav \"Why so\" etc., \"The anonymous Mishnah and R. Yose — the halakhah follows the anonymous Mishnah\"; so the objector did not have before him the reading in the Mishnah \"R. Yuda says, he has fulfilled his obligation\". And also according to the words of the one who answers, \"because R. Ḥiyya teaches it in the name of R. Meir\" etc., the reading \"R. Yuda\" is not correct (and R. Isaac Alfasi brings in the Mishnah \"R. Meir says, he has fulfilled his obligation\", and that helps nothing, for the objector certainly read in the Mishnah neither R. Meir nor R. Yuda. He also erred greatly in this, that he did not bring the Mishnah as it stands in the Yerushalmi at the head of the chapter, where neither R. Meir nor R. Judah is mentioned). It appears clear that the Mishnah in the citation in the Yerushalmi is the Mishnah of R. Ḥiyya, and in the Yerushalmi Talmud read: \"because he heard that R. Ḥiyya teaches it in the name of R. Judah\". This is further proved by the passage below in the Yerushalmi there, \"a baraita according to R. Yudah\", where the reading is R. Judah; and so it is brought in the Babylonian Talmud, Berakhot 15: \"One who recites the Shema and did not make it audible to his ear has fulfilled his obligation — the words of R. Judah\"; and so it is proved from the discussion in Berakhot and Megillah 19, that it was known to them that this first Tanna opposite R. Yose is R. Judah. — And this saying of Rav, and the objection and the answer of the Yerushalmi, belong to the Mishnah taught at the head of the chapter; see below at the end of this tractate. — Now these two versions also crept into the Bavli: in the Mishnah, fol. 15, it reads \"One who recites etc. has fulfilled his obligation\" without the name of the speaker, and in the Talmud there: \"for we have learned [in the Mishnah]: One who recites etc. has fulfilled his obligation — the words of R. Judah\". It is possible that the word \"we have learned\" is an error, and read \"it was taught [in a baraita]\" (and in the Mishnah in the Gemara there the margin notes \"another version: the words of R. Judah\"). And it appears that the one is the Mishnah of Rabbi, and the other is this second version of the Yerushalmi, which is the Mishnah of R. Ḥiyya.",
+   "notes": {}
+  },
+  {
+   "start": "p246:20",
+   "kind": "p",
+   "en": "Ibid., Mishnah 5: \"And it happened that Rabban Gamaliel married a wife and recited [the Shema] on the first night; they said to him\" etc., \"that a bridegroom is exempt from reciting the Shema\": so it is in the Babylonian Mishnah. And in the Palestinian Mishnah: \"It happened etc. and he recited on the first night that he married etc., that a bridegroom is exempt from reciting the Shema on the first night\". And in the Mishnah editions: \"It happened that Rabban Gamaliel recited on the first night that he married etc., that a bridegroom is exempt from reciting the Shema on the first night\". And in the Mishnah of the first printed edition: \"And when Rabban Gamaliel married his wife, he recited on the first night that he married; they said to him etc., that a bridegroom is exempt from reciting the Shema on the first night\".",
+   "notes": {}
+  },
+  {
+   "start": "p246:26",
+   "kind": "p",
+   "en": "Ibid., Mishnayot 6 and 7: \"You taught us, our master\": so it is in the Babylonian Mishnah. And in the Mishnah editions and the Mishnah of the first printed edition \"Did you not teach us\" etc. And in the Palestinian Mishnah \"Our master, did you not teach us thus?\" And in the citation there, on Mishnah 6: \"You taught us, our master\", and on Mishnah 7: \"Did you not teach us, our master?\" —",
+   "notes": {}
+  },
+  {
+   "start": "p246:29",
+   "kind": "p",
+   "en": "Ibid., Mishnah 7: \"That one does not accept condolences for slaves\"; and the Mishnah of the first printed edition adds: \"and for maidservants\".",
+   "notes": {}
+  },
+  {
+   "start": "p246:31",
+   "kind": "p",
+   "en": "Chapter 3, Mishnah 1: \"One whose dead\" etc. In the opinion of Rashi this is Chapter 4, and \"The morning prayer\" is Chapter 3; see Tosafot 17, s.v. *Mi she-meto*. But in all the versions before us \"One whose dead\" is Chapter 3.",
+   "notes": {}
+  },
+  {
+   "start": "p246:34",
+   "kind": "p",
+   "en": "Ibid.: \"Is exempt from the recitation of the Shema, from prayer and from tefillin\": so it is in the Mishnah in the Gemara, in the Mishnah editions and in the Mishnah of the first printed edition. And in the Mishnah in the Gemara⚠1 there is further \"and from all the commandments stated in the Torah\", and this is not found in any of the other versions; and the students of R. Jonah wrote that so it is in an exact copy. And from the words of Tosafot, s.v. *Ellu ve-ellu*, it appears that they did not read \"and from prayer\", and so it is in the Palestinian Mishnah, and so *Tosafot Yom Tov* understood it; but whoever studies the Talmud there will see that the correct reading in the Palestinian Mishnah is \"is exempt from the recitation of the Shema and from prayer\", and that we do not read in the Mishnah at all \"and from tefillin\". For so it reads in the Yerushalmi Talmud there: \"One whose dead lies before him etc. It was taught: 'and from tefillin'; but on the first day he does not put on tefillin\" etc. Here you have it that the Yerushalmi did not read \"and from tefillin\" in the Mishnah; unless we say that an error fell into the Gemara and one should read \"and from prayer\". But from the continuation, \"but on the first day\" etc., it appears that the reading as it is in the Mishnah there is the principal one.",
+   "notes": {
+    "1": {
+     "he": "ובמשנה שבג' יש עוד ... וכן הוא במ' ירושלמית",
+     "note": "Frankel first says the Mishnah in the Gemara agrees with the other versions and then that 'the Mishnah in the Gemara' adds 'and from all the commandments'; 'שבג'' may be a misprint for another sigla. Rendered as printed."
+    }
+   }
+  }
+ ],
+ "footnotes": [
+  {
+   "page": "p242",
+   "n": "4",
+   "en": "The Babylonian Talmud was first printed in Venice in the year [5]280 [1520 CE]; see Wolf, *Bibliotheca Hebraea*, vol. 2, p. 896. And I have in my hands the Talmud printed in Amsterdam in the year *ot* [5]407 [1647 CE], and these \"other versions\" are not found there. But some \"other versions\" are old, and are sometimes brought in *Tosafot Yom Tov*.",
+   "notes": {}
+  },
+  {
+   "page": "p243",
+   "n": "5",
+   "en": "I have in my hands the Mishnah printed for the first time with the commentary of Maimonides; it is in the library of the Seminary, and it is very old and found only one in a city and two in a family [Jer 3:14]. At the end of the order Kodashim, which for some reason was printed after the order Tohorot, is found: \"Its completion was on Tuesday, the 11th of the month of Iyyar, [5]252 of the sixth millennium [1492 CE], here in Naples.\" And the name of the printer is also recorded there: \"Joshua Solomon of Soncino.\" This Mishnah sometimes differs in its version from the versions before us, and we will mark it below with the words \"Mishnah of the first printed edition\".",
+   "notes": {}
+  },
+  {
+   "page": "p243",
+   "n": "6",
+   "en": "Maharam of Rothenburg, in his commentary on the order Tohorot, which *Tosafot Yom Tov* copied (see his introduction to the order Tohorot), often brings the vocalized Mishnah. And the author of *Tosafot Yom Tov* too sometimes notes it. And R. Joseph of Candia [Delmedigo] testifies in his book *Mezaref la-Ḥokhmah*, fol. 10, that he saw manuscript Mishnayot with the accents.",
+   "notes": {}
+  },
+  {
+   "page": "p244",
+   "n": "7",
+   "en": "See our book *Vorstudien zu der Septuaginta*, § 19, for there we treated this at length.⚠1",
+   "notes": {
+    "1": {
+     "he": "הדיבור בו",
+     "note": "The last word is blurred in the scan; read בו (\"this\")."
+    }
+   }
+  }
+ ],
+ "report": "Pages p242-p246 (printed 221-225) proofread and translated: the end of the general section on the versions of the Mishnah and the start of the list of variants for Berakhot chs. 1-3. OCR fixes: lines merged or lost (p242:17, p244:3-4 'חוקה', p245:27 'שבציון.', p246 'הראשון.'), ג\"נ/ג\"כ, ד\"ט/ר\"מ, and many ח printed or read for ה (המשנה, המשיח, והך, הוא, התפילין, הנכונה), corrected by sense. Editor should check: ציון rendered as 'the citation' (the Mishnah quoted at the head of the Yerushalmi discussion); Berakhot 2:1 given as fol. 19 (should be 13); the reading 'ובמשנה שבג'' at p246:35; the faint last word of note 7."
+}

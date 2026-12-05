@@ -1,0 +1,478 @@
+# Part 26: The fifth generation: from Symmachus to R. Simeon ben Menasya; the end of Chapter Two
+# Write the alignment to part-26.align.txt (see scripts/seg_align.py)
+
+======== u2  (11 H, 12 E)
+H1: החכם הזה היה תלמידו של ר"מ ונשתבח מאוד בחריפת שכלו עירובין י"ג.
+H2: במשנה באה רק הלכה אחת על שם החכם הזה.
+H3: עירובין פ"ג מ"א. ועוד נזכר שני פעמים במשנה (ב"מ פ"ו מ"ה, חולין פ"ה מ"ג) ושם אמר בשם ר"מ.
+H4: ולאחר מות ר"מ לא רצה ר' יהודה להכניסו לבית המדרש ור' יוסי גער בו ואמר תורה מה תהא עליה (קידושין נ"ב נזיר מ"ט), ואז הראה סומכוס את חריפותו בשאלותיו לר' יהודה.
+H5: — עיקר הלכותיו של סומכוס הן בדיני ממונות אף שגם בשאר ענינים נודע כוחו.
+H6: והלכתו ב"ק מ"ו מפורסמת: שור שנגח את הפרה ונמצא עוברה בצדה וכו' משלם חצי נזק לפרה ורביע נזק לולד.
+H7: ובש"ס שם זו דברי סומכוס.
+H8: ומזה בכל הש"ס דסבירא לי' לסומכוס ממון המוטל בספק חולקין.
+H9: — כתובות נ"ב איתא שאל ר' נתן את סומכוס, ושם פ"א שאל ר' אבא את סומכוס וזה ר' אבא הוא רב (עיי' ערוך ערך רב בשם ר' האי) ואם כן חי סומכוס עד ימי רב.
+H10: — ובתוספתא נזכר סומכוס אך במקומות מעטים.
+H11: עיי' נגעים פ"א איזה הירוק שבירוקים סומכוס אומר ככנף טווס, והובא ירושלמי סוכה פ"ג סוף הל' ו'⟦1⟧.
+
+E1: This sage was a disciple of R. Meir and was greatly praised for the sharpness of his mind, Eruvin 13.
+E2: In the Mishnah only one halakhah comes in the name of this sage, Eruvin 3:1.
+E3: He is mentioned twice more in the Mishnah (Bava Metzia 6:5, Chullin 5:3), and there he speaks in the name of R. Meir.
+E4: After the death of R. Meir, R. Judah did not want to let him into the house of study, and R. Yose rebuked him and said: "What will become of the Torah?"
+E5: (Kiddushin 52, Nazir 49); and then Symmachus showed his sharpness in his questions to R. Judah.
+E6: — The main part of Symmachus' halakhot is in civil law, although in other matters too his power was known.
+E7: His halakhah in Bava Kamma 46 is famous: "An ox that gored a cow, and its fetus was found beside it etc., he pays half damages for the cow and a quarter damages for the young"; and in the Talmud there: "This is the opinion of Symmachus."
+E8: From this [it is held] throughout the Talmud that Symmachus holds: money whose ownership is in doubt is divided.
+E9: — Ketubot 52 has: "R. Nathan asked Symmachus", and there, 81: "R. Abba asked Symmachus"; and this R. Abba is Rav (see the *Arukh*, entry *Rav*, in the name of R. Hai); and if so, Symmachus lived until the days of Rav.
+E10: — In the Tosefta Symmachus is mentioned in only a few places.
+E11: See Nega'im 1: "Which is the greenest of greens?
+E12: Symmachus says: like a peacock's wing"; and it is cited in Yerushalmi Sukkah 3, end of halakhah 6{1}.
+
+======== u4  (5 H, 5 E)
+H1: ר' יוסי בן יהודה (בן אלעאי עיי' נדרים פ"ח מ"ה מ"ו מנחות ד' ס"ג) היה חברו של רבי ונראה דהוה קצת קשיש מניה עיי פסחים קי"ב.
+H2: ר' יוסי זה נזכר במשנה בד' סדרים⟦2⟧.
+H3: ובשני סדרים זרעים וטהרות לא הובא מאמר במשנה בשמו, אבל גם בסדרים אלה רבו הלכותיו בתוספתא.
+H4: — ר' יוסי הוא בעל מחלקותו של רבי והרבה מהלכותיו הם בפלוגתא עם רבי (עיי' תוספתא מעשרות פ"א והובאה ביצה י"ג, ש"ס שבת י"ח, תוספתא שם פי"ד ורבי השיב עליו שתי תשובות, ש"ס עירובין ל', סוכה נ', זבחים ס"ב, כריתות ב', ובתוספתא סדר טהרות בכמה מקומות).
+H5: — אבל אמר ג"כ הלכות אשר אין מי שיחלוק עליהם עיי' תמורה פ"ב מ"ג, ולפעמים בא במחלוקת עם תנאים אחרים.
+
+E1: R. Yose ben Judah (ben Ilai; see Nedarim 8:5, 6, Menachot 63) was a colleague of Rabbi, and it appears that he was somewhat older than him; see Pesachim 112.
+E2: This R. Yose is mentioned in the Mishnah in four orders{2}.
+E3: In the two orders Zera'im and Tohorot no saying is brought in his name in the Mishnah, but in these orders too his halakhot are many in the Tosefta.
+E4: — R. Yose is Rabbi's opponent in dispute, and many of his halakhot are in dispute with Rabbi (see Tosefta Ma'aserot 1, cited in Beitzah 13; the Talmud, Shabbat 18; the Tosefta there, 14, where Rabbi gave him two replies; the Talmud, Eruvin 30, Sukkah 50, Zevachim 62, Keritot 2; and in the Tosefta of the order Tohorot in several places).
+E5: — But he also stated halakhot that no one disputes; see Temurah 2:3; and sometimes he comes in dispute with other Tannaim.
+
+======== u5  (7 H, 9 E)
+H1: מהלכותיו המפורסמות: שבת ה' נעץ קנה ברה"ר ובראשו טרסקל וזרק ונח על גביו חייב.
+H2: — יומא פ"ה אך את שבתותי תשמרו יכול לכל ת"ל אך חלק.
+H3: — שם פ"ח דיו לטבילה שהיא באחרונה (טבילה בזמנה לאו מצוה).
+H4: — סוכה נ' החליל דוחה את השבת.
+H5: — מכות ו' חבר אין צריך התראה.
+H6: — חולין י"ח במשנה מלא חוט על פני רובו, ושם בברייתא השוחט בשאר טבעות אע"פ שאין מקיפות את כל הקנה שחיטתו כשרה.
+H7: — שם מ"ג ר' יוסי בן יהודה אומר אף נקבה המרה.
+
+E1: Of his famous halakhot: Shabbat 5: "If he stuck a reed in the public domain, with a basket on its top, and threw [an object] and it came to rest on it, he is liable."
+E2: — Yoma 85: "'But (*akh*) My Sabbaths you shall keep' [Exod 31:13]
+E3: — could it be for all?
+E4: Scripture says *akh*, dividing."
+E5: — There 88: "It suffices for the immersion that it be at the last" (immersion at its proper time is not a mitzvah).
+E6: — Sukkah 50: "The flute overrides the Sabbath."
+E7: — Makkot 6: "A scholar (*ḥaver*) needs no warning."
+E8: — Chullin 18, in the Mishnah: "the full width of a thread over the greater part of it"; and there in the baraita: "One who slaughters at the other rings, even though they do not encircle the whole windpipe, his slaughter is valid."
+E9: — There 43: "R. Yose ben Judah says: also [if] the gall-bladder is pierced."
+
+======== u6  (2 H, 4 E)
+H1: מאמריו בהגדה: תענית ט' ג' פרנסים טובים עמדו לישראל וג' מתנות טובות ניתנו על ידם וכו'.
+H2: — ב"מ מ"ט מה ת"ל הין צדק והלוא הין בכלל איפה היה אלא לומר לך שיהא הן שלך צדק ולאו שלך צדק.
+
+E1: His sayings in aggadah: Ta'anit 9: "Three good providers arose for Israel, and three good gifts were given through them etc."
+E2: — Bava Metzia 49: "What does Scripture mean by 'a just *hin*' [Lev 19:36]?
+E3: Is not the *hin* included in the *ephah*?
+E4: Rather, to tell you that your 'yes' (*hen*) should be just and your 'no' should be just."
+
+======== u7  (5 H, 4 E)
+H1: ר' שמעון בן יהודה⟦3⟧.
+H2: מהחכם הזה מצינו לבד מאמרים אשר אמר בשם אחרים ורובם בשם ר"ש.
+H3: וכבר בא מהם מכות פ"ג מ"ו, שבועות פ"א מ"ה, נגעים פ"י מ"ח.
+H4: ואמר ג"כ משום ר"ש תוספתא מעשרות פ"ז, אהלות פ"ז.
+H5: משום ר' יוסי מ"ש פ"ג, משום ר"א בן שמעון כלאים פ"ג.
+
+E1: R. Simeon ben Judah{3}.
+E2: Of this sage we have found only sayings that he said in the name of others, most of them in the name of R. Simeon.
+E3: Some of them already come [in the Mishnah]: Makkot 3:6, Shevuot 1:5, Nega'im 10:8.
+E4: He also spoke in the name of R. Simeon in Tosefta Ma'aserot 7⚠1 and Ohalot 7; in the name of R. Yose, Ma'aser Sheni 3; in the name of R. Eleazar ben Simeon, Kil'ayim 3.
+
+======== u8  (2 H, 1 E)
+H1: ר' אלעזר בן יהודה נזכר במשנה אהלות פ"ג מ"ה.
+H2: וחולק שם על ר' עקיבא ור' ישמעאל (ושם נראה קצת שלא היה בנו של ר' יהודה בן אלעאי עיי"ש), זבים פ"א מ"א.
+
+E1: R. Eleazar ben Judah is mentioned in the Mishnah, Ohalot 3:5, and disputes there with R. Akiva and R. Ishmael (and from there it appears somewhat that he was not the son of R. Judah ben Ilai; see there), Zavim 1:1.
+
+======== u10  (4 H, 4 E)
+H1: ר' יוסי בן חלפתא אמר שבת קי"ח ה' בעילות בעלתי ונטעתי ה' ארזים, ר' ישמעאל, ור' אלעזר, ר' חלפתא, ר' אבטילס, ור' מנחם.
+H2: ומכל אלה החכמים לא נזכרו במשנה כ"א ר' מנחם יומא פ"ד מ"ג.
+H3: ויש מקום ספק אם הוא ר' מנחם בנו של ר' יוסי⟦4⟧.
+H4: במגילה כ"ו איתא על המתניתין דהתם זה דברי ר' מנחם בר יוסי סתימתאה עיי' רש"י שם (ועיי' לקמן פ"ג).
+
+E1: R. Yose ben Ḥalafta said (Shabbat 118): "Five times have I had intercourse, and I planted five cedars": R. Ishmael, R. Eleazar, R. Ḥalafta, R. Avtilas and R. Menaḥem.
+E2: And of all these sages none is mentioned in the Mishnah except R. Menaḥem, Yoma 4:3.
+E3: And there is room for doubt whether he is R. Menaḥem the son of R. Yose{4}.
+E4: In Megillah 26 it is said about the Mishnah there: "This is the opinion of R. Menaḥem bar Yose, the *Setimta'ah*"; see Rashi there (and see below, chapter 3).
+
+======== u12  (4 H, 4 E)
+H1: ר' אלעזר בנו של ר' שמעון בן יוחאי היה חבר לרבי ולמד עמו אצל רשב"ג ור' יהושע בן קרחה ורשב"ג (ב"מ פ"ד).
+H2: ונזכר במשנה ביצה פ"ד מ"ה, נגעים פי"ב מ"ג (ושם חולק על ר' ישמעאל ור' עקיבא).
+H3: ור"א חולק לרוב עם רבי.
+H4: ונמצאו לו הלכות מחודדות ובפרט במחלקותיו עם רבי. —
+
+E1: R. Eleazar, the son of R. Simeon ben Yoḥai, was a colleague of Rabbi and studied together with him under Rabban Simeon ben Gamaliel and R. Joshua ben Korḥa and Rabban Simeon ben Gamaliel⚠2 (Bava Metzia 84).
+E2: He is mentioned in the Mishnah, Beitzah 4:5, Nega'im 12:3 (and there he disputes with R. Ishmael and R. Akiva).
+E3: R. Eleazar mostly disputes with Rabbi.
+E4: Sharp halakhot of his are found, especially in his disputes with Rabbi. —
+
+======== u13  (6 H, 6 E)
+H1: מהלכותיו המפורסמות: סוכה ל"ג אין ממעטין ביו"ט משום ראב"ש אמרו ממעטין.
+H2: — יבמות ע"ב בזמנו אינו מולין אלא ביום שלא בזמנו מולין ביום ובלילה.
+H3: — קידושין ל"ח כל מצוה שנצטוה ישראל קודם כניסתן לארץ נוהגת בין בארץ בין בח"ל לאחר כניסתן לארץ אינו נוהגת אלא בארץ חוץ מן השמטת כספים ושילוח עבדים.
+H4: — סנהדרין ע"ד מחלל שבת ניתן להצילו בנפשו.
+H5: — זבחים ס"ה אמר ראב"ש שמעתי שמבדילין בחטאת העוף.
+H6: — מנחות צ"ח צפון ודרום היו מונחין.
+
+E1: Of his famous halakhot: Sukkah 33: "One may not reduce [the berries of the myrtle] on the festival; in the name of R. Eleazar ben Simeon they said: one may reduce."
+E2: — Yevamot 72: "At its proper time, one circumcises only by day; not at its proper time, one circumcises by day and by night."
+E3: — Kiddushin 38: "Every commandment that Israel was commanded before their entry into the Land applies both in the Land and outside the Land; [every commandment] after their entry into the Land applies only in the Land, except for the release of debts and the freeing of slaves."
+E4: — Sanhedrin 74: "One who desecrates the Sabbath may be stopped at the cost of his life."
+E5: — Zevachim 65: "R. Eleazar ben Simeon said: I have heard that one separates [the head] in a bird sin-offering."
+E6: — Menachot 98: "They were placed north and south."
+
+======== u14  (2 H, 1 E)
+H1: קורותיו של ר"א עיי' ב"מ פ"ג וכו'.
+H2: ועיי' תענית כ' עובדא דר"א כשבא ממגדל גדור מבית רבו וכו' עד נכנס לבית המדרש ואמר לעולם יהא אדם רך כקנה ואל יהא קשה כארז.
+
+E1: For his history see Bava Metzia 83 etc. And see Ta'anit 20, the story of R. Eleazar when he came from Migdal Gedor, from his master's house etc., until "he entered the house of study and said: A man should always be soft as a reed and not hard as a cedar."
+
+======== u16  (15 H, 19 E)
+H1: ר' שמעון בן אלעזר
+H2: — ונראה שהוא ר' אלעזר בן שמוע⟦5⟧
+H3: — היה תלמיד ר"מ עיי' חולין ו' ואמר פעמים אין מספר הלכה משמו, גם אמר הלכות משום תנאים אחרים.
+H4: ומצינו לו לא נחלקו וכו' עיי' ביצה י"ט, יבמות קי"ח ובמ"א.
+H5: — תוספתא מ"ש פ"ב אמר משום שמאי הזקן (ובמשנה שם פ"ב מ"ט איתא סתם הך דשמאי הזקן).
+H6: — בעל מחלקותו הוא לרוב רבי.
+H7: רשב"א נזכר במשנה כלאים פ"ט מ"ח נלוז ומליז הוא את אביו שבשמים (עיי' לקמן חלק ב') ועוד באיזה מקומות.
+H8: ובסדר נזיקין וקדשים לא נזכר במשנה אבל יש לו הלכות עמוקות בס' נזיקין עיי' ב"ק י"ד ד' כללות היה רשב"א אומר בניזקין, כל שהוא רשות הניזק ולא המזיק חייב בכל למזיק ולא לניזק וכו'.
+H9: — שם צ"ד כלל זה אמר רשב"א כל שבח שהשביח גזלן ידו על העליונה וכו'.
+H10: — ב"מ ד' סלעין דינרין מלוה אומר חמש ולוה אומר שלש הואיל והודה במקצת הטענה ישבע (ור"א חולק שם על ר"ע עיי"ש בתו').
+H11: — בדיני יאוש יש לו כמה הלכות עיי"ש ד' כ"א במשנה רשב"א אומר כל כלי אנפוריא אין חייב להכריז.
+H12: ד' כ"ד המציל מן הארי מן הדוב ומן הנמר וכו'.
+H13: המוצא בסרטיא ופלטיא גדולה ובכל מקום שהרבים מצויים שם הרי אלו שלו מפני שהבעלים מתיאשים מהן.
+H14: — שם ע"ט השוכר את החמור והבריקה או שנשתטתה אומר לו הרי שלך לפניך רשב"א אומר השוכר את החמור והבריקה או שנשתטתה חייב להעמיד לו חמור.
+H15: — שם ק"א היורד לתוך חורבתו של חברו ובנאה שלא ברשותו ואמר לו עצי ואבני אני נוטל רשב"א אומר שומעין לו.
+
+E1: R. Simeon ben Eleazar
+E2: — and it appears that he [his father] is R. Eleazar ben Shammua{5}
+E3: — was a disciple of R. Meir (see Chullin 6), and said halakhot in his name times without number.
+E4: He also said halakhot in the name of other Tannaim.
+E5: And we find from him [the formula] "they did not dispute etc."; see Beitzah 19, Yevamot 118 and elsewhere.
+E6: — In Tosefta Ma'aser Sheni 2 he spoke in the name of Shammai the Elder (and in the Mishnah there, 2:9, this [ruling] of Shammai the Elder comes anonymously).
+E7: — His opponent in dispute is mostly Rabbi.
+E8: R. Simeon ben Eleazar is mentioned in the Mishnah, Kil'ayim 9:8: "[*sha'atnez*:] he is perverse (*naloz*) and turns his Father in heaven against him" (see below, part 2), and in some other places.
+E9: In the orders Nezikin and Kodashim he is not mentioned in the Mishnah, but he has deep halakhot in the order Nezikin.
+E10: See Bava Kamma 14: "R. Simeon ben Eleazar used to state four general rules in damages: whatever is the domain of the injured party and not of the one who causes the damage, he is liable for everything; of the one who causes the damage and not of the injured party etc."
+E11: — There 94: "This general rule R. Simeon ben Eleazar stated: any improvement that a robber has made, his hand is uppermost etc."
+E12: — Bava Metzia 4: "*Sela'in*, *dinarin*: the lender says five and the borrower says three; since he admitted part of the claim, he must swear" (and R. Eleazar disputes there with R. Akiva; see there in Tosafot).
+E13: — In the laws of the owner's despair [of recovering a lost object] he has several halakhot; see there, 21, in the Mishnah: "R. Simeon ben Eleazar says: any *anpuria* vessels
+E14: — one is not obliged to announce them."
+E15: Page 24: "One who rescues from the lion, from the bear and from the leopard etc.; one who finds [an object] in a highway or a great square or in any place where the many are found, these belong to him, because the owners despair of them."
+E16: — There 79: "One who hires a donkey and it went blind or became mad, he says to him: here is yours before you.
+E17: R. Simeon ben Eleazar says: one who hires a donkey and it went blind or became mad must supply him a donkey."
+E18: — There 101: "One who goes down into his fellow's ruin and builds it without his permission, and says to him: I take my timber and my stones
+E19: — R. Simeon ben Eleazar says: one listens to him."
+
+======== u17  (4 H, 4 E)
+H1: ומצינו לרשב"א שחקר ג"כ בקדמוניות.
+H2: עיי' תוספתא ר"ה פ"א בראשונה היו משיאין משואות וכו' רשב"א אומר אף בהרי מכמר בתבור וחברותיה.
+H3: — סנהדרין פ"ט והובא בש"ס שם מ"ה, אבן היתה שם משוי שני בני אדם וכו'.
+H4: — ועיי' בתוספתא פאה פ"ד, כתובות פ"ג רשב"א אומר אף אלכסנדריא של מצרים בראשונה וכו' ובבבלי כתובות כ"ה איתא אמר רשב"ג⟦6⟧.
+
+E1: We also find that R. Simeon ben Eleazar inquired into antiquities.
+E2: See Tosefta Rosh Hashanah 1: "At first they would light beacons etc.; R. Simeon ben Eleazar says: also on the mountains of Mikhvar, on Tabor and its fellows."
+E3: — Sanhedrin 9, cited in the Talmud there, 45: "There was a stone there, a load for two men etc."
+E4: — And see in Tosefta Pe'ah 4, Ketubot 3: "R. Simeon ben Eleazar says: Alexandria of Egypt too, at first etc."; and in the Bavli, Ketubot 25, it says: "Rabban Simeon ben Gamaliel said"{6}.
+
+======== u18  (3 H, 6 E)
+H1: לרשב"א היו ויכוחים הרבה עם הכותים עיי' ירושלמי יבמות פ"א הל' ו' אתייא דבית שמאי כאילו כותייאי וכו' שהם מיבנין את הארוסות ומוציאין את הנשואות דאינון דורשין חוצה החיצונה וכו' תני רשב"א נומתי לסופרי כותים מי גרם לכם טעות דלית אתון דורשין כר' נחמיה דתנא ר' נחמיה כל דבר שצריך למ"ד בתחילתה ולא ניתן לו ניתן לו ה"א בסופה.
+H2: — עוד שם סוטה פ"ז הל' ג' אמר ר' אלעזר בן שמעון נמתי לסופרי כותיים זייפתן תורתכם ולא הועלתם לעצמיכם כלום שהכתבתם בתורתכם אצל אלוני מורה שכם וכו' (עיי' בבלי שם ל"ג).
+H3: וכבר שערנו במ"א שגם במאמר זה דסוטה צ"ל ר' שמעון בן אלעזר כי על ידו נתגלגל הדבר שגזרו על הכותים (עיי' חולין ו') והוא נשא ונתן הרבה עמהם⟦7⟧.
+
+E1: R. Simeon ben Eleazar had many disputations with the Samaritans.
+E2: See Yerushalmi Yevamot 1:6: "[The view] of Beit Shammai turns out to be like that of the Samaritans etc., for they perform levirate marriage with the betrothed women and release the married ones, since they interpret 'outside' [Deut 25:5] as the outer one etc. R. Simeon ben Eleazar taught: I said to the scribes of the Samaritans: What caused you to err?
+E3: That you do not interpret like R. Nehemiah.
+E4: For R. Nehemiah taught: Any word that needs a *lamed* at its beginning and was not given one is given a *he* at its end."
+E5: — Also there, Sotah 7:3: "R. Eleazar ben Simeon said: I said to the scribes of the Samaritans: You have falsified your Torah and gained nothing for yourselves, for you wrote in your Torah 'beside the oaks of Moreh, Shechem' [cf. Deut 11:30] etc." (see the Bavli there, 33).
+E6: We have already conjectured elsewhere that in this saying of Sotah too one must read R. Simeon ben Eleazar, for it was through him that the matter came about that they issued a decree against the Samaritans (see Chullin 6), and he dealt much with them{7}.
+
+======== u20  (6 H, 7 E)
+H1: בירושלמי מ"ש סוף פ"ב איתא עדה קדושה ר' יוסי בן המשולם ור' שמעון בן מנסיא (ועיי' קהלת רבה פ' ראה חיים עם האשה), א"כ חי בדור הזה עיי' לקמן ר' שמעון בן מנסיא.
+H2: ויותר מזה מבורר תוספתא אהלות פ"ב והובא חולין נ"ז שהשיב לו רשב"א, ורשב"א היה כמבואר במאמר הקודם בדור הזה.
+H3: — לר' יוסי נמצאו איזה הלכות במשנה ובתוספתא, הגדולות בהן הן: בכורות פ"ג מ"ג השוחט את הבכור עושה מקום בקופיץ וכו'.
+H4: — שם פ"ו מ"א יבשה שתהא נפרכת (וממנה למדו לריאה חולין מ"ו ולמינים שבלולב סוכה כ"ט עיי"ש בפוסקים).
+H5: — ר' יוסי חולק עם ת"ק בדברי ר' יהושע תרומות פ"ד מ"ז⟦8⟧.
+H6: והעיד משום ר' יוחנן אחיו שאמר משום ר' אלעזר בן חסמא גיטין ס"ב.
+
+E1: In Yerushalmi Ma'aser Sheni, end of chapter 2, it says: "The holy congregation: R. Yose ben ha-Meshullam and R. Simeon ben Menasya" (and see Kohelet Rabbah on "Enjoy life with the woman" [Eccl 9:9]); if so, he lived in this generation (see below, R. Simeon ben Menasya).
+E2: Still clearer is Tosefta Ohalot 2, cited in Chullin 57, that R. Simeon ben Eleazar answered him; and R. Simeon ben Eleazar was of this generation, as explained in the preceding article.
+E3: — Of R. Yose some halakhot are found in the Mishnah and the Tosefta; the greatest of them are: Bekhorot 3:3: "One who slaughters the firstling makes a place with a cleaver etc."
+E4: — There 6:1: "[What is] dry?
+E5: Such that it crumbles" (and from it they derived [the rule] for the lung, Chullin 46, and for the species of the lulav, Sukkah 29; see there in the codifiers).
+E6: — R. Yose disputes with the first Tanna over the words of R. Joshua, Terumot 4:7{8}.
+E7: And he testified in the name of R. Yoḥanan his brother, who said in the name of R. Eleazar ben Ḥisma, Gittin 62.
+
+======== u22  (6 H, 6 E)
+H1: החכם הזה נזכר במשנה חגיגה פ"א מ"ז.
+H2: אבל יש פה ספק אם המאמר הזה נסדר בעצם ובראשונה בתוך המשנה, כי נראה שהוא הוספה מידי אחרונים אשר הוסיפו לפעמים על המשנה וכמו שיבואר להלן פ"ג.
+H3: — בזמן של ר' שמעון זה כלו' מתי חי נפלו ספיקות הרבה עיי' רש"י ביצה כ"ז ע"א וכו'⟦9⟧.
+H4: — ומצינו לו איזה הלכות.
+H5: הגדולות שבהן כתובות כ"ט ולו תהיה לאשה אשה הראוייה לקיימה.
+H6: — ב"ב קל"ב הרי שהלך בנו למדינת הים ושמע שמת בנו ועמד וכתב נכסיו לאחרים ואח"כ בא בנו אין מתנתו מתנה.
+
+E1: This sage is mentioned in the Mishnah, Chagigah 1:7.
+E2: But there is doubt here whether this saying was arranged in the Mishnah originally and from the first, for it appears to be an addition from the hands of later [scholars], who sometimes added to the Mishnah, as will be explained below, chapter 3.
+E3: — About the time of this R. Simeon, that is, when he lived, many doubts have arisen; see Rashi, Beitzah 27a etc.{9}
+E4: — We find some halakhot of his.
+E5: The greatest of them: Ketubot 29: "'And she shall be his wife' [Deut 22:29]: a wife who is fit to be kept [by him]."
+E6: — Bava Batra 132: "If his son went abroad, and he heard that his son had died, and he arose and wrote his property over to others, and afterwards his son came, his gift is no gift."
+
+======== u23  (1 H, 1 E)
+H1: ויש לנו להזכיר עוד איזה חכמים.
+
+E1: We must still mention some [more] sages.
+
+======== u24  (11 H, 11 E)
+H1: ר' יהודה בן תימא.
+H2: התנא זה נזכר אבות פ"ה מ"כ (ושם בלא כנוי רבי).
+H3: וכבר הערנו לעיל במאמר ר' נתן על מסדר זה הפרק.
+H4: וגם יש מקום ספק אם המאמר יהודה בן תימא בא פה מן המסדר עצמו או אם הוא הוספה מאוחרת.
+H5: וכבר העירו המפרשים האחרונים שאיזה משניות הנזכרות סוף פ"ה דאבות נספחו במשך הימים מידי אחרונים על מס' אבות.
+H6: — רבי יהודה בן תימא נזכר עוד תוספתא עירובין פ"ב והובא בש"ס שם י"ז.
+H7: תוספתא גיטין פ"ה ובש"ס שם פ"ד ועוד באיזה מקומות.
+H8: ובחגיגה י"ד איתא משענה אלו בעלי משנה כגון ר"י בן תימא וחבריו.
+H9: — ועוד נזכר פסחים ס"ט תנא בשם בן תימא ואפשר שהוא אחד עם התנא הנזכר.
+H10: — ולא מצינו ר"י בן תימא במשא ומתן של תורה עם איזה תנא גם לא נודע דורו בבירור.
+H11: והצגנוהו בדור הזה, יען נזכר במשנה (אף שיש בזה מקום ספק וכמו שזכרנו).
+
+E1: R. Judah ben Tema.
+E2: This Tanna is mentioned in Avot 5:20 (and there without the title "Rabbi").
+E3: We have already remarked above, in the article on R. Nathan, on the arranger of this chapter.
+E4: There is also room for doubt whether the saying of Judah ben Tema came here from the arranger himself or whether it is a later addition.
+E5: The later commentators have already remarked that some of the mishnayot that appear at the end of chapter 5 of Avot were appended to tractate Avot in the course of time by the hands of later [scholars].
+E6: — R. Judah ben Tema is further mentioned in Tosefta Eruvin 2, cited in the Talmud there, 17; Tosefta Gittin 5, and in the Talmud there, 84; and in some other places.
+E7: In Chagigah 14 it says: "'Support' (*mash'enah*) [Isa 3:1]
+E8: — these are the masters of Mishnah, such as R. Judah ben Tema and his colleagues."
+E9: — He is also mentioned in Pesachim 69: "It was taught in the name of Ben Tema"; and it is possible that he is one with the Tanna mentioned.
+E10: — We have not found R. Judah ben Tema in the give-and-take of Torah with any Tanna, nor is his generation clearly known.
+E11: We have placed him in this generation because he is mentioned in the Mishnah (though there is room for doubt in this, as we mentioned).
+
+======== u25  (6 H, 6 E)
+H1: ר' יעקב נזכר אבות פ"ד מט"ז מי"ז, אבל לא במ"א במשנה.
+H2: וחולק על ר' יהודה פסחים פ"ד (אבל לא פה אל פה).
+H3: וחולין מ"ה חולק עם רבי ורבי חזר והורה כמותו עיי"ש.
+H4: וגיטין י"ד איתא ר' יהודה הנשיא אומר משום ר' יעקב שאמר משום ר"מ.
+H5: ובסוף הוריות נזכר ר' יעקב בן קרשי בבית מדרשו של רשב"ג אביו של רבי.
+H6: ואפשר שזה הוא ר' יעקב סתם (עיי' סה"ד).
+
+E1: R. Jacob is mentioned in Avot 4:16, 17, but not elsewhere in the Mishnah.
+E2: He disputes with R. Judah, Pesachim 4 (but not face to face).
+E3: In Chullin 45 he disputes with Rabbi, and Rabbi retracted and ruled like him; see there.
+E4: In Gittin 14 it says: "R. Judah the Prince says in the name of R. Jacob, who said in the name of R. Meir."
+E5: At the end of Horayot R. Jacob ben Korshai is mentioned in the house of study of Rabban Simeon ben Gamaliel, the father of Rabbi.
+E6: It is possible that this is the R. Jacob named without further qualification (see *Seder ha-Dorot*).
+
+======== u26  (3 H, 5 E)
+H1: ר' אליעזר הקפר נזכר אבות פ"ד מכ"א מכ"ב אבל לא במ"א במשנה, והוא מן התנאים האחרונים בדור זה, כי ר' יהושע בן לוי שלח לפניו שאלה חולין נ"ו.
+H2: — מאמרו נזיר י"ט וכי באיזה נפש חטא זה אלא שציער עצמו מן היין וכו' ידוע והובא בהרבה מקומות.
+H3: — ר' אליעזר נקרא ברבי (נזיר שם חולין פ"ד), ונמצאים לו מאמרים בברייתא ובתוספתא וכו'.
+
+E1: R. Eliezer ha-Kappar is mentioned in Avot 4:21, 22, but not elsewhere in the Mishnah.
+E2: He is of the last Tannaim of this generation, for R. Joshua ben Levi sent a question before him, Chullin 56.
+E3: — His saying in Nazir 19, "'For he sinned against the soul' [Num 6:11]: against what soul did he sin?
+E4: Only that he distressed himself by [abstaining from] wine etc.", is well known and cited in many places.
+E5: — R. Eliezer is called *be-Rabbi* (Nazir there; Chullin 84), and sayings of his are found in the baraita and the Tosefta etc.
+
+======== u27  (3 H, 3 E)
+H1: אבא אלעזר בן גמלא (ולפעמים בן גימל).
+H2: לזה התנא נמצא מאמר גדול בהלכה ומובא בכמה מקומות: ונחשב לכם תרומתכם בב' תרומות הכתוב מדבר אחת תרומה גדולה ואחת תרומת מעשר כשם שתרומה גדולה ניטלת באומד ובמחשבה כך תרומת מעשר וכו' ומצינו איזה משנה כוותי' עיי' דמאי פ"ה מ"ב ואיזה משנה חולקת עליו (עיי' חו' גיטין ל"א).
+H3: ואפשר שהוא תנא קדמון⟦10⟧.
+
+E1: Abba Eleazar ben Gamla (and sometimes ben Gimel).
+E2: Of this Tanna there is a great saying in halakhah, cited in several places: "'And your heave-offering shall be reckoned to you' [Num 18:27]: Scripture speaks of two heave-offerings, one the great heave-offering and one the heave-offering of the tithe; just as the great heave-offering is taken by estimate and by intention, so the heave-offering of the tithe etc." We find some Mishnah in accord with him, see Demai 5:2, and some Mishnah that disputes him (see Tosafot, Gittin 31).
+E3: It is possible that he is an early Tanna{10}.
+
+======== u28  (1 H, 1 E)
+H1: ר' יצחק חולק על ר' יוסי הגלילי ור"ע סוכה כ"ה, ועל ר' ישמעאל ור"ע מכות י"ג ומאמרו במכות נזכר בהרבה מקומות בש"ס⟦11⟧.
+
+E1: R. Isaac disputes with R. Yose the Galilean and R. Akiva, Sukkah 25, and with R. Ishmael and R. Akiva, Makkot 13; and his saying in Makkot is mentioned in many places in the Talmud{11}.
+
+======== u29  (4 H, 4 E)
+H1: בענין משך זמן הדור הזה אין בידינו סימן מיוחד לכן נגבילהו עם סידור המשנה לרבי.
+H2: וכבר באו בזה בספרי הראשונים גירסאות שונות, והעיקר נראה שרבי סידר המשנה ק"כ לחרבן הבית⟦12⟧.
+H3: ויהיה משך זה הדור כ"ה שנה.
+H4: וכבר הערנו לעיל (ד' 45) שא"א לשער בצמצום מדוקדק משך הדורות, כי רבים מהחכמים אשר בדור זה היו כבר לאנשים בדור הקודם והרבה מהם האריכו ימים גם בדור הבא⟦13⟧.
+
+E1: Concerning the length of time of this generation we have no special sign; therefore we bound it by Rabbi's arrangement of the Mishnah.
+E2: On this there are already varying readings in the books of the early authorities, and the main view appears to be that Rabbi arranged the Mishnah 120 [years] after the destruction of the Temple{12}.
+E3: Thus the span of this generation is twenty-five years.
+E4: We have already remarked above (p. 45) that the span of the generations cannot be estimated with exact precision, for many of the sages who were in this generation were already grown men in the preceding generation, and many of them lived long into the following generation as well{13}.
+
+======== u30  (1 H, 1 E)
+H1: ועוד יש דור ששי של תנאים, והם פלימו, איסי בן יהודה, ר' אלעזר בן יוסי, ר' ישמעאל ברבי יוסי, ר' יהודה בן לקיש, ר' חייא, ר' אחא, ר' אבא הוא רב, ועוד אחרים, אבל לא נזכרו במשנה כ"א בברייתא ובתוספתא וכו', ונאריך בהם אי"ה בחלק ג'.
+
+E1: There is also a sixth generation of Tannaim, namely Pelimo, Issi ben Judah, R. Eleazar ben Yose, R. Ishmael son of R. Yose, R. Judah ben Lakish, R. Ḥiyya, R. Aḥa, R. Abba who is Rav, and others; but they are not mentioned in the Mishnah, only in the baraita and the Tosefta etc. We shall treat them at length, God willing, in part 3.
+
+======== u31  (2 H, 1 E)
+H1: ובסיימנו זה הפרק ראינו עוד להעיר על ב' דברים אשר הם מפתח גדול להבין דברי חכמים וחידותם.
+H2: א) על מקומות ועד התורה בימי חכמי ההלכה עד סוף הדור החמישי, ב) על מחלוקת החכמים אשר חיו באותו דור ומחלקותם עם חכמי הדורות הקודמים.
+
+E1: In concluding this chapter we have seen fit to remark further on two matters which are a great key to understanding the words of the sages and their riddles: (a) on the places of assembly for the Torah in the days of the sages of the halakhah until the end of the fifth generation; (b) on the dispute of the sages who lived in that generation, and their disputes with the sages of the preceding generations.
+
+======== u32  (11 H, 13 E)
+H1: א) כבר זכרנו לעיל (ד' 16) כי רוב גדולי הזמן התאספו למקום הסנהדרין לבית מושבו ומדרשו של הנשיא אף שלא היתה של ע"א.
+H2: ובר"ה ל"א איתא עשר מסעות נסעה שכינה וכו' וכנגדן גלתה סנהדרין וכו' מלשכת הגזית לחנות ומחנות לירושלים ומירושלים ליבנה ומיבנה לאושא ומאושא ליבנה ומיבנה לאושא ומאושא לשפרעם ומשפרעם לבית שערים ומבית שערים לציפורי ומציפורי לטבריא.
+H3: — ותחילת גלות הסנהדרין היתה ארבעים שנה קודם חרבן הבית (סנהדרין מ"א).
+H4: ולאחר חרבן הבית גלתה ליבנה, ושם עמדו ר' יוחנן בן זכאי ורבן גמליאל וגם ר' אלעזר בן עזריה בראש הסנהדרין.
+H5: — ומיבנה גלתה לאושא.
+H6: וזאת הגלות היתה בשנים הקרובות למלחמת ביתר, וכבר החלו ימי החושך, ויד לומדי התורה דלה משנאת המציק, כי נהפך לב אדרייאנוס לשנוא את היהודים.
+H7: ויש לשער בקל ששרי צבא הרומיים אשר אז בארץ שמו עיניהם על יבנה לרעה ולא לטובה, כי שם היה מושב ראשי העדה וארבו לנפשותם על כל פסיעה ופסיעה, לכן ראו החכמים כי טוב לפרד החבילה למקומות אחרים.
+H8: ורוב החכמים הלכו אז לאושא, ועמהם הלך ג"כ ר' ישמעאל כאשר מורה המאמר ב"ב כ"ח מאן הולכי אושא ר' ישמעאל וזה הוא הגלות מיבנה לאושא.
+H9: ולא ארכו הימים באושא והאויב התפשט על כל ערי הצפון, ואז הלך ר' ישמעאל לדרום, וגם חכמים אחרים החישו מפלט להם בבית מדרשו של ר' ישמעאל (עיי' עכ"ז המאמרים ר' ישמעאל, ר"מ, רשב"ג).
+H10: — ובשלפי השמד אחרי מות אדרייאנוס כאשר מצאו היהודים מרגוע קצת בארץ אבותיהם שב רשב"ג ואחוזת חכמים ליבנה, וע"ז נאמר ומאושא ליבנה, כלו' מאושא אשר שם היה מושב הסנהדרין איזה שנים קודם כבישת ביתר ליבנה בימי רשב"ג.
+H11: אבל גם רשב"ג נסע ימים לא כבירים אחרי כן מיבנה וקבע כסא נשיאותו באושא (עיי' לעיל רשב"ג), וע"ז בא ,,ומיבנה לאושא", ואחר מות רשב"ג קבע רבי ישיבתו בשפרעם וכו' כאשר הוא במאמר הנזכר.
+
+E1: (a) We have already mentioned above (p. 16) that most of the great men of the time gathered at the place of the Sanhedrin, at the seat and house of study of the Nasi, even when it was not [a court] of seventy-one.
+E2: In Rosh Hashanah 31 it says: "The Shekhinah journeyed ten journeys etc., and corresponding to them the Sanhedrin was exiled etc.: from the Chamber of Hewn Stone to the Ḥanut, from the Ḥanut to Jerusalem, from Jerusalem to Yavneh, from Yavneh to Usha, from Usha to Yavneh, from Yavneh to Usha, from Usha to Shefar'am, from Shefar'am to Beit She'arim, from Beit She'arim to Ẓippori, and from Ẓippori to Tiberias."
+E3: — The beginning of the exile of the Sanhedrin was forty years before the destruction of the Temple (Sanhedrin 41).
+E4: After the destruction of the Temple it was exiled to Yavneh, and there Rabban Yoḥanan ben Zakkai and Rabban Gamaliel, and also R. Eleazar ben Azariah, stood at the head of the Sanhedrin.
+E5: — From Yavneh it was exiled to Usha.
+E6: This exile was in the years close to the war of Betar; the days of darkness had already begun, and the hand of the students of the Torah was weak from the hatred of the oppressor, for the heart of Hadrian had turned to hate the Jews.
+E7: One may easily surmise that the Roman army officers who were then in the land set their eyes upon Yavneh for evil and not for good, for there was the seat of the heads of the community, and they lay in wait for their lives at every step; therefore the sages saw that it was good to scatter the band to other places.
+E8: Most of the sages then went to Usha, and with them went R. Ishmael too, as the saying in Bava Batra 28 shows: "Who are 'those who go to Usha'?
+E9: R. Ishmael"; and this is the exile from Yavneh to Usha.
+E10: But they did not stay long in Usha, and the enemy spread over all the cities of the north; then R. Ishmael went to the south, and other sages too hastened to find refuge in the house of study of R. Ishmael (see on all this the articles R. Ishmael, R. Meir, Rabban Simeon ben Gamaliel).
+E11: — At the end of the persecution, after the death of Hadrian, when the Jews found some rest in the land of their fathers, Rabban Simeon ben Gamaliel and a company of sages returned to Yavneh; and of this it is said "and from Usha to Yavneh", that is, from Usha, where the seat of the Sanhedrin had been for some years before the conquest of Betar, to Yavneh in the days of Rabban Simeon ben Gamaliel.
+E12: But Rabban Simeon ben Gamaliel too, not many days afterwards, journeyed from Yavneh and fixed the seat of his patriarchate in Usha (see above, Rabban Simeon ben Gamaliel); and of this comes "and from Yavneh to Usha".
+E13: After the death of Rabban Simeon ben Gamaliel, Rabbi fixed his academy in Shefar'am etc., as it is in the saying mentioned.
+
+======== u33  (12 H, 8 E)
+H1: ומלבד התועדות החכמים למשא ומתן של תורה ולקבוע הלכות היתה עוד זאת הסנהדרין יתרה שנתקנו שם תקנות וגם עלו אליה מקומות הקרובים והרחוקים לשאול משפטי התורה.
+H2: תקנות של ריב"ז ביבנה נודעות וזכרנום לעיל.
+H3: ועוד מצינו שחכם אחד ושמו אילא מנה איזה מומי בכור ביבנה והודו לו חכמים.
+H4: וליבנה עלו בני עסייא ואנשים אחרים ויצאה להם משם הוראה⟦14⟧.
+H5: — ובאושא התקינו שיהא אדם זן את בניו ואת בנותיו כשהן קטנים.
+H6: הכותב כל נכסיו לבניו הוא ואשתו ניזונת מהם.
+H7: המבזבז אל יבזבז יותר מחומש.
+H8: שיהא אדם מתגלגל עם בנו עד י"ב שנים.
+H9: אשה שמכרה בנכסי לוג בחיי בעלה ומתה הבעל מוציא מיד הלקוחות (כתובות מ"ט, נ'), שלא לנדות זקן (ירושלמי מ"ק פ"ג הל' א'), המקפיד את הזקן והכהו יתן לו בשתו משלם (ירושלמי כתובות פ"ד הל' ח'), על ו' ספיקות שורפין את התרומה וכו' (טהרות פ"ד מ"ה), ואלו ו' ספיקות התקינו באושא כמאמר עולא שבת ט"ו⟦15⟧.
+H10: — ובעת שהלכו רוב החכמים מיבנה לאושא נדו קצת החכמים ללוד, אשר שם קבע ר"ט ישיבתו (עיי' לעיל ר"ט).
+H11: ויען ראו כי גברו הצרות והאויב פרש ידו על מחמדי התורה לרדוף העושים מצותיה נמנו בעליית בית ניתזה בלוד על כל עברות שבתורה יעבור ואל יהרג חוץ מע"ז וג"ע ושפיכת דמים (סנהדרין ע"ד ועיי' קידושין מ').
+H12: — ובהיות הסנהדרין בשפרעם ורבי היה הנשיא עליה נתקנו תקנות, קצתן נקראו על שם רבי וקצתן על שם רבי ובית דינו, וזכרנום לעיל במאמר רבי⟦16⟧.
+
+E1: Besides the gathering of the sages for the give-and-take of Torah and to fix halakhot, the Sanhedrin had this further advantage, that takkanot were enacted there, and that places near and far went up to it to ask the judgments of the Torah.
+E2: The takkanot of Rabban Yoḥanan ben Zakkai at Yavneh are known, and we mentioned them above.
+E3: We also find that a sage named Ila counted some blemishes of a firstling at Yavneh, and the sages agreed with him.
+E4: To Yavneh went up the people of Asia and other men, and a ruling went out to them from there{14}.
+E5: — At Usha they enacted that a man should maintain his sons and his daughters while they are minors; [that] one who writes all his property over to his sons, he and his wife are maintained from them; one who distributes [his money] should not distribute more than a fifth; that a man should bear patiently with his son until twelve years; a woman who sold of her *melog* property in her husband's lifetime and died, the husband takes it back from the purchasers (Ketubot 49, 50); not to excommunicate an elder (Yerushalmi Mo'ed Katan 3:1); one who strikes⚠3 an elder must pay him for his shame in full (Yerushalmi Ketubot 4:8); over six doubtful cases terumah is burned etc. (Tohorot 4:5), and these six doubtful cases they enacted at Usha, according to the saying of Ulla, Shabbat 15{15}.
+E6: — At the time when most of the sages went from Yavneh to Usha, some of the sages wandered to Lod, where R. Tarfon had fixed his academy (see above, R. Tarfon).
+E7: And because they saw that the troubles grew and the enemy stretched out his hand over the precious things of the Torah [cf. Lam 1:10], to persecute those who keep its commandments, they took a vote in the upper chamber of the house of Nitẓah in Lod: for all the transgressions in the Torah, one should transgress and not be killed, except for idolatry, forbidden sexual relations and bloodshed (Sanhedrin 74; and see Kiddushin 40).
+E8: — When the Sanhedrin was in Shefar'am and Rabbi was the Nasi over it, takkanot were enacted; some of them are called by the name of Rabbi and some by the name of Rabbi and his court, and we mentioned them above in the article on Rabbi{16}.
+
+======== u34  (4 H, 4 E)
+H1: ב) בענין מחלוקת החכמים.
+H2: החכמים נתקבצו לפעמים אל בית המדרש הכללי והרצו דעותיהם זה לזה, ולפעמים עמדו בבית המדרש במקומות אשר ישבו שם (עיי' לעיל ד' 16,  17), ומשם נפוצו מאמריהם חוצה ע"י תלמידיהם.
+H3: ויש לבחון ולחקור היטב במחלוקות הבאות במשנה ובספרים הנלוים אליה אם המחלוקת היתה פה אל פה או אם דעות החכמים החולקים נודעו ע"י התלמידים, כלו' תלמידי זה התנא אמרו הלכה בשמו ותלמידי תנא אחר אמרו הלכה מתנגדת בשם רבם, ומזה יצא להמקבץ והמסדר המאמרים שיש מחלוקת בין החכמים אלה.
+H4: ויען יש תועלת גדולה בחקירה הזאת להבין דרכי המשנה ולבוא אל סודותיה ואיך נתהווה רוב ההלכות נרדפה לדעת למצוא פשר הדבר.
+
+E1: (b) Concerning the dispute of the sages.
+E2: The sages sometimes gathered at the general house of study and set out their opinions to one another, and sometimes they held a house of study in the places where they dwelt (see above, pp. 16, 17), and from there their sayings spread abroad through their disciples.
+E3: One must examine and investigate well, in the disputes that come in the Mishnah and in the books attached to it, whether the dispute was face to face, or whether the opinions of the disputing sages became known through the disciples: that is, the disciples of this Tanna stated a halakhah in his name, and the disciples of another Tanna stated a contrary halakhah in the name of their master, and from this the collector and arranger of the sayings concluded that there is a dispute between these sages.
+E4: And since there is great benefit in this inquiry for understanding the ways of the Mishnah and entering into its secrets, and how most of the halakhot came into being, let us press on to know [Hos 6:3] and to find the explanation of the matter.
+
+======== u35  (8 H, 8 E)
+H1: הנה יש מקומות אשר בהם נודע בבירור שהמחלוקת היתה פה אל פה, כגון במקום שמצינו שמשיבין זה לזה במשנה או בברייתא.
+H2: וכן במקום שמביא תנא מעשה אשר בו סתירה להדעה או למעשה הקודם יש לשפוט שנודע לו דברי האומר הקודם.
+H3: עיי' סוכה פ"ב מ"א אמר ר' יהודה נוהגין היינו שהיינו ישנים תחת המטה וכו' אמר ר"ש מעשה בטבי עבדו של ר"ג שהיה ישן תחת המטה אמר להם ר"ג לזקנים וכו' ובזה בא ר"ש לחלוק על ר' יהודה עיי"ש.
+H4: וכן במקום שיש המשך וצירוף פנימי במאמר של איזה תנא למאמר התנא הקודם לו.
+H5: עיי' עירובין פ"ט מ"ג חצר שנפרצה וכו' מותרין באותה שבת ואסורין לעתיד לבוא דברי ר' יהודה, ר' יוסי אומר אם מותרין לאותו שבת מותרין לעתיד לבוא וכו'.
+H6: ועיי' שבת פי"ד מ"ב, פרה פ"ה מ"ג ובמ"א.
+H7: — וכן במקום שיש בדעה שלישית כעין הכרעה נראה שנודעו להמכריע דעות החולקים עיי' תרומות פ"ח מ"ח, פ"י מ"ג, ועיי"ש פ"ד מ"ח, כלים פכ"ח מ"ב.
+H8: — וכן יש לשער שהחכמים אשר נתועדו הרבה פעמים יחד והשיבו זה לזה כגון ר' ישמעאל ור"ע, ר"מ וחבריו נחלקו פה אל פה גם ברוב מקומות אשר לא נזכר שם שהיו מריצים דבריהם זה לזה.
+
+E1: There are places in which it is known clearly that the dispute was face to face, as where we find that they answer one another in the Mishnah or in a baraita.
+E2: Likewise, where a Tanna cites an incident that contradicts the preceding opinion or incident, one must judge that the words of the previous speaker were known to him.
+E3: See Sukkah 2:1: "R. Judah said: We were accustomed to sleep under the bed etc. R. Simeon said: It happened that Tabi, the slave of Rabban Gamaliel, was sleeping under the bed, and Rabban Gamaliel said to the elders etc."; and with this R. Simeon comes to dispute R. Judah; see there.
+E4: Likewise, where there is an inner continuation and connection between the saying of some Tanna and the saying of the Tanna before him.
+E5: See Eruvin 9:3: "A courtyard that was breached etc. They are permitted on that Sabbath and forbidden in time to come; these are the words of R. Judah.
+E6: R. Yose says: If they are permitted on that Sabbath, they are permitted in time to come etc." And see Shabbat 14:2, Parah 5:3, and elsewhere.
+E7: — Likewise, where a third opinion is a kind of decision [between the two], it appears that the opinions of the disputants were known to the one who decides; see Terumot 8:8, 10:3, and see there 4:8, Kelim 28:2.
+E8: — Likewise one may suppose that sages who met together many times and answered one another, such as R. Ishmael and R. Akiva, R. Meir and his colleagues, disputed face to face also in most places where it is not mentioned that they put their arguments to one another.
+
+======== u36  (5 H, 6 E)
+H1: אבל נמצאו כמה מחלוקות בין התנאים אשר אין שם זכרון שדיברו מעולם זה עם זה.
+H2: וגם במחלוקת התנאים אשר באו בברית חבורה אחת יש לפעמים לשפוט שלא נחלקו פה אל פה.
+H3: וזה נודע לנו במקומות אשר בא בקיצור פלוני אוסר ופלוני מתיר ולא הובא במשנה או בברייתא שהאוסר מפרש טעמו והמתיר מפרש טעמו (והש"ס חותר במקומות אלה למצוא טעם החולקים), אז לא נחלקו לרוב פא"פ, כי דרך החכמים בהתוכחם זה עם זה לתת לדבריהם תוקף ועז בסברא או בראייה ומעולם לא אמרו קבלו דעתי.
+H4: והלכות כאלה נודעו מפי התלמידים, ונמצא כזה בהרבה מקומות אבא חנן אומר משום ר"א, סומכוס אומר משום ר"מ וכו', והתלמידים אמרו בקיצור ההלכות אשר שמעו מפי רבם, עד אשר באו ליד מסדר המשנה, והוא קיבץ הדעות אשר היו בפי התלמידים והציג אותן זאת לעומת זאת.
+H5: — ומה מאוד יוגדל בזה כח חכמתו של מסדר המשנה אשר אסף אלה המאמרים המפוזרים עד כי איש אל אחיו יחדיו ידובקו ויהיו לפנינו כשולחן ערוך, כאילו ישבו כל החכמים אלה במסיבה אחת, זה מגלה דעתו בכה וזה מגלה דעתו לעומתו בכה!
+
+E1: But there are a number of disputes between the Tannaim of which there is no record that they ever spoke with one another.
+E2: And even in the dispute of Tannaim who belonged to one fellowship, one must sometimes judge that they did not dispute face to face.
+E3: This becomes known to us in places where it comes briefly, "So-and-so forbids and so-and-so permits", and it is not brought in the Mishnah or in a baraita that the one who forbids explains his reason and the one who permits explains his reason (and in such places the Talmud labours to find the reason of the disputants); then for the most part they did not dispute face to face.
+E4: For it is the way of the sages, when they argue with one another, to give their words strength and force by reasoning or by proof, and they never said: Accept my opinion.
+E5: Such halakhot became known from the mouth of the students, and we find this in many places: "Abba Ḥanan says in the name of R. Eliezer", "Symmachus says in the name of R. Meir", etc. The students said briefly the halakhot that they had heard from the mouth of their master, until they came into the hand of the redactor of the Mishnah, and he gathered the opinions that were in the mouth of the students and set them one over against the other.
+E6: — And how greatly does the power of the wisdom of the redactor of the Mishnah show itself in this: he gathered these scattered sayings until they cleave together, each to its fellow, and lie before us like a set table, as if all these sages sat in one gathering, this one revealing his opinion thus and that one revealing his opinion over against him thus!
+
+======== u37  (14 H, 14 E)
+H1: ועוד יש לברר דבר הנוגע בחקירה הזאת והוא גדול בענינו.
+H2: לפעמים חולק תנא של דור מאוחר על תנא של דורות הקודמים.
+H3: עיי' פסחים פ"ו מ"ה חולק ר"מ על ר' אליעזר ור' יהושע.
+H4: ועיי' נזיר פ"ז מ"ד.
+H5: כלאים פ"ג מ"ג חולק ר' יהודה על ר' ישמעאל ור"ע.
+H6: ועיי' נגעים פ"ב מ"א.
+H7: — כלים פ"ג מ"ח חולק ר' יוסי על ראב"ע ור"ע, טהרות פ"ה מ"ב חולק ר' יוסי על ר"ע וחכמים.
+H8: — שביעית פ"ב מ"ג חולק ר"ש על הת"ק ור' יהושע, ועיי"ש פ"ט מ"ה חולק על ר"א ור' יהושע ור' גמליאל.
+H9: ועיי' הוריות פ"א מ"ב ר"ש ור"א ור"ע.
+H10: — שקלים פ"ג מ"א בכורות פ"ט מ"ה חולקים ר' אלעזר ור"ש על ר"ע ובן עזאי.
+H11: — אהלות פ"ג מ"ה חולק ר"א ברבי יהודה על ר' ישמעאל ור"ע.
+H12: — נגעים פי"ב מ"ג חולק ר' אלעזר בן שמעון על ר' ישמעאל ור"ע.
+H13: — ויותר מזה מצינו טהרות פ"ט מ"ז שחולק ר' יוסי על ב"ש וב"ה.
+H14: וכן ר"ש חולק על ב"ש וב"ה מקואות פ"א מ"ה, ועל ב"ש וב"ה ור"ג וחכמים טהרות פ"ט מ"א.
+
+E1: There is a further matter to clarify that touches this inquiry and is great in its subject.
+E2: Sometimes a Tanna of a later generation disputes a Tanna of earlier generations.
+E3: See Pesachim 6:5: R. Meir disputes R. Eliezer and R. Joshua.
+E4: And see Nazir 7:4.
+E5: Kilayim 3:3: R. Judah disputes R. Ishmael and R. Akiva.
+E6: And see Nega'im 2:1.
+E7: — Kelim 3:8: R. Yose disputes R. Eleazar ben Azariah and R. Akiva; Tahorot 5:2: R. Yose disputes R. Akiva and the Sages.
+E8: — Shevi'it 2:3: R. Simeon disputes the first Tanna and R. Joshua; and see there 9:5, he disputes R. Eliezer and R. Joshua and Rabban Gamaliel.
+E9: And see Horayot 1:2: R. Simeon and R. Eliezer and R. Akiva.
+E10: — Shekalim 3:1, Bekhorot 9:5: R. Eleazar and R. Simeon dispute R. Akiva and Ben Azzai.
+E11: — Ohalot 3:5: R. Eliezer berabbi Judah disputes R. Ishmael and R. Akiva.
+E12: — Nega'im 12:3: R. Eleazar ben Simeon disputes R. Ishmael and R. Akiva.
+E13: — More than this, we find in Tahorot 9:7 that R. Yose disputes Beit Shammai and Beit Hillel.
+E14: Likewise R. Simeon disputes Beit Shammai and Beit Hillel, Mikva'ot 1:5, and Beit Shammai and Beit Hillel and Rabban Gamaliel and the Sages, Tahorot 9:1.
+
+======== u38  (4 H, 3 E)
+H1: ודע דלפעמים נראה שהוא יסוד קיים שאין תנא אחרון חולק על ב"ש וב"ה⟦17⟧.
+H2: וצריך לומר בהנך מחלוקות דבתראי על ב"ש וב"ה או שלא שמעו הנך פלוגתות דב"ש וב"ה וכמו שאמר הש"ס יבמות כ"ח ובמ"א „לא נחלקו ב"ש וב"ח בדבר זה“, או שהם שמעו דברי ב"ש וב"ה באופן אחר כמו מקואות פ"א מ"ד מה שאמרו שם ב"ה רבו אע"פ שלא שטפו שמע ר"ש בשם ב"ה שטפו אע"פ שלא רבו, וכן ר' יוסי טהרות פ"ט מ"ז וכו'.
+H3: ומצינו לפעמים בפירוש שגם במקום שנראה במשנה שבא תנא אחרון לחלוק על התנאים הקדמונים אין שם מחלוקת אבל האחרון שנה מחלוקות הקדמונים בענין אחר.
+H4: עיי' פסחים פ"ו מ"ה ועיי"ש בתוספתא פ"ה שהך רישא דמתניתין שנאה ר"ש, ור"מ חולק על זה עיי"ש.
+
+E1: Know that at times it appears to be a fixed principle that a later Tanna does not dispute Beit Shammai and Beit Hillel{17}.
+E2: And one must say of these disputes of the later [Tannaim] with Beit Shammai and Beit Hillel either that they had not heard these disputes of Beit Shammai and Beit Hillel, as the Talmud says in Yevamot 28 and elsewhere: "Beit Shammai and Beit Hillel did not dispute on this matter"; or that they heard the words of Beit Shammai and Beit Hillel in another form, as in Mikva'ot 1:4: what they said there, Beit Hillel [say]: "if it increased, even though it did not overflow", R. Simeon heard in the name of Beit Hillel: "if it overflowed, even though it did not increase"; and likewise R. Yose in Tahorot 9:7 etc. And at times we find explicitly that even where it appears in the Mishnah that a later Tanna comes to dispute the early Tannaim, there is no dispute there, but the later one taught the dispute of the early ones in another way.
+E3: See Pesachim 6:5, and see there in the Tosefta, chapter 5, that R. Simeon taught this first clause of the Mishnah, and R. Meir disputes it; see there.
+
+======== u39  (6 H, 6 E)
+H1: ויש מקומות אשר יש לשפוט שהאחרונים ידעו דברי הראשונים ובכל זה לא מנעו מלחלוק עליהם.
+H2: ומחלוקת כזאת היא לרוב בשיעורים ובפרט כאשר מצאו כבר רבים חולקים בזה.
+H3: עיי' מעשרות פ"ג מ"ה, מ"ש פ"ב מ"ט, ב"ק פ"ו מ"ד, נדה פ"ה מ"ח.
+H4: — ולפעמים חלקו תלמידי ר"ע על ר"ע, והם שמעו בודאי דברי רבם, אבל ר"ע באהבתו התורה אהבת אמת נתן רשות לתלמידיו לחוות דעתם.
+H5: עיי' תוספתא זבים פ"א כשהיה ר"ע מסדר הלכות לתלמידים אמר כל מי ששמע טעם על חברו יבוא ויאמר.
+H6: ור' יוסי אמר תוספתא פרה סוף פ"ד בזה ההלכה קפצתי לפני ר"ע ואמרתי לפניו וכו' ולכן מצאו תלמידיו את לבם לחלוק עליו.
+
+E1: And there are places where one must judge that the later ones knew the words of the earlier ones and nevertheless did not refrain from disputing them.
+E2: Such a dispute is mostly about measures, and especially when they already found many disputing about it.
+E3: See Ma'asrot 3:5, Ma'aser Sheni 2:9, Bava Kamma 6:4, Niddah 5:8.
+E4: — And at times the students of R. Akiva disputed R. Akiva, and they had certainly heard the words of their master; but R. Akiva, in his true love of the Torah, gave his students leave to state their opinion.
+E5: See Tosefta Zavim 1: "When R. Akiva was arranging halakhot for the students, he said: Whoever has heard a reason against his fellow, let him come and say it."
+E6: And R. Yose said, Tosefta Parah, end of chapter 4: "On this halakhah I leapt up before R. Akiva and said before him etc." Therefore his students found the courage to dispute him.
+
+======== u40  (6 H, 6 E)
+H1: ומצינו באיזה מקומות ר"ע חולק על ב"ש וב"ה.
+H2: עיי' גיטין פ"ט מ"י, ב"מ פ"ג מי"ב, אהלות פ"ה מ"א מ"ב, עוקצין פ"ג מ"ח.
+H3: ורחוק לומר שלא שמע ר"ע דברי ב"ש וב"ה בכל מקומות אלה.
+H4: ויותר נראה שהנך מחלוקות דב"ש וב"ה הן מן המחלוקות דב"ש וב"ה האחרונות וקרובות לימי ר"ע ולכן חלק עליהם (עיי' לעיל ד' 54).
+H5: ומצינו שגם ר"ג חולק לפעמים על ב"ש וב"ה.
+H6: עיי' ביצה פ"א מ"ח, טהרות פ"ט מ"א⟦18⟧.
+
+E1: And we find in some places that R. Akiva disputes Beit Shammai and Beit Hillel.
+E2: See Gittin 9:10, Bava Metzia 3:12, Ohalot 5:1–2, Uktzin 3:8.
+E3: It is far-fetched to say that R. Akiva had not heard the words of Beit Shammai and Beit Hillel in all these places.
+E4: Rather, it appears that these disputes of Beit Shammai and Beit Hillel are among the later disputes of Beit Shammai and Beit Hillel, close to the days of R. Akiva, and therefore he disputed them (see above, p. 54).
+E5: And we find that Rabban Gamaliel too sometimes disputes Beit Shammai and Beit Hillel.
+E6: See Beitzah 1:8, Tahorot 9:1{18}.

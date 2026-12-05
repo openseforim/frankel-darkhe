@@ -1,0 +1,102 @@
+# Part 21: R. Eleazar and R. Yoḥanan the Sandal-maker
+# Write the alignment to part-21.align.txt (see scripts/seg_align.py)
+
+======== u2  (6 H, 7 E)
+H1: ר' אלעזר בן שמוע ובמשנה וגם בהרבה מקומות בברייתא ר' אלעזר סתם, היה מתלמידי ר"ע אשר הלכו לדרום בימי הזעם (יבמות ס"ב).
+H2: ולא מצינו לו שנכנס עמהם לאושא⟦1⟧.
+H3: ונשתבח מאוד בפי החכמים והאחרונים ואמרו עליו לבן של הראשונים כפתחו של היכל (עירובין נ"ג).
+H4: רבי הלך אצלו ללמוד תורה ולמצות מדותיו (מנחות י"ח).
+H5: ולא מצא מקום לגשת אליו כי מספר תלמידיו היה גדול עד מאוד והיו יושבים ששה באמה (עירובין שם יבמות פ"ד).
+H6: מקום מושבו לא נודע אבל מצינו שהלך לערדיסקא והיה נושא ונותן שם עם ר"מ עיי' נזיר נ"ו (והוא מהתוספתא נזיר פ"ה אהלות פ"ה).
+
+E1: R. Eleazar ben Shammua
+E2: — in the Mishnah, and also in many places in the baraita, plain R. Eleazar
+E3: — was among the disciples of R. Akiva who went to the South in the days of wrath (Yevamot 62).
+E4: And we do not find that he entered Usha with them{1}.
+E5: He was greatly praised in the mouth of the Sages and the later ones⚠1, and they said of him: The heart of the earlier ones was like the doorway of the Hall (Eruvin 53).
+E6: Rabbi went to him to study Torah and to search out his qualities (Menachot 18), and he found no place to approach him, for the number of his disciples was very great, and they sat six to a cubit (Eruvin, there; Yevamot 84).
+E7: His place of residence is not known; but we find that he went to Ardiska and engaged in discussion there with R. Meir; see Nazir 56 (and it is from the Tosefta, Nazir 5 [and] Ohalot 5).
+
+======== u3  (11 H, 10 E)
+H1: וכבר כתבנו לעיל (במאמר ר' אליעזר) שנתחלפו הרבה פעמים משגיאת הסופרים ר' אליעזר ור' אלעזר, ואך זאת לדעת שבמקום אשר בא ר' אליעזר עם ר"מ ור"י וכו' הוא ר' אלעזר בן שמוע.
+H2: ומצאנו ג"כ ר' אלעזר חולק על ר' אליעזר שקלים פ"ד מ"ז מ"ח, יבמות פי"ג מי"א, תמורה פ"ג מ"ג.
+H3: ובחלק ב' נברר בעה"י בכל מסכתא קריאת ר' אליעזר ור' אלעזר.
+H4: והא לך איזה הלכות מפורסמות לר' אלעזר (בן שמוע) גיטין פ"ג מ"ב הכותב תופסי גיטין וכו' ר' אלעזר מכשיר בכולן חוץ מגיטי נשים וכו'.
+H5: שם פ"ט מ"ד ר' אלעזר אומר אע"פ שאין עליו עדים וכו'.
+H6: — ר"א סבר עידי מסירה כרתי (בכל דוכתי במס' גיטין).
+H7: — ב"מ פ"ו מ"ח המעביר חבית ממקום למקום ר' אלעזר אומר בין שומר חנם בין שומר שכר ישבע ותמיה אני וכו'.
+H8: — חולין ד' מצות כותי וכו' ר' אלעזר אוסר לפי שאין בקיאין בדקדוקי מצות.
+H9: — לר"א נמצא מאמר מוסרי רב הערך אבות פ"ד מי"ב.
+H10: ושם נקרא ר"א בן שמוע, ואף שבמשנה איתא בכל מקום ר' אלעזר סתם.
+H11: ועיי' לקמן פ"ג ונאריך בזה אי"ה בחלק ב'.
+
+E1: We have already written above (in the article on R. Eliezer) that through the error of copyists R. Eliezer and R. Eleazar were many times interchanged; but know this: where R. Eliezer comes with R. Meir and R. Judah etc., it is R. Eleazar ben Shammua.
+E2: And we also find R. Eleazar disputing R. Eliezer: Shekalim 4:7, 4:8; Yevamot 13:11; Temurah 3:3.
+E3: And in part 2, with God's help, we shall clarify in every tractate the reading "R. Eliezer" or "R. Eleazar".
+E4: And here are some well-known halakhot of R. Eleazar (ben Shammua): Gittin 3:2: "One who writes forms of bills of divorce etc.; R. Eleazar declares all of them valid, except bills of divorce for women etc." There, 9:4: "R. Eleazar says: Even though there are no witnesses on it etc."
+E5: — R. Eleazar holds that the witnesses of delivery effect the divorce (everywhere in tractate Gittin).
+E6: — Bava Metzia 6:8: "One who moves a jar from place to place ...
+E7: R. Eleazar says: Both the unpaid guardian and the paid guardian swear, and I wonder etc."
+E8: — Chullin 4: "The matzah of a Samaritan etc.; R. Eleazar forbids, because they are not expert in the details of the commandments."
+E9: — Of R. Eleazar there is an ethical saying of great value, Avot 4:12; and there he is called R. Eleazar ben Shammua, although in the Mishnah it reads everywhere plain R. Eleazar.
+E10: And see below, chapter 3; and we shall treat this at length, God willing, in part 2.
+
+======== u4  (3 H, 4 E)
+H1: ר"א נשא ונתן עם ר"מ פה אל פה.
+H2: עיי' גיטין י"ב אמר ר"א אמרנו לו למאיר.
+H3: ועיי' נזיר נ"ו. — במקום שר"א ור"ש עומדים בשיטה אחת ר"א קודם לר"ש עיי' יומא פ"ה מ"ז, ר"ה פ"א מ"א (ושנויה ג"כ שקלים פ"ג מ"א, בכורות פ"ט מ"ה) ולא מצינו שר"א דיבר פה אל פה עם ר' יהודה ור' יוסי ור' שמעון (ואף שאמר מנחות י"ח שר' יהודה שנה משנת ר"ע עיי"ש)⟦2⟧.
+
+E1: R. Eleazar engaged in face-to-face discussion with R. Meir.
+E2: See Gittin 12: "R. Eleazar said: We said to Meir"; and see Nazir 56.
+E3: — Where R. Eleazar and R. Simeon stand on one view, R. Eleazar precedes R. Simeon; see Yoma 5:7, Rosh Hashanah 1:1 (and it is also taught in Shekalim 3:1 [and] Bekhorot 9:5).
+E4: And we do not find that R. Eleazar spoke face to face with R. Judah, R. Yose and R. Simeon (although he said, Menachot 18, that R. Judah taught the Mishnah of R. Akiva; see there){2}.
+
+======== u5  (2 H, 2 E)
+H1: לר"א היה תלמיד מופלג מבבל ושמו יוסף הבבלי (מנחות שם), ונזכר במקומות בש"ס עיי' יבמות ע"ג ושם י"ב אמר רב יוסף זו היא צרת הבת, וזה ר' יוסף הוא תנא עיי"ש ונראה כוונתו על ר' יוסף הבבלי.
+H2: ונזכר ג"כ במקומות בתוספתא אבל לא נזכר במשנה ועיי' פסחים קי"ג יומא נ"ב שהרבה שמות היה לו⟦3⟧.
+
+E1: R. Eleazar had an outstanding disciple from Babylonia whose name was Joseph the Babylonian (Menachot, there), and he is mentioned in places in the Talmud; see Yevamot 73; and there, 12: "Rav Joseph said: This is the co-wife of the daughter," and this R. Joseph is a Tanna, see there; and it seems that it means R. Joseph the Babylonian.
+E2: He is also mentioned in places in the Tosefta, but he is not mentioned in the Mishnah; and see Pesachim 113 [and] Yoma 52, that he had many names{3}.
+
+======== u6  (1 H, 1 E)
+H1: לר"א היה בן גדול בתורה ושמו ר' שמעון עיי' הדור החמישי.
+
+E1: R. Eleazar had a son great in Torah, named R. Simeon; see the fifth generation.
+
+======== u8  (7 H, 13 E)
+H1: ר' יוחנן הסנדלר והוא מאלכסנדריא של מצרים נקרא ברכות כ"ב „תלמידו של ר' עקיבא“, וכן נמנה בין תלמידי ר"ע ב"ר פ' ס"א.
+H2: ובירושלמי יבמות פי"ב הל' ו' איתא מעשה איך הערים ר' יוחנן הסנדלר לשמוע הלכה בענין חליצה מפי ר"ע אשר היה אז חבוש בבית האסורים ולא הורשה איש לבוא אצלו וללמוד ממנו תורה עיי"ש.
+H3: ובירושלמי חגיגה פ"ג הל' א' מעשה שנכנסו ז' זקנים לעבר שנה בבקעת רמון ר' מאיר, ור' יהודה, ור' יוסי, ור' שמעון, ור' נחמיה, ור' אלעזר בן יעקב, ור' יוחנן הסנדלר, אמרו כמה מעלות בקודש ר"מ אומר י"ג, ר' יוסי אומר י"ב אמר ר"מ כך שמעתי מר"ע י"ג אמר לי' ר"י הסנדלר שימשתי את ר"ע עומדות מה שלא שמשת ישיבות אמרו ר"י הסנדלר אלכסנדרי לאמתו ועיי"ש עוד מה שנהגו אלה החכמים אהבה ורעות זה עם זה.
+H4: ובכ"ז לא מצינו במ"א שפילפל ר"מ הסנדלר פא"פ עם ר"מ וחבריו ואף שמצינו מחלוקת בינו ובין ר"י ור' יהודה כתובות ל"ד.
+H5: — גם לא מצינו לו שהלך בעת השמד לדרום עם ר"מ וחבריו, וגם לא נכנס עמהם לאושא.
+H6: ונראה שברח בעת הצרה לנציבין, וע"ז נאמר בספרי פ' ראה מעשה בר"א בן שמוע ור"י הסנדלר שהלכו בנציבין לריב"ב.
+H7: — לר"י הסנדלר באים מאמרים במשנה יבמות פי"ב ה' (ושם איתא ר"ש ור"י הסנדלר ר"ש קודם ר"י), כתובות פ"ה מ"ד, כלים פ"ה מ"ה, ונמצאו לו עוד איזה הלכות בברייתא ובתוספתא.
+
+E1: R. Yoḥanan the Sandal-maker, who was from Alexandria in Egypt, is called in Berakhot 22 "a disciple of R. Akiva," and he is likewise counted among the disciples of R. Akiva in Genesis Rabbah, section 61.
+E2: And in the Yerushalmi, Yevamot 12, halakhah 6, a story is told of how R. Yoḥanan the Sandal-maker used a stratagem to hear a halakhah concerning ḥalitzah from the mouth of R. Akiva, who was then confined in prison, and no one was permitted to come to him and learn Torah from him; see there.
+E3: And in the Yerushalmi, Chagigah 3, halakhah 1: "It happened that seven elders entered to intercalate the year in the valley of Rimmon: R. Meir, R. Judah, R. Yose, R. Simeon, R. Nehemiah, R. Eleazar ben Jacob and R. Yoḥanan the Sandal-maker.
+E4: They said: How many degrees are there in holiness?
+E5: R. Meir says thirteen, R. Yose says twelve.
+E6: R. Meir said: So I heard from R. Akiva, thirteen.
+E7: R. Yoḥanan the Sandal-maker said to him: I served R. Akiva standing more than you served [him] sitting.
+E8: They said: R. Yoḥanan the Sandal-maker is a true Alexandrian."
+E9: And see there further how these sages behaved toward one another with love and friendship.
+E10: Yet for all this we do not find elsewhere that R. Meir⚠2 the Sandal-maker debated face to face with R. Meir and his colleagues, although we find a dispute between him and R. Yose and R. Judah, Ketubot 34.
+E11: — Nor do we find that he went at the time of the persecution to the South with R. Meir and his colleagues, nor did he enter Usha with them.
+E12: And it seems that he fled at the time of the trouble to Nisibis; and of this it is said in the Sifrei, Re'eh: "It happened that R. Eleazar ben Shammua and R. Yoḥanan the Sandal-maker went in Nisibis to R. Judah ben Bathyra."
+E13: — Of R. Yoḥanan the Sandal-maker sayings come in the Mishnah: Yevamot 12:5 (and there it reads "R. Simeon and R. Yoḥanan the Sandal-maker," R. Simeon before R. Yoḥanan), Ketubot 5:4, Kelim 5:5; and some more halakhot of his are found in the baraita and in the Tosefta.
+
+======== u9  (3 H, 2 E)
+H1: ונמצא לו מאמר מוסר.
+H2: אבות פ"ד מי"א כל כנסיה שהיא לשם שמים סופה להתקיים וכו' שאינה לשם שמים אין סופה להתקיים.
+H3: ואפשר כוונתו בזה להבדיל בין חכמי א"י ובין חכמי אלכסנדריא אשר דרשו רמזות וחידות בתורה והתאספו בחברת דופי להוציא התורה והמצוה ממשמען, וכבר דברנו מזה לעיל סוף פ"א.
+
+E1: There is also an ethical saying of his, Avot 4:11: "Every assembly that is for the sake of Heaven will in the end endure etc.; one that is not for the sake of Heaven will not in the end endure."
+E2: And possibly his intention in this was to distinguish between the sages of the Land of Israel and the sages of Alexandria, who expounded hints and riddles in the Torah and gathered in a company of scorners to take the Torah and the commandment out of their plain meaning; and we have already spoken of this above, at the end of chapter 1.
+
+======== u10  (2 H, 2 E)
+H1: והנה מר"י הסנדלר יש לשפוט על שמעו של ר"ע שהיה הולך למרחוק עד כי באו מאלכסנדריא ללמוד אצלו.
+H2: ומצינו עוד תלמיד לר"ע ממצרים, והוא מנימין (ובתוספתא קידושין פ"ה בנימין) גר מצרי יבמות ע"ו.
+
+E1: Now from R. Yoḥanan the Sandal-maker one may judge of the fame of R. Akiva, which went far, so that they came from Alexandria to study with him.
+E2: And we find another disciple of R. Akiva from Egypt, namely Minyamin (and in the Tosefta, Kiddushin 5, Benjamin), an Egyptian proselyte, Yevamot 76.

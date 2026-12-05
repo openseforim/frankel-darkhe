@@ -1,0 +1,129 @@
+# Part 22: From R. Eleazar ben Jacob to R. Eleazar ben Ẓadok
+# Write the alignment to part-22.align.txt (see scripts/seg_align.py)
+
+======== u2  (2 H, 4 E)
+H1: ראב"י נמנה ב"ר פ' ס"א בין תלמידי ר"ע ר"מ וחבריו, ונכנס עמהם לאושא מדרש חזית פ' סמכוני.
+H2: — וכבר כתבנו לעיל (ד' 73 וכו') הדברים הנוגעים לתנא זה ושיש להבדילו בינו ובין ראב"י הזקן.
+
+E1: R. Eleazar ben Jacob is counted, Genesis Rabbah 61, among the students of R. Akiva
+E2: — R. Meir and his colleagues
+E3: — and he entered Usha with them, Midrash Ḥazit, section *Sammekhuni*.
+E4: — We have already written above (p. 73 etc.) the matters that concern this Tanna, and that he is to be distinguished from R. Eleazar ben Jacob the Elder.
+
+======== u4  (9 H, 11 E)
+H1: ר' נחמיה נמנה ב"ר פס"א לחד לישנא בין תלמידי ר"ע, ויש סמך לזה ממה דאיתא סנהדרין פ"ו סתם מתני' ר"מ וכו' סתם תוספתא ר' נחמיה וכו', וכולהו אליבא דר"ע⟦1⟧.
+H2: — ר' נחמיה הוא מגדולי התנאים בזמן הזה, ועסק לרוב בדיני קרבנות וטומאות וטהרות אבל נמצא לו ג"כ הלכות בשאר ענינים.
+H3: בעל פלוגתיה דר"נ בדברי הגדה הוא לרוב ר' יהודה, וגם בהלכה מצינו להם מחלוקת עיי' יומא ס', חולין נ"ג ובהגדה משיב ר"נ לר"י, וכן בחולין שם בהלכה.
+H4: — מהלכותיו של ר"נ המפורסמות שבת פי"ז מ"ד כל הכלים ניטלין לצורך ושלא לצורך ר' נחמיה אומר אין ניטלין אלא לצורך ועיי"ש בש"ס קכ"ד.
+H5: — יבמות קי"ז כל מקום שהאמינה תורה עד אחד הלך אחר רוב דעות (והוא מקצוע גדול).
+H6: — נזיר פ"ט מ"ד, סנהדרין פ"ט מ"א המכה את חברו בין באבן בין באגרוף ואמדוהו למיתה והיקל ממה שהיה ולאחר כן הכביד ומת ר"נ אומר פטור שרגלים לדבר.
+H7: — זבחים פי"ג מ"ו שירי דם שהקריבן בחוץ חייב.
+H8: — נדה פ"ט מ"ג כל דבר שאינו מקבל טומאה אינו מקבל כתמים.
+H9: — ובענין סכנתא עיי' תרומות פ"ח מ"ז ותוספתא שם פ"ז.
+
+E1: R. Nehemiah is counted, Genesis Rabbah 61, according to one version, among the students of R. Akiva; and there is support for this in what is said in Sanhedrin 86: "An anonymous Mishnah is R. Meir etc., an anonymous Tosefta is R. Nehemiah etc., and all of them according to R. Akiva"{1}.
+E2: — R. Nehemiah is one of the great Tannaim of this time.
+E3: He dealt mostly with the laws of offerings, of uncleanness and of purity, but halakhot of his on other subjects are also found.
+E4: R. Nehemiah's opponent in matters of aggadah is mostly R. Judah, and in halakhah too we find disputes between them; see Yoma 60, Chullin 53: in aggadah R. Nehemiah answers R. Judah, and likewise in Chullin there in halakhah.
+E5: — Among the well-known halakhot of R. Nehemiah: Shabbat 17:4, "All vessels may be handled, whether for a purpose or not for a purpose; R. Nehemiah says: They may be handled only for a purpose"; and see there in the Talmud, 124.
+E6: — Yevamot 117: "Wherever the Torah gave credence to a single witness, follow the majority of opinions" (and this is a large topic).
+E7: — Nazir 9:4; Sanhedrin 9:1: "One who strikes his fellow, whether with a stone or with a fist, and they estimated that he would die, and he grew better than he had been, and afterwards grew worse and died
+E8: — R. Nehemiah says: He is exempt, for there is ground for the matter."
+E9: — Zevachim 13:6: the remnants of the blood, if he offered them outside, he is liable.
+E10: — Niddah 9:3: "Anything that does not receive uncleanness does not receive stains."
+E11: — And on the matter of danger see Terumot 8:7 and the Tosefta there, 7.
+
+======== u5  (1 H, 2 E)
+H1: אלה הם תלמידי ר"ע האחרונים, ועוד נמצאים כמה גדולים בדור הזה ונזכרים במשנה והם:
+
+E1: These are the last students of R. Akiva.
+E2: In this generation there are also several great men who are mentioned in the Mishnah, and they are:
+
+======== u7  (11 H, 14 E)
+H1: אבא שאול⟦2⟧ שם רבו לא נודע וגם חבריו לא נזכרו ולא בא לו בשום מקום משא ומתן עם תנא אחר, אבל אמר תוספתא כלאים פ"ד במה נחלקו ר"ע ובן עזאי, ובתוספתא אהלות פ"ו במה נחלקו ר"ע וחכמים; ומזה יש לשפוט שחי אחר ר"ע.
+H2: וממה שבא ממנו בדרך סיפור קידושין פ"ד מ"ב אבא שאול היה קורא לשתוקי בדוקי נראה קצת שמסדר המשנה דיבר עליו כעל תנא של דור קודם לכן נראה שחי בדור הזה⟦3⟧.
+H3: — להתנא הזה נמצאות הלכות גדולות במשנה וברייתא.
+H4: עיי' מ"ק י"ט הקובר את מתו וכו' אבא שאול אומר מותר לגלח אחר הרגל ועיי"ש בש"ס דקסבר יום ז' עולה לכאן ולכאן.
+H5: — יבמות ל"ט אבא שאול אומר מצות חליצה קודמת למצות ייבום.
+H6: ועיי' לו פסחים ל"ב, סוכה ל"ד, סנהדרין פ"א ובמ"א דברים גדולים בהלכה.
+H7: והרבה מהלכותיו נאמרו בס' נשים ונזיקין.
+H8: — ובתוספתא חגיגה פ"ב בבלי ביצה כ' מדבר קצת בל' מליצה מה במקום שכירתך סתומה כירת רבך פתוחה וכו'.
+H9: — ולפעמים דבריו הם כעין חידה.
+H10: עיי' שבת פכ"ג מ"ג כלל אמר אבא שאול כל שאני זכאי בשמירתו אני רשאי להחשיך עליו.
+H11: — ב"ק י"א יביאהו עד אבא שאול יביא עדודה לב"ד.
+
+E1: Abba Shaul{2}: the name of his teacher is not known, and his colleagues too are not mentioned, and nowhere does he come into debate with another Tanna.
+E2: But he said, Tosefta Kilayim 4, "In what did R. Akiva and Ben Azzai disagree," and in Tosefta Oholot 6, "In what did R. Akiva and the Sages disagree"; and from this one may judge that he lived after R. Akiva.
+E3: And from what comes from him by way of narrative, Kiddushin 4:2, "Abba Shaul used to call the *shetuki* '*beduki*'," it appears somewhat that the redactor of the Mishnah spoke of him as of a Tanna of an earlier generation; therefore it appears that he lived in this generation{3}.
+E4: — Great halakhot of this Tanna are found in the Mishnah and the baraita.
+E5: See Moed Katan 19: "One who buries his dead etc.; Abba Shaul says: He may cut his hair after the festival"; and see there in the Talmud that he holds that the seventh day counts for both.
+E6: — Yevamot 39: "Abba Shaul says: The commandment of ḥalitzah takes precedence over the commandment of levirate marriage."
+E7: And see of his Pesachim 32, Sukkah 34, Sanhedrin 81 and elsewhere: weighty things in halakhah.
+E8: Many of his halakhot are stated in the orders Nashim and Nezikin.
+E9: — In Tosefta Chagigah 2, [and] Bavli Beitzah 20, he speaks somewhat in figurative language: "What!
+E10: In the place where your stove is closed, your master's stove is open etc."
+E11: — And sometimes his words are like a riddle.
+E12: See Shabbat 23:3: "Abba Shaul stated a general rule: Whatever I am entitled to guard, I may wait at the boundary at nightfall for it."
+E13: — Bava Kamma 11: "He must bring it⚠1 ...
+E14: Abba Shaul says: He must bring the *adudah* to the court."
+
+======== u8  (11 H, 12 E)
+H1: ונודע עוד כחו של זה התנא בחקירותיו בקדמוניות, ובזה הוא חבר לר' יהודה (עיי' לעיל ר' יהודה) ובפרט בעניני המקדש וכליו וכו'.
+H2: עיי' מדות פ"ב מ"ה מערבית דרומית אמר ר' אליעזר בן יעקב שכחתי מה היתה משמשת אבא שאול אומר שם היו נותנים יין ושמן וכו'.
+H3: — שם פ"ה מ"ד לשכת העץ אמר ראב"י שכחתי מה היתה משמשת אבא שאול אומר לשכת כהן גדול וכו'.
+H4: — ועיי' שקלים פ"ד מ"ב אבא שאול אומר כבש פרה כהנים גדולים עושין אותו משל עצמן.
+H5: — זבחים פ"ח אבא שאול אומר סכין מטרפת היתה במקדש ונמנו עליה הכהנים וגנזוה.
+H6: — מנחות פ"ח מ"ג תקועה אלפא לשמן אבא שאול אומר שנייה לה רגב בעבר הירדן.
+H7: — שם פ"ה אבא שאול אומר עומר היה בא מבקעת בית מקלה וכו.
+H8: — ועיי' כתובות ק"ו נשים המגדלות בניהן לפרה וכו' אבא שאול אומר נשים יקרות שבירושלים היו זנות אותן ומפרנסות אותן.
+H9: — תוספתא סנהדרין פ"ג (והובאה שבועות ט"ז) ב' ביצעין היו בהר המשחה תחתונה ועליונה תחתונה נתקדשה בכל אלו וכו'.
+H10: — תוספתא זבחים פי"א מנחות פי"ג (והובאה פסחים נ"ז) אבא שאול אומר קורות של שקמה היו ביריחו וכו'.
+H11: — ירושלמי פאה פ"ז הל' ד' אבא שאול אומר מזכיר אותן (של בית נמר) לגנאי מזכיר אותן לשבח וכו' (וכבר זכרנו זה המאמר לעיל ד' 68).
+
+E1: The strength of this Tanna in his inquiries into antiquities is also known, and in this he is a companion of R. Judah (see above, R. Judah), especially in matters of the Temple and its vessels etc. See Middot 2:5: "The south-western [chamber]
+E2: — R. Eliezer ben Jacob said: I have forgotten what it was used for; Abba Shaul says: There they used to put the wine and the oil etc."
+E3: — There, 5:4: "The chamber of the wood
+E4: — R. Eliezer ben Jacob said: I have forgotten what it was used for; Abba Shaul says: The chamber of the high priest etc."
+E5: — And see Shekalim 4:2: "Abba Shaul says: The ramp of the [red] heifer the high priests made at their own expense."
+E6: — Zevachim 88: "Abba Shaul says: There was a *terefah*-knife in the Temple, and the priests voted on it and hid it away."
+E7: — Menachot 8:3: "Tekoa is the first for oil; Abba Shaul says: Second to it is Regev across the Jordan."
+E8: — There, 85: "Abba Shaul says: The omer used to come from the valley of Beit Makleh etc."
+E9: — And see Ketubot 106: "The women who raised their sons for the [red] heifer etc.; Abba Shaul says: The honored women of Jerusalem used to feed them and sustain them."
+E10: — Tosefta Sanhedrin 3 (and it is cited in Shevuot 16): "There were two marshes on the Mount of Olives, a lower and an upper; the lower was sanctified with all these etc."
+E11: — Tosefta Zevachim 11, Menachot 13 (and it is cited in Pesachim 57): "Abba Shaul says: There were sycamore beams in Jericho etc."
+E12: — Yerushalmi Pe'ah 7:4: "Abba Shaul says: He mentions them (those of Beit Namer) for disgrace; he mentions them for praise etc." (we have already mentioned this saying above, p. 68).
+
+======== u9  (1 H, 2 E)
+H1: לאבא שאול נמצא מאמר יקר מאוד בהגדה שבת קל"ג זה אלי ואנוהו אבא שאול אומר הות דומה לו מה הוא חנון ורחום אף אתה היה חנון ורחום.
+
+E1: Of Abba Shaul there is found a very precious saying in aggadah, Shabbat 133: "'This is my God and I will glorify Him' [Exod 15:2]
+E2: — Abba Shaul says: Be like Him: as He is gracious and compassionate, so you be gracious and compassionate."
+
+======== u11  (7 H, 7 E)
+H1: ר' יהושע בן קרחה היה לד"ק בנו של ר"ע, ורבו הדעות בזה והרוצה לעמוד עליהן יעיי' רש"י ותו' בכורות נ"ח ובמ"א.
+H2: וריב"ק האריך ימים עד מאוד ובירך רבי יה"ר שתגיע לחצי ימי מגילה כ"ח⟦4⟧.
+H3: — ר' אלעזר בר שמעון ורבי הוו יתבי אספסלי לפני ריב"ק ורשב"ג ב"מ פ"ד, אבל לא מצינו שריב"ק דיבר עם ר"מ וחבריו.
+H4: ועיי' שם ק"ד מביא הש"ס הדורשים ל' הדיוט, והובא שם ריב"ק ואח"כ ר' יוסי, אבל הירושלמי יבמות פט"ו הל' ג' כתובות פ"ד הל' ח' מביא הדורשים ל' הדיוט בזה הסדר: ר' מאיר, ר' יהודה, ר' יוסי, ר' אלעזר (ובכתובות שם הגי' ר' אלעזר הקפר), ר' יהושע בן קרחה.
+H5: — המאמרים המובאים בשם ריב"ק המה מעטים במספר, וקצתם נזכרו ע"ז ז'.
+H6: ומהלכותיו המפורסמות כתובות כ"ו אין עדותן מצטרפות עד שיראו שניהם כאחד ריב"ק אומר אפי' בזה אחר זה.
+H7: — ובתוספתא נגעים פ"ז אמר ריב"ק משום ר' אלעזר בן עזריה.
+
+E1: R. Joshua ben Korḥa was, according to some⚠2, the son of R. Akiva; opinions on this are many, and whoever wishes to look into them should see Rashi and Tosafot, Bekhorot 58, and elsewhere.
+E2: R. Joshua ben Korḥa lived to a very great age, and he blessed Rabbi: "May it be [God's] will that you reach half my days," Megillah 28{4}.
+E3: — R. Eleazar bar Simeon and Rabbi used to sit on benches before R. Joshua ben Korḥa and Rabban Simeon ben Gamaliel, Bava Metzia 84; but we have not found that R. Joshua ben Korḥa spoke with R. Meir and his colleagues.
+E4: And see there, 104: the Talmud cites those who expound the language of ordinary people, and there R. Joshua ben Korḥa is cited and after him R. Yose; but the Yerushalmi, Yevamot 15:3, Ketubot 4:8, cites those who expound the language of ordinary people in this order: R. Meir, R. Judah, R. Yose, R. Eleazar (and in Ketubot there the reading is R. Eleazar ha-Kappar), R. Joshua ben Korḥa.
+E5: — The sayings brought in the name of R. Joshua ben Korḥa are few in number, and some of them are mentioned in Avodah Zarah 7.
+E6: Among his well-known halakhot: Ketubot 26, "Their testimony is not combined unless both see together; R. Joshua ben Korḥa says: Even one after the other."
+E7: — And in Tosefta Nega'im 7 R. Joshua ben Korḥa said [a saying] in the name of R. Eleazar ben Azariah.
+
+======== u13  (5 H, 4 E)
+H1: ר' אלעזר בן צדוק אמר משום ר' מאיר כלאים פ"ז מ"ב, ועיי' סוכה מ"ד אמר אייבו הוה קאימנית קמי' דר"א בר צדוק וכו'.
+H2: מכל זה נראה ברור שראב"צ זה לא הוא ראב"צ אשר ראה חרבן הבית וחי בזמן ר"ג דיבנה⟦5⟧.
+H3: וכבר שערנו לעיל (מאמר ראב"צ) שהאחד היה נקרא אליעזר והאחר אלעזר וע"י ראשי תיבות ראב"צ נתחלפו זה בזה⟦6⟧.
+H4: — וקצת נראה שראב"צ הראשון לא היה שונה הלכות כי לא נזכר בסוד החכמים של דור שני או דור שלישי, אבל היה מזכיר הלכות קדמוניות והמעשים אשר נתהוו להלכה וכאשר הבאנו לעיל.
+H5: וראב"צ האחרון הוא בעל הלכה, וההלכות הבאות במשנה בשם ראב"צ הן לראב"צ זה האחרון.
+
+E1: R. Eleazar ben Ẓadok said [a saying] in the name of R. Meir, Kilayim 7:2; and see Sukkah 44: "Ayvu said: I was standing before R. Eleazar bar Ẓadok etc." From all this it appears clearly that this R. Eleazar ben Ẓadok is not the R. Eleazar ben Ẓadok who saw the destruction of the Temple and lived in the time of Rabban Gamaliel of Yavneh{5}.
+E2: We have already conjectured above (in the article on R. Eleazar ben Ẓadok) that the one was called Eliezer and the other Eleazar, and that through the abbreviation ראב"צ they were confused with each other{6}.
+E3: — It appears somewhat that the first R. Eleazar ben Ẓadok did not teach halakhot, for he is not mentioned in the council of the sages of the second or the third generation; but he used to mention ancient halakhot and the incidents that became halakhah, as we cited above.
+E4: The later R. Eleazar ben Ẓadok is a master of halakhah, and the halakhot that come in the Mishnah in the name of R. Eleazar ben Ẓadok belong to this later R. Eleazar ben Ẓadok.

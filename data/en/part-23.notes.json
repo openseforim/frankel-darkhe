@@ -1,0 +1,42 @@
+{
+ "1": {
+  "he": "ונראה שר רשב\"ג",
+  "note": "the print has a stray שר before רשב\"ג; read ונראה שרשב\"ג."
+ },
+ "2": {
+  "he": "איזה הוקרי משפט",
+  "note": "printed הוקרי with ה, clearly in the scan; read as חוקרי, 'students [scholars] of law' (the ה/ח confusion Frankel warns of); kept as printed in the Hebrew"
+ },
+ "3": {
+  "he": "ובטח חמדינה",
+  "note": "printed חמדינה; read המדינה, 'the state'"
+ },
+ "4": {
+  "he": "רשב\"ם ב\"ב קל\"א",
+  "note": "the second letter of the tractate abbreviation is broken in the scan (ב\"נ or ב\"ג in the OCR); read ב\"ב, since Rashbam's commentary is on Bava Batra"
+ },
+ "5": {
+  "he": "יבמות מ\"ב ע\"ה",
+  "note": "Printed ע\"ה, which is no folio side; the passage (“I heard in the Vineyard at Yavneh”) is on Yevamot 42b; read ע\"ב."
+ },
+ "6": {
+  "he": "וברכות ס\"ב",
+  "note": "the passage is at the end of Berakhot, 63b; Frankel himself calls it \"the end of Berakhot\" below."
+ },
+ "7": {
+  "he": "בחקה",
+  "note": "misprint in the print for ברוקה."
+ },
+ "8": {
+  "he": "דליסקיה לר\"מ אחרים",
+  "note": "Horayot 13b: they decreed that R. Meir's teachings be cited under the name *Aḥerim* (\"Others\"); rendered by sense."
+ },
+ "9": {
+  "he": "מכפר עדוס",
+  "note": "the place name is damaged in the scan; read עדוס as the OCR has it; the Sefaria text of the Tosefta reads כפר עריס"
+ },
+ "10": {
+  "he": "הרב רש\"ל",
+  "note": "printed רש\"ל; probably S. L. Rapoport (Shelomo Yehudah Leib), who wrote often in Kerem Ḥemed"
+ }
+}

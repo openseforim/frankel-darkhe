@@ -1,0 +1,188 @@
+# Part 24: The fifth generation: R. Nathan
+# Write the alignment to part-24.align.txt (see scripts/seg_align.py)
+
+======== u2  (10 H, 10 E)
+H1: ר' נתן. ר' יהודה הנשיא.
+H2: סומכוס. ר' יוסי בן יהודה.
+H3: ר' שמעון בן יהודה.
+H4: ר' אלעזר בן יהודה.
+H5: ר' יהודה ברבי יוסי.
+H6: ר' מנחם ברבי יוסי.
+H7: ר' אלעזר בן שמעון.
+H8: ר' שמעון בן אלעזר.
+H9: ר' יוסי בן המשולם.
+H10: ר' שמעון בן מנסיא.
+
+E1: R. Nathan. R. Judah the Prince.
+E2: Symmachus. R. Yose ben Judah.
+E3: R. Simeon ben Judah.
+E4: R. Eleazar ben Judah.
+E5: R. Judah son of R. Yose.
+E6: R. Menaḥem son of R. Yose.
+E7: R. Eleazar ben Simeon.
+E8: R. Simeon ben Eleazar.
+E9: R. Yose ben ha-Meshullam.
+E10: R. Simeon ben Menasya.
+
+======== u3  (2 H, 2 E)
+H1: רוב חכמי דור הזה נודעו בשני הסימנים אשר זכרנו בדור הקודם: בחקירה בדברי הקדמונים וגם בדברי חכמי דור הקודם, ובהמצאת סברות והלכות חדשות כאשר יאות לגדולי חקרי לב.
+H2: ועוד בדור שלישית: המשנה נסדרה כמעט על תומה, וההלכות אשר היו נפרדות ומפוזרות נקבצו תחת הדגלים הראויים להן, ובזה היתה המשנה לספר מיוחד ומסודר⟦1⟧.
+
+E1: Most of the sages of this generation were distinguished by the two marks that we mentioned in the previous generation: by inquiry into the words of the early authorities, and also into the words of the sages of the previous generation; and by devising new arguments and halakhot, as befits great searchers of the heart [Judg 5:16].
+E2: And further, in this generation, a third [mark]⚠1: the Mishnah was arranged almost to completion, and the halakhot that had been separate and scattered were gathered under the banners proper to them, and thereby the Mishnah became a distinct and ordered book.{1}
+
+======== u5  (11 H, 9 E)
+H1: ר' נתן — ולפעמים ר' נתן הבבלי
+H2: — עלה מבבל לארץ ישראל בימי רשב"ג ומינוהו לאב"ד לכבוד אביו אשר היה ראש גולה בבבל (הוריות י"ג ועיי' ערוך ערך קמרא).
+H3: ושלשה חכמים בבליים לבד נזכרו במשנה: הלל, ר' נתן, סומכוס, ומהלל עד ר"נ וסומכוס יש משך זמן של ר' שנים⟦2⟧.
+H4: והנה מספורי יוסף בהרבה מקומות נודע כי היהודים רבו מאוד בבבל וישבו בכל מדינה ומדינה ובהערים הגדולות; לכן נראה רחוק מאוד שלא היו שם ג"כ חכמים תופשי התורה.
+H5: ויותר קרוב שלא נודעו בא"י, כי לא עלו שם כ"א כפעם בפעם מצד כי המלחמות והמריבות לא שבתו ולא נחו בא"י ובפרט מזמן אלכסנדר ינאי ואילך, וכאשר אמרו במאמר קצר עומק הענין בית שני לא נחרב אלא מתוך שנאת חנם (יומא ט).
+H6: וגם אם עלו איזה חכמים מבבל לא נשאר זכרונם, כי כבר כתבנו למעלה כי בימים הראשונים לא נזכר שם יחיד האומר, וגם שמות גדולי ארץ ישראל לא נמסרו לנו כ"א שמות הנשיאים ואב"ד.
+H7: נוסף לזה כי הבבליים היו כמעט שנואי נפש אנשי א"י⟦3⟧.
+H8: — והנה יש בידינו עוד היום משנה אחת אשר צורתה וחזותה מוכחת שהיא בבלית, והיא המשנה הראשונה דפ"ד קידושין עשרה יוחסין עלו מבבל כהני לויי ישראלי חללי גרי וחרורי וכו' וזאת הלשון היא בבלית, כי בל' המשנה של א"י נאמר כהנים לויים וכו'.
+H9: ובפירוש אמרו יבמות ל"ז הלל שנו עשרה יוחסין עלו מבבל כהני לויי וכו'.
+H10: ומאחר שהמשנה זאת לבדה נשנית בל' ארמית וכל ההלכות דהלל (והמאמרות דאבות פ"א מי"ג הן בהגדה) נאמרו בל' עברית הנהוגה במשנה נראה שהעלה הלכה זאת מבבל, גם בכמה מקומות הזכיר בבל לשבח וכי שם נתיסדה התורה מאז (עיי' סוכה מ"ד ובמ"א).
+H11: — ולא נאריך בזה הענין (אשר הסתבכו בו איזה חוקרי זמננו) כי אי אפשר להעלות בו כ"א השערות ולא ראייות ברורות.
+
+E1: R. Nathan — and sometimes R. Nathan the Babylonian
+E2: — came up from Babylonia to the Land of Israel in the days of Rabban Simeon ben Gamaliel, and they appointed him Av Beit Din in honor of his father, who was Exilarch in Babylonia (Horayot 13; and see the *Arukh*, s.v. *kamra*).
+E3: Only three Babylonian sages are mentioned in the Mishnah: Hillel, R. Nathan, Symmachus; and from Hillel to R. Nathan and Symmachus there is a span of two hundred years.{2}
+E4: Now it is known from the accounts of Josephus in many places that the Jews were very numerous in Babylonia and lived in every province and in the great cities; it therefore seems very unlikely that there were not also sages there who held fast to the Torah.
+E5: It is more likely that they did not become known in the Land of Israel, for they went up there only from time to time, since wars and strife did not cease or rest in the Land of Israel, especially from the time of Alexander Jannaeus onward; and as they said in a short saying of deep content, the Second Temple was destroyed only because of groundless hatred (Yoma 9).
+E6: And even if some sages went up from Babylonia, their memory did not remain, for we have already written above that in the earliest times the name of the individual speaker was not mentioned, and even of the great men of the Land of Israel only the names of the Nesi'im and of the Av Beit Din have come down to us.
+E7: Add to this that the Babylonians were almost hated by the people of the Land of Israel.{3}
+E8: — Now we still have today one mishnah whose form and appearance prove that it is Babylonian, namely the first mishnah of chapter 4 of Kiddushin: “Ten genealogical classes came up from Babylonia: *kahanei, levai, yisraelei, ḥalalei, gerei* and *ḥarurei*” etc. This language is Babylonian, for in the Mishnah's language of the Land of Israel one says *kohanim, leviyim*, etc. And they said explicitly, Yevamot 37: “Hillel taught: ten genealogical classes came up from Babylonia, *kahanei, levai*” etc. Since this mishnah alone was taught in Aramaic, while all the halakhot of Hillel (the sayings in Avot 1:13 are aggadah) were said in the Hebrew customary in the Mishnah, it seems that he brought this halakhah up from Babylonia; in several places he also mentioned Babylonia with praise, and that the Torah was founded there of old (see Sukkah 44 and elsewhere).
+E9: — We shall not dwell on this matter (in which some investigators of our time have become entangled), for nothing can be drawn from it but conjectures, not clear proofs.
+
+======== u6  (9 H, 9 E)
+H1: ר' נתן לא היה בא בשנים כאשר עלה מבבל כי לא נמצא לו מחלוקת עם גדולי תלמידי ר"ע אשר היו בימים ההם ר"מ וחבריו.
+H2: ובמשנה נזכר לבד ב' פעמים: סוף מס' ברכות וסוף פ"ב דשקלים, ויש קצת מקום ספק אם שני האחרונים אלה נסדרו בעיקר המשנה, ומקומם מורה קצת עליהם שהם נספחו מידי אחרונים (עיי' לקמן פ"ג) אל המשנה⟦4⟧.
+H3: — ומצינו לימודו של ר' נתן על דרך ב' הסימנים אשר זכרנו.
+H4: בסימן הראשון: בפלוגתא דב"ש וב"ה עיי' יבמות ס"ב, קידושין מ"ג, נדרים ע"א.
+H5: — בדברי ר' אלעזר ור' יהושע כתובות נ"ב, תוספתא כלים ב"מ פ"ד והובאה בר"ש שם פי"ד מ"ז.
+H6: — בדברי ר"א וחכמים תוספתא כלים ב"ב פ"ד והובאה בר"ש שם פכ"ו מ"ב.
+H7: — בדברי ר' גמליאל וחכמים תוספתא שם ב"מ פ"ב.
+H8: — וברוב הנך לא נחלקו בא להעמיד מחלוקת הקדמונים באופן הנוטה יותר לקולא ממה שהוא לדברי המשנה או להת"ק דברייתא.
+H9: ועיי' תוספתא דמאי פ"א שמן ערב ב"ש מחייבין וב"ה פוטרין (וכן הוא שם במשנה סוף פ"א) אמר ר' נתן לא היו ב"ה פוטרין אלא בשל פלייטין בלבד, ובזה ר"נ הוא לחומרא.
+
+E1: R. Nathan was not advanced in years when he came up from Babylonia, for no dispute of his is found with the great disciples of R. Akiva, who in those days were R. Meir and his colleagues.
+E2: In the Mishnah he is mentioned only twice: at the end of tractate Berakhot and at the end of chapter 2 of Shekalim; and there is some room for doubt whether these last two were arranged in the body of the Mishnah, and their position somewhat indicates that they were attached to the Mishnah by later hands (see below, ch. 3).{4}
+E3: — We find R. Nathan's learning in the way of the two marks that we mentioned.
+E4: In the first mark: on the dispute of Beit Shammai and Beit Hillel, see Yevamot 62, Kiddushin 43, Nedarim 71.
+E5: — On the words of R. Eliezer and R. Joshua: Ketubot 52; Tosefta Kelim Bava Metzia 4, cited by R. Samson of Sens there, 14:7.
+E6: — On the words of R. Eliezer and the Sages: Tosefta Kelim Bava Batra 4, cited by R. Samson of Sens there, 26:2.
+E7: — On the words of R. Gamaliel and the Sages: Tosefta there, Bava Metzia 2.
+E8: — In most of these he comes [with the words] “they did not disagree” to set the dispute of the early authorities in a way that leans more to leniency than it stands in the words of the Mishnah or of the first Tanna of the baraita.
+E9: And see Tosefta Demai 1: “Perfumed oil (*shemen arev*): Beit Shammai declare it liable and Beit Hillel exempt” (and so it is there in the Mishnah, end of ch. 1); “R. Nathan said: Beit Hillel exempted only that of the perfumers (*palyatin*) alone”; and in this R. Nathan is stringent.
+
+======== u7  (17 H, 26 E)
+H1: וההלכות מסימן השני הן רבות ויקרות מאוד.
+H2: והמפורסמות בהן, ומהן מקצוע גדול בתורה, שבת ע' ר' נתן אומר לא תבערו אש בכל מושבותיכם ביום השבת למה נאמר וכו' הבערה בכלל היתה ולמה יצתה להקיש אליה ולומר לך מה הבערה וכו' אף כל שהוא אב מלאכה חייבין עליה (וזה נודע בכל הש"ס בל' הבערה לחלק יצתה).
+H3: — שם צ"ב המוציא בהמה חיה ועוף לרה"ר ר"נ אומר על שחוטין חייב ועל חיין פטור שהחי נושא את עצמו.
+H4: — שם קל"ד אמר ר"נ פעם אחת הלכתי לכרכי הים ובאת אשה לפני שמלה בנה ראשון ומת שני ומת שלישי הביאתו לפני ראיתיו שהוא אדום אמרתי לה המתיני לו עד שיבלע בו דמו וכו' וכן מספר שם ר"נ שאירע לו כההוא עובדא כאשר הלך לקפוטקיא (ומזה נתפשטה ג"כ הלכה לענין טריפת הריאה עיי' חולין מ"ז).
+H5: — פסחים כ"ב מנין שלא יושיט אדם כוס יין לנזיר ואבר מן החי לבני נח ת"ל לפני עור לא תתן מכשול.
+H6: — שם ע"ח מנין שכל ישראל יוצאין בפסח אחד ת"ל ושחטו אותו כל קהל עדת ישראל.
+H7: — ר"ה כ"ז הוסיף על השופר כל שהוא במינו כשר שלא במינו פסול.
+H8: — כתובות י"ט מנין לנושה בחברו מנה וחברו בחברו מנין שמוציאין מזה ונותנין לזה ת"ל לאשר אשם לו (וזה הדין ידוע בשם שעבודא דר"נ)
+H9: — שם כ"ו אין עדותן מתקיימת עד שיעידו שניהם כאחד ר"נ אומר שומעין דבריו של זה היום וכשיבוא חברו למחר שומעין לו.
+H10: — נדרים כ"ו יש נדר שמקצתו מותר ומקצתו אסור כיצד נדר מן הכלכלה והיו בה בנות שוח ואמר אילו הייתי יודע שבנות שוח שבתוכה לא הייתי נודר וכו'.
+H11: — ב"ק נ"ג שור שדחף את חברו לבור ר"נ אומר בעל השור משלם מחצה ובעל הבור משלם מחצה וכו' עיי"ש.
+H12: — ב"ב ע"ה ספינות ואותיות נקנות במשיכה ובשטר.
+H13: — שם קנ"ג מי מוציא מיד מי וכו' ר"נ אומר אם בריא הוא עליו להביא ראייה שהיה שכיב מרע ואם שכיב מרע הוא עליו להביא ראייה וכו'.
+H14: — חולין י"ב זרק סכין לנועצה בכותל והלכה ושחטה כדרכה ר"נ מכשיר (כלו' לחולין לא בעי כוונה ועיי"ש ל"ב).
+H15: וברוב המאמרים אלה הלכה כר"נ, והם מקצועות בתורה.
+H16: ור"נ נשתבח בהלכותיו בדיני ממונות בזה"ל: ר"נ דיינא הוא ונחית לעומקא דדינא (ב"ק נ"ג ב"מ קי"ז).
+H17: — ולא נמצאו הלכות לר"נ כ"א מעט מזער בדיני ברכות, גם לא בעיקר דיני אישות כלו' בעריות ונדה, בעונשין (חייבי מיתות ומלקות), ובמעשה הקרבנות.
+
+E1: The halakhot of the second mark are many and very precious.
+E2: The best known of them, some of which form a great branch of the Torah: Shabbat 70: “R. Nathan says: ‘You shall kindle no fire throughout your habitations on the Sabbath day’ [Exod 35:3]; why is it said? etc. Kindling was included [in the general rule], and why was it singled out?
+E3: To compare [the others] to it and to tell you: just as kindling etc., so for everything that is a principal category of labor one is liable for it” (and this is known throughout the Talmud by the phrase “kindling was singled out to divide”).
+E4: — Ibid. 92: “One who carries out a domestic animal, a wild animal or a bird into the public domain: R. Nathan says, for slaughtered ones he is liable, and for live ones he is exempt, for the living carries itself.”
+E5: — Ibid. 134: “R. Nathan said: Once I went to the coastal cities, and a woman came before me who had circumcised her first son and he died, the second and he died; the third she brought before me.
+E6: I saw that he was red.
+E7: I said to her: Wait for him until his blood is absorbed in him” etc.; and R. Nathan relates there likewise that the same thing happened to him when he went to Cappadocia (and from this a halakhah spread also concerning a *terefah* of the lung; see Chullin 47).
+E8: — Pesachim 22: “From where [do we know] that a person may not hand a cup of wine to a Nazirite, or a limb from a living animal to the sons of Noah?
+E9: Scripture teaches: ‘Before the blind you shall not put a stumbling block’ [Lev 19:14].”
+E10: — Ibid. 78: “From where [do we know] that all Israel can fulfill their obligation with one paschal lamb?
+E11: Scripture teaches: ‘And all the assembly of the congregation of Israel shall slaughter it’ [Exod 12:6].”
+E12: — Rosh Hashanah 27: “If one added anything to the shofar: of its own kind, it is fit; not of its own kind, it is unfit.”
+E13: — Ketubot 19: “From where [do we know] that if one is owed a maneh by his fellow, and his fellow by another, we collect from this one and give to that one?
+E14: Scripture teaches: ‘To him to whom he is indebted’ [Num 5:7]” (this law is known by the name *shi'abuda de-Rabbi Natan*, “the lien of R. Nathan”).
+E15: — Ibid. 26: “Their testimony is not established until both testify together.
+E16: R. Nathan says: We hear the words of this one today, and when his fellow comes tomorrow we hear him.”
+E17: — Nedarim 26: “There is a vow part of which is permitted and part forbidden.
+E18: How? If one vowed [to abstain] from a basket, and there were white figs (*benot shuaḥ*) in it, and he said: had I known that there were white figs in it I would not have vowed” etc.
+E19: — Bava Kamma 53: “An ox that pushed its fellow into a pit: R. Nathan says, the owner of the ox pays half and the owner of the pit pays half” etc.; see there.
+E20: — Bava Batra 75: “Ships and letters are acquired by pulling and by a deed.”
+E21: — Ibid. 153: “Who must remove from whom etc.?
+E22: R. Nathan says: If he is healthy, he must bring proof that he was dangerously ill; and if he is dangerously ill, he must bring proof” etc.
+E23: — Chullin 12: “If one threw a knife to stick it in the wall, and it went and slaughtered in the proper way, R. Nathan declares it fit” (that is, unconsecrated slaughter does not require intention; and see there, 32).
+E24: In most of these sayings the halakhah follows R. Nathan, and they are branches of the Torah.
+E25: R. Nathan was praised for his halakhot in civil law in these words: “R. Nathan is a judge and goes down to the depth of the law” (Bava Kamma 53, Bava Metzia 117).
+E26: — No halakhot of R. Nathan are found, except very few, in the laws of blessings; nor in the main laws of marriage, that is, forbidden unions and the menstruant; in punishments (those liable to death and to lashes); or in the performance of the sacrifices.
+
+======== u8  (4 H, 5 E)
+H1: בדברי הגדה יש לו מאמרים נחמדים.
+H2: ר"ה ט"ז ר"נ אומר אדם נידון בכל שעה שנאמר לרגעים תבחננו.
+H3: יבמות ק"ט הנודר כאילו בונה במה והמקיימו כאילו מקריב קרבן עליה.
+H4: כתובות מ"ו אזהרה למוציא שם רע מנלן אמר ר"נ מונשמרת מכל דבר רע.
+
+E1: In aggadah he has delightful sayings.
+E2: Rosh Hashanah 16: “R. Nathan says: A person is judged at every moment, as it is said, ‘You try him every moment’ [Job 7:18].”
+E3: Yevamot 109: “One who vows is as if he built a high place, and one who fulfills [the vow] as if he offered a sacrifice upon it.”
+E4: Ketubot 46: “From where is the warning to one who brings out an evil name?
+E5: R. Nathan said: From ‘You shall keep yourself from every evil thing’ [Deut 23:10].”
+
+======== u9  (3 H, 3 E)
+H1: ר"נ היה בקי בחכמת המדידה והתשבורת עיי' לקמן, גם העמיק בחכמת המזלות.
+H2: עיי' פסחים צ"ד כל היישוב כולו תחת כוכב אחד יושב.
+H3: עוד שם בימות החמה חמה מהלכת בגובה של רקיע וכו'.
+
+E1: R. Nathan was expert in the science of measurement and geometry (see below), and he also went deep into the science of the constellations.
+E2: See Pesachim 94: “The whole inhabited world sits under one star.”
+E3: Further there: “In the summer days the sun travels in the height of the firmament” etc.
+
+======== u10  (8 H, 7 E)
+H1: ב"מ פ"ו איתא רבי ורבי נתן סוף משנה.
+H2: ולדעת רש"י שם הכוונה הם פירשו וסדרו את המסכתות; וא"כ היה ר"נ ממסדרי המשנה.
+H3: ובכתובות צ"ג איתא על המשנה דהתם: תניא זו משנת ר' נתן.
+H4: והיה נראה לומר שזאת המשנה סידרה ר"נ, ולהיפך מצינו זו משנת רבי כלו' שרבי סידרה ולא ר"נ עיי' ב"ב אמר לי' ר' נתן לרבי שניתם משנתכם וכו'.
+H5: אך תמורה ט"ז איתא רש ואיש תככים נפגשו בשעה שהתלמיד הולך אצל רבו וכו' זו היא משנת ר' נתן, והכוונה זו היא שיטתו של ר"נ; וכן בא בש"ס בהרבה מקומות משנת תנא פלוני.
+H6: וא"כ גם הך דכתובות צ"ג יש לפרש זו משנת ר' נתן כלו' שיטתו והלכתו של ר"נ.
+H7: — ודע דרב שרירא גאון באגרתו וכן הרמב"ם בהקדמתו לס' זרעים לא זכרו כ"א רבי לבד למסדר המשנה ושתקו כלל וכלל מר' נתן.
+H8: ולדבריהם נראה שפי' המאמר „רבי ורבי נתן סוף משנה“ הוא רבי ורבי נתן הם התנאים האחרונים אשר נזכרו במשנה. ועיי' לקמן פ"ג.
+
+E1: In Bava Metzia 86 it says: “Rabbi and R. Nathan are the end of the Mishnah.”
+E2: In Rashi's view there, the meaning is that they explained and arranged the tractates; and if so, R. Nathan was one of the redactors of the Mishnah.
+E3: And in Ketubot 93 it says about the mishnah there: “It is taught: this is the Mishnah of R. Nathan,” and one might have said that R. Nathan arranged this mishnah; and conversely we find “this is the Mishnah of Rabbi,” meaning that Rabbi arranged it and not R. Nathan; see Bava Batra [131]: “R. Nathan said to Rabbi: You have taught your Mishnah” etc. But in Temurah 16 it says: “‘The poor man and the oppressor meet together’ [Prov 29:13]: when the student goes to his teacher” etc., “this is the Mishnah of R. Nathan,” and the meaning is: this is the method of R. Nathan; and so “the Mishnah of such-and-such a Tanna” occurs in the Talmud in many places.
+E4: If so, the passage in Ketubot 93 too is to be explained: “this is the Mishnah of R. Nathan,” that is, the method and halakhah of R. Nathan.
+E5: — Know that R. Sherira Gaon in his Epistle, and likewise Maimonides in his introduction to [the order] Zera'im, named only Rabbi as redactor of the Mishnah and were entirely silent about R. Nathan.
+E6: According to them, it seems that the explanation of the saying “Rabbi and R. Nathan are the end of the Mishnah” is: Rabbi and R. Nathan are the last Tannaim mentioned in the Mishnah.
+E7: And see below, ch. 3.
+
+======== u11  (3 H, 3 E)
+H1: לר"נ ייחסו מסכתא שלימה ונקראת אבות דר"נ, והיא כעין תוספתא למס' אבות (ובפי' הרמב"ן על התורה נקרא תוספתא דמס' אבות).
+H2: ובחלק ג' נברר בעה"י כי פ"ה דאבות יצא מר' נתן כלו' הוא סידרו ועליו נאמר בראשונה אבות דר"נ.
+H3: ואפשר שע"ז כיוונו באמרם רבי ור"נ סוף משנה.
+
+E1: To R. Nathan they attributed a whole tractate, called *Avot de-Rabbi Natan*; it is a kind of Tosefta to tractate Avot (and in Naḥmanides' commentary on the Torah it is called the Tosefta of tractate Avot).
+E2: In Part Three we shall make clear, with God's help, that chapter 5 of Avot came from R. Nathan, that is, he arranged it, and it was this that was first called *Avot de-Rabbi Natan*.
+E3: And possibly this is what they meant in saying “Rabbi and R. Nathan are the end of the Mishnah.”
+
+======== u12  (2 H, 2 E)
+H1: ר"נ חיבר הברייתא דמ"ט מדות ונזכרת ברש"י ותו' ויסוד מורא להראב"ע⟦5⟧.
+H2: והברייתא זאת אבדה באורך הימים, וניסדה בעיקרה בעניני המדידה והתשבורת, וגם בעניני הגדה⟦6⟧.
+
+E1: R. Nathan composed the Baraita of the Forty-Nine Rules (*middot*), which is mentioned in Rashi and Tosafot and in *Yesod Mora* of Ibn Ezra{5}.
+E2: This baraita was lost in the course of time; it was founded chiefly on matters of measurement and geometry, and also on matters of aggadah{6}.
+
+======== u13  (4 H, 4 E)
+H1: בעל מחלקותו של ר' נתן הוא לרוב רבי, ורבי דיבר עמו פא"פ עיי' ב"ב קל"א אמר רבי ילדות היתה בי העזתי פני בנתן הבבלי.
+H2: — גם רשב"ג חולק עמו לפעמים פא"פ.
+H3: — ולפעמים הולק על ר"מ ור' יהודה וכו' ובשום מקום לא מצינו שחלק עמהם פא"פ.
+H4: — ר' נתן שאל את סומכוס בדבר הלכה כתובות נ"ב.
+
+E1: R. Nathan's opponent in disputes is mostly Rabbi, and Rabbi spoke with him face to face; see Bava Batra 131: "Rabbi said: It was youthfulness in me that I was impudent toward Nathan the Babylonian."
+E2: — Rabban Simeon ben Gamaliel too sometimes disputes with him face to face.
+E3: — And sometimes he disputes with R. Meir and R. Judah etc., and nowhere do we find that he disputed with them face to face.
+E4: — R. Nathan asked Symmachus about a matter of halakhah, Ketubot 52.

@@ -100,6 +100,9 @@ def parse_pages(stems):
             if not s:
                 if para:
                     units.append(("p", " ".join(para))); para = []
+            elif s.startswith("#+") and units and units[-1][0] == "h" and not para:
+                # the second printed line of a heading: one row with the line before
+                units[-1] = ("h", units[-1][1] + " " + s[2:].strip())
             elif s.lstrip("{}page:v_0123456789 ").startswith("#"):
                 if para:
                     units.append(("p", " ".join(para))); para = []

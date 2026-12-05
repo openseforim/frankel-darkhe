@@ -1,0 +1,400 @@
+# Part 29: Variants in Peah and Demai
+# Write the alignment to part-29.align.txt (see scripts/seg_align.py)
+
+======== u2  (6 H, 7 E)
+H1: פ"א מ"ב ולפי רוב העניים ולפי רוב הענוה כן הוא בנוסחאות שלנו.
+H2: ובמשנה בירושלמית ליתא להך מ' רוב.
+H3: עיי' בתיו"ט. — הענוה עיי' בפי' הרמב"ם וז"ל יש מי שיקרא ענוה בוי"ו ופי' מה שתענה הארץ וכו' ויש מי שיקרא ענבה בבי"ת וכו' ועיי' ג"כ בר"ש וכל הפירושים הם דחוקים קצת לגי' ענוה.
+H4: ולקמן פ"ו מ"ז איתא ג"כ ענוה ושם א"א לפרש כ"א מלשון ענבה.
+H5: ולפי מה שהערנו לעיל בל' קלילא דהירושלמי שנתחלפה בו הרבה פעמים בי"ת בוי"ו, נראה המוחוור שהאי תנא ירושלמי הוא, כלו' שיש לפנינו במשנתנו נוסחא ירושלמית (וכמו שהיא מ"א דב"ק עיי' לעיל ד' 222) וענוה וענבה אחת הוא.
+H6: ועיי' לקמן פ"ו מ"א.
+
+E1: 1:2: "and according to the number of the poor and according to the size of the yield (*anavah*)."
+E2: So it is in our versions; in the Jerusalem Mishnah the word "number" (*rov*) is missing; see *Tosafot Yom Tov*.
+E3: — *Ha-anavah*: see Maimonides' Commentary, in these words: "Some read *anavah* with *vav* and explain it as what the land yields (*she-ta'aneh*) etc., and some read *ʿinbah* with *bet* etc."; and see also R. Samson of Sens.
+E4: All the explanations are somewhat forced for the reading *anavah*.
+E5: Below, 6:7, *anavah* is also found, and there it cannot be explained except from the word *ʿinbah*.
+E6: According to what we remarked above on the light language (*lishna kelila*) of the Yerushalmi, in which *bet* is often exchanged with *vav*, the most likely view is that this Tanna is a Jerusalem one; that is, we have in our Mishnah a Jerusalem version (as in the first mishnah of Bava Kamma; see above, p. 222), and *anavah* and *ʿinbah* are one.
+E7: And see below, 6:1.
+
+======== u3  (4 H, 5 E)
+H1: שם מ"ו במשנה ירושלמית איתא הך משנה בזה"ל: לעולם הוא נותן משום פאה ופטור מן המעשרות עד שימרח ונוטל מן הגורן וזורע וכו' עד שימרח ומאכל לבהמה לחיה ולעופות ופטור מן המעשרות עד שימרח דברי ר"ע.
+H2: והנה חסר הבבא ונותן משום הפקר וכו' והוא משגגת הסופרים, דהירושלמי עצמו אמר בגמ' שם מתני' דב"ש היא דבש"א הפקר עניים הפקר (והובא בר"ש למשנתנו), וזה קאי אבבא נותן משום הפקר וכו'.
+H3: — ועוד יש שינוי בין נוסחתנו לנוסחת הירושלמי בענין סדר הבבות, דלפי משנתנו קאי ר"ע אבבא ונוטל מן חגורן וכו' וחכמים פליגי עליה עיי' ירושלמי מעשרות פ"ה הלכה א', ולפי נוסחת הירושלמית קאי ר"ע אכולה הנך בבות, וחכמים פליגי אבבא מציעא.
+H4: ובקל יובן שהנוסחא שלנו היא יותר מדויקת, ואפשר שנפל גם פה טעות בנוס' ירושלמית.
+
+E1: Ibid. 1:6: in the Jerusalem Mishnah this Mishnah reads in these words: "One may always give [it] as peah and be exempt from the tithes until he has smoothed [the pile]; and he may take from the threshing floor and sow etc. until he has smoothed; and [give it] as food to cattle, to beasts and to birds, and be exempt from the tithes until he has smoothed
+E2: — the words of R. Akiva."
+E3: Thus the clause "and he may give it as ownerless etc." is missing, and that is an oversight of the scribes; for the Yerushalmi itself says in the Gemara there: "Our Mishnah is [according to] Beit Shammai, for Beit Shammai say: ownerless for the poor is ownerless" (and it is cited by R. Samson of Sens on our Mishnah), and this refers to the clause "he may give it as ownerless etc.".
+E4: — There is a further difference between our version and the version of the Yerushalmi in the order of the clauses: according to our Mishnah R. Akiva refers to the clause "and he may take from the threshing floor etc.", and the Sages disagree with him (see Yerushalmi Ma'aserot 5:1); while according to the Jerusalem version R. Akiva refers to all these clauses, and the Sages disagree on the middle clause.
+E5: It is easily understood that our version is the more exact one; and it is possible that here too an error fell into the Jerusalem version.
+
+======== u4  (2 H, 2 E)
+H1: פ"ב מ"א ואלו (עיי' בתיו"ט הנוסחאות, אבל מהירושלמי אין להוכיח כלל, כי לרוב בא בירושלמי שלא בדקדוק ,,אלו“ ,,ואלו“, ונראה שהרגיש קצת בזה התיו"ט סנהדרין פ"ט מ"א עיי"ש).
+H2: — ושביל הרבים ושביל היחיד עיי' בתיו"ט שינוי נוסחאות ובמ' ד"ר כאשר הוא לפנינו במשנה.
+
+E1: 2:1: "and these" (see *Tosafot Yom Tov* on the versions; but nothing at all can be proven from the Yerushalmi, for in the Yerushalmi "these" and "and these" mostly come without exactness; and it seems that *Tosafot Yom Tov* sensed this somewhat, Sanhedrin 9:1; see there).
+E2: — "And a public path and a private path": see *Tosafot Yom Tov* on the variant readings; in the Mishnah of the first printed edition it is as we have it in the Mishnah.
+
+======== u5  (4 H, 10 E)
+H1: שם מ"ב אמת המים שאינה יכולה להקצר כאחת ר' יהודה אומר מפסקת.
+H2: לפי המשנה שלפנינו יש לומר דכולה מתני' ר"י היא ולית כאן מחלוקת, אבל בת"כ פ' קדושים פרק ב' פ"ב איתא אמת המים הקבועה הרי זו מפסקת רי"א אם אינה יכולה לחיקצר כאחת הרי זו מפסקת ע"כ, וזה הוא כוונת הגמ' ירושלמית למשנתנו הוון בעי מימר ולא פליגין אשכחת תני אמת המים הקבועה הרי זו מפסקת ע"כ.
+H3: וכוונת הירושלמי על הך ת"כ (ובזה נדחו דברי הכ"מ פ"ג מ"ה מתנות עניים אשר הם דחוקים בעצמן).
+H4: — שם נותן פאה לכל כן הוא בכל הנוסחאות שלנו ובת"כ שם; אבל במשנה ירושלמית פאה אחת לכל, עיי' בתיו"ט.
+
+E1: Ibid. 2:2: "a water channel that cannot be harvested at once
+E2: — R. Judah says: it divides."
+E3: According to the Mishnah before us one may say that the whole Mishnah is R. Judah's and there is no dispute here; but in Sifra, Kedoshim, chapter 2, 2, it reads: "A fixed water channel divides.
+E4: R. Judah says: if it cannot be harvested at once, it divides"
+E5: — end of quotation.
+E6: And this is the intent of the Jerusalem Gemara on our Mishnah: "They wished to say that they do not disagree; it was found taught: a fixed water channel divides"
+E7: — end of quotation.
+E8: The Yerushalmi has this Sifra in view (and thereby the words of the *Kessef Mishneh* on Matenot Aniyim 3:5, which are forced in themselves, are refuted).
+E9: — Ibid.: "he gives peah for all."
+E10: So it is in all our versions and in Sifra there; but in the Jerusalem Mishnah: "one peah for all"; see *Tosafot Yom Tov*.
+
+======== u6  (2 H, 2 E)
+H1: שם מ"ג ואינו מפסיק לאילן אלא גדר ובת"כ שם פ"ג הובא הך משנה בהך לישנא אלא גדך גבוה עשרה טפחים.
+H2: ואפשר שהנך ג' תיבות ,,גבוה י' טפחים“ הן הוספה לפרש, ובנוסחאות המשנה אינן.
+
+E1: Ibid. 2:3: "and nothing divides for a tree but a fence"; and in Sifra there, chapter 3, this Mishnah is cited in these words: "but a fence ten handbreadths high".
+E2: It is possible that these three words, "ten handbreadths high", are an addition made to explain, and they are not in the versions of the Mishnah.
+
+======== u7  (1 H, 2 E)
+H1: שם מ"ד נוהגין היו בית (בירושלמי בבית) אבא נותנין, כן הוא בכל נוסחאות המשנה ובת"כ (ומה שנרשם בצד המשנה ס"א ,,שהיו“ לא נמצאת הך נוסחא באיזה משניות אשר לפני).
+
+E1: Ibid. 2:4: "the house of Abba used to give" (in the Yerushalmi: "in the house of Abba").
+E2: So it is in all the versions of the Mishnah and in Sifra (and as for what is noted beside the Mishnah, "another version: 'who were'", this reading is not found in any of the Mishnayot before me).
+
+======== u8  (1 H, 1 E)
+H1: שם מ"ה בנוסחאות שלנו אע"פ שהוא עושהו וכו' אע"פ שעשאן, ובירושלמי אע"פ שהוא עושה.
+
+E1: Ibid. 2:5: in our versions: "even though he makes it etc., even though he made them"; and in the Yerushalmi: "even though he makes".
+
+======== u9  (1 H, 2 E)
+H1: שם מ"ו מעשה שזורע (בירושלמי כשזורע) לפני ר"ג וכו' שקיבל מאבא, כן הוא בכל נוסחאות המשנה (ונרשם על הצד ס"א ,,ובא“ ,,מאביו“. ולא מצאתי הנך תיבות בנוסחאות שלנו).
+
+E1: Ibid. 2:6: "It happened that [R. Simeon of Mizpah] sowed" (in the Yerushalmi: "when he sowed") "before Rabban Gamaliel etc. ... who received from Abba".
+E2: So it is in all the versions of the Mishnah (and noted on the side is "another version: 'and came', 'from his father'"; I have not found these words in our versions).
+
+======== u10  (2 H, 2 E)
+H1: שם מ"ז שחובת הפאה בקמה.
+H2: ובירושלמי שחובת הקציר עיי' בתיו"ט.
+
+E1: Ibid., mishnah 7: "that the obligation of pe'ah is in the standing grain"; and in the Yerushalmi "that the obligation is at the reaping".
+E2: See *Tosafot Yom Tov*.
+
+======== u11  (1 H, 1 E)
+H1: שם מ"ח ממה שקצר, כן הוא בכל הנוסחאות (ונרשם על הצד (ס"א „למה“ ולא מצאתיו בנוסחאות שלנו).
+
+E1: Ibid., mishnah 8: "from what he reaped" (*mi-mah she-qaẓar*): so it is in all the versions (and it is noted in the margin, (another reading: "*lamah*"), and I have not found it in our versions).
+
+======== u12  (1 H, 1 E)
+H1: פ"ג מ"א מלבנות התבואה שבין הזתים כבר הערנו לעיל (ד' 217) שהירושלמי מביא נוסחא אחרת שבין אילנות.
+
+E1: Chapter 3, mishnah 1: "the plots of grain between the olive trees": we have already remarked above (p. 217) that the Yerushalmi cites another version, "between trees".
+
+======== u13  (4 H, 4 E)
+H1: שם מ"ב בזורע שבת או חרדל.
+H2: ובש"ס ירושלמי משמע קצת שהנוסחא הישנה היתה בשבת וחרדל עיי"ש במפרש וצ"ע.
+H3: — ועיי' בתיו"ט שינוי נוסחאות בענין בשלשה.
+H4: ובירושלמי וכן במשנה ד"ר בשלשה (ולא „בשנים או“).
+
+E1: Ibid., mishnah 2: "one who sows dill or mustard".
+E2: From the Talmud Yerushalmi it seems somewhat that the old version was "dill and mustard"; see the commentator there, and the matter needs study.
+E3: — And see in *Tosafot Yom Tov* the variant readings concerning "in three [places]".
+E4: In the Yerushalmi, and so also in the Mishnah of the first printed edition, "in three [places]" (and not "in two or").
+
+======== u14  (4 H, 8 E)
+H1: שם מ"ו ר' יהושע אומר העושה סאתים, כן הוא במשב"ג ובמשב"ט, אבל בירושלמי רי"א עושה וכן הוא במ' ד"ר, וא"כ ר"י מפרש דברי ר"א כלו' מתי חייב בית רובע זריעה בעושה סאתים צמיחה, ומוסיף על ר"א דלר"א חייב בבית רובע מ"מ ולר"י דוקא בעושה סאתים.
+H2: אך בירושלמי איתא מ"ט דר"א נאמר כאן שדך ונאמר בכלאים וכו' מ"ט דר"י נאמר כאן שדך ונאמר להלן ושכחת והובא בר"ש עיי"ש.
+H3: הרי דלר"י לית לי' שום דרשה להצריך רובע, אם לא נדחוק דר"י אית לי' נמי הך דרשה דר"א.
+H4: ויותר נראה שיש ט"ס בירושלמי וצ"ל העושה כמו במשב"ם.
+
+E1: Ibid., mishnah 6: "R. Joshua says: that which yields (*ha-oseh*) two se'ahs": so it is in the Mishnah in the Gemara and in the Mishnah [marked] משב"ט⚠1; but in the Yerushalmi "R. Joshua says: yields" (*oseh*), and so it is in the Mishnah of the first printed edition.
+E2: If so, R. Joshua explains the words of R. Eliezer, that is to say: when is a plot of a quarter[-kav] of sowing liable?
+E3: When it yields two se'ahs of growth; and he adds to R. Eliezer, for according to R. Eliezer a plot of a quarter is liable in any case, and according to R. Joshua only when it yields two se'ahs.
+E4: But in the Yerushalmi it says: "What is the reason of R. Eliezer?
+E5: It is said here 'your field' and it is said in Kil'ayim etc. What is the reason of R. Joshua?
+E6: It is said here 'your field' and it is said further on 'and you forget'" [Deut 24:19], and it is cited by R. Samson of Sens; see there.
+E7: Thus according to R. Joshua he has no derivation at all requiring a quarter, unless we force [the matter and say] that R. Joshua also holds this derivation of R. Eliezer.
+E8: It seems more likely that there is a scribal error in the Yerushalmi, and one should read *ha-oseh*, as in the Mishnah editions.
+
+======== u15  (2 H, 2 E)
+H1: שם מ"ז הכותב נכסיו ש"מ, כן הוא בכל נוסחאות המשנה שלפנינו, ובצדו כתוב (אחר מ' נכסיו) „לאחר והוא“ והוא תקון ללא צורך מסופרים מאוחרים ע"פ המשנה ב"ב קמ"ו עיי"ש.
+H2: — עוד יש במשנה זאת איזה שינוים בין הבבלי וירושלמי, ונדפסים בצד המשנה.
+
+E1: Ibid., mishnah 7: "one who writes [over] his property [while] dangerously ill": so it is in all the versions of the Mishnah before us; and beside it is written (after the word "his property") "to another, and he"; and this is an unnecessary emendation by late scribes, on the basis of the Mishnah, Bava Batra 146; see there.
+E2: — There are further in this mishnah some differences between the Bavli and the Yerushalmi, and they are printed beside the Mishnah.
+
+======== u16  (1 H, 1 E)
+H1: שם מ"ח הכותב נכסיו, כן הוא בכל נוסחאות המשנה וכן איתא בתוספתא, אבל בגיטין ט' הובא המשנה כל נכסיו ועיי"ש ברשב"א ובר"ן דהאי כל דוקא, וכן איתא ברמב"ם ה' עבדים פ"ב ה"ב אם היה כתוב בו כל נכסי' וכו' וגם הרע"ב גורס כל.
+
+E1: Ibid., mishnah 8: "one who writes [over] his property": so it is in all the versions of the Mishnah, and so it is in the Tosefta; but in Gittin 9 the mishnah is cited [as] "all his property"; and see there in R. Solomon ben Adret and R. Nissim, that this "all" is precise; and so it is in Maimonides, Hilkhot Avadim 2:2: "if there was written in it 'all my property' etc."; and R. Obadiah of Bertinoro too reads "all".
+
+======== u17  (1 H, 2 E)
+H1: פ"ד מ"ח משבאו לעונת המעשרות ופדאו חייבין, ובירושלמי פטורין והוא טעות דמוכחא, וחלה פ"ג מ"ד גם בירושלמי חייבין ועיי' בש"ס ירושלמי למשנתנו.
+
+E1: Chapter 4, mishnah 8: "once they reached the season of tithes and he redeemed them, they are liable"; and in the Yerushalmi "exempt", and this is an evident error; and in Challah 3:4 the Yerushalmi too has "liable".
+E2: And see the Talmud Yerushalmi on our mishnah.
+
+======== u18  (3 H, 3 E)
+H1: שם מ"ט „לאיש פלוני“, כן הוא בכל הנוסחאות.
+H2: — עוד שם לעני שנמצא כן הוא בכל נוסחאות בבליות.
+H3: ובירושלמי מדוייק יותר הנמצא.
+
+E1: Ibid., mishnah 9: "for So-and-so": so it is in all the versions.
+E2: — Further there: "for the poor man who is found" (*she-nimẓa*): so it is in all the Babylonian versions.
+E3: In the Yerushalmi, more precisely, *ha-nimẓa*.
+
+======== u19  (1 H, 2 E)
+H1: שם מ"י קצר מלא ידו וכו', ובירושלמי היה קוצר קצר מלא וכו' וכן הובא המשנה ת"כ קדושים פרק ב' פ' ה' ובמ' ד"ר היה קוצר מלא ובת"כ מוסיף עוד עקצותו עקרב נבעת נפל מידו וכו' ואפשר שהוא הוספה לפרש.
+
+E1: Ibid., mishnah 10: "he reaped his hand full etc.", and in the Yerushalmi "he was reaping, reaped [his hand] full etc."; and so the mishnah is cited in Sifra, Kedoshim, chapter 2, section 5; and in the Mishnah of the first printed edition "he was reaping [his hand] full".
+E2: And the Sifra further adds: "a scorpion stung him, he was startled, it fell from his hand etc."; and it may be an addition by way of explanation.
+
+======== u20  (6 H, 5 E)
+H1: פ"ה בפרק זה יש איזה שינויים בין נוסחאות הבבליות וירושלמית כגון במ"א כל הנוגע ירושלמי הנוגעת וכו'.
+H2: — מ"ג אין מגלגלין בטופח, כן הוא בכל נוסחאות בבליות, ובמשנה ירושלמית איתא בטופיח.
+H3: והנה בכל מקום נמצא בירושלמי במשנה טופח עיי' לקמן פ"ו מ"ז, כלאים פ"א מ"א, ומזה נראה קצת שלכוונה מיוחדת נמצא במשנתנו טופיח להורות שהוא מל' משקה טופח (ולא מל' של טופח פ"ו מ"ז שפתרונו איזה מין זרע) וכמו שמפרש באמת הש"ס ירושלמי המרבץ שדהו וכו'.
+H4: וזה שלא כפי' הרמב"ם ועיי' בר"ש במשנתנו.
+H5: — מ"ד ליתא בירושלמי מ' יטול, והוא משגגת הסופר.
+H6: — שם מ"ה זה נותן לזה חלקו מעשר עני, ובירושלמי חלקו ומעשר עני.
+
+E1: Chapter 5: In this chapter there are some differences between the Babylonian and the Jerusalem versions, for example in mishnah 1, "whatever touches" (*ha-noge'a*), Yerushalmi *ha-noga'at* etc.
+E2: — Mishnah 3: "one may not roll [a beam over] moist [ground]" (*ba-tofeaḥ*): so it is in all the Babylonian versions, and in the Jerusalem Mishnah it says *ba-tofiaḥ*.
+E3: Now everywhere in the Yerushalmi the Mishnah has *tofeaḥ* (see below 6:7, Kil'ayim 1:1), and from this it seems somewhat that it is with a special intention that *tofiaḥ* is found in our mishnah: to show that it is from the expression "liquid that moistens" (*mashkeh tofeaḥ*) (and not from the expression *shel tofaḥ*, 6:7, whose meaning is a certain kind of seed), as the Talmud Yerushalmi indeed explains: "one who sprinkles his field etc." And this is not according to Maimonides' explanation; and see R. Samson of Sens on our mishnah.
+E4: — Mishnah 4: the word "he shall take" is lacking in the Yerushalmi, and it is an oversight of the scribe.
+E5: — Ibid., mishnah 5: "this one gives that one his share of the poor man's tithe", and in the Yerushalmi "his share and the poor man's tithe".
+
+======== u21  (1 H, 1 E)
+H1: שם מ"ו לא ישכור אדם את הפועלים, ובירושלמי את הפועל והוא מדויק יותר דהא איתא במשנה ע"מ שילקט „בנו אחריו“. —
+
+E1: Ibid., mishnah 6: "a man shall not hire the workers", and in the Yerushalmi "the worker"; and this is more precise, for the mishnah says "on condition that his son gleans after him". —
+
+======== u22  (2 H, 3 E)
+H1: שם שנאמר וכו' גבול עולים, כן הוא בכל נוסחאות בבליות וכן היתה גי' הרמב"ם בפירושו ע"ש ונרשם על הצד „ירו' עולם“.
+H2: אמת שכן הוא במ' בירושלמי, אבל המעיין שם בגמ' יראה בבירור שהוא ט"ס וצ"ל עולים כמו בבבלי, דהא איתא התם ר' ירמיה ור' יוסף חד אמר אלו עולי מצרים וחד אמר אלו שירדו מנכסיהן; הרי לך בעליל שקראו במשנה עולים.
+
+E1: Ibid.: "as it is said etc. 'the boundary of those who go up' (*olim*)" [Prov 23:10]: so it is in all the Babylonian versions, and so was Maimonides' reading in his commentary; see there.
+E2: And it is noted in the margin: "Yerushalmi: *olam*".
+E3: True, so it is in the Mishnah in the Yerushalmi; but whoever studies the Gemara there will see clearly that it is a scribal error and one should read *olim*, as in the Bavli, for it says there: "R. Jeremiah and R. Joseph: one said, these are those who came up from Egypt, and the other said, these are those who came down from their property"; here you have it plainly that they read *olim* in the Mishnah.
+
+======== u23  (1 H, 1 E)
+H1: פ"ו מ"א בש"א הבקר ובירושלמי עד שיבקיר ונראה שגם בדברי ב"ה צ"ל אינו הבקר עד שיובקר (וכמו שנרשם על הצד נ"א), וכן הוא עדיות פ"ג מ"ד⟦1⟧ (עוד יש בירושלמי במשנתנו ט"ס ואחד של ד' קבין ושכחו בו ונראה שצ"ל ושכחוהו.)
+
+E1: Chapter 6, mishnah 1: Beit Shammai [say]: "ownerless" (*hevker*), and in the Yerushalmi "until he declares it ownerless" (*she-yavkir*); and it seems that in the words of Beit Hillel too one should read "it is not ownerless until it is declared ownerless (*she-yuvkar*)" (as is noted in the margin as another reading), and so it is in Eduyot 3:4⚠2{1} (there is also in the Yerushalmi in our mishnah a scribal error: "and one of four kavs, and they forgot in it"; and it seems that one should read "and they forgot it".)
+
+======== u24  (2 H, 2 E)
+H1: שם מ"ג ראשי שורות וכו' העומר שהחזיק וכו' מודים וכו' הסדר ראוי להיות להיפך העומר שהחזיק מודים וכו', ראשי שורות וכו' דהא האי מודים קאי אמשנה ב', וראשי שורות וכו' הוא מקושר למשנה ד'.
+H2: אך בכל נוסחאות המשניות הסדר הוא כאשר הוא לפנינו, וכן היה לפני הרמב"ם והר"ש, וכן היה מסודר לפני בעלי הש"ס ירושלמי עיי"ש⟦2⟧.
+
+E1: Ibid., mishnah 3: "the ends of rows etc.; the sheaf which he took hold of etc.; [Beit Shammai] agree etc.": the order ought to be the reverse: "the sheaf which he took hold of ... agree etc.", [then] "the ends of rows etc.", for this "agree" refers to mishnah 2, and "the ends of rows etc." is connected with mishnah 4.
+E2: But in all the versions of the Mishnah the order is as it is before us, and so it was before Maimonides and R. Samson of Sens, and so it was arranged before the masters of the Talmud Yerushalmi; see there{2}.
+
+======== u25  (2 H, 2 E)
+H1: מ"ז כאילו היא ענוה, כן הוא בכל הנוסחאות בבליות, ובירושלמי ענבה.
+H2: ועיי' לעיל פ"א מ"ב.
+
+E1: Mishnah 7: "as though it were *anavah*": so it is in all the Babylonian versions, and in the Yerushalmi *anabah* ("a grape").
+E2: And see above, 1:2.
+
+======== u26  (1 H, 1 E)
+H1: פ"ז מ"ג נפל מידו לארץ, ובירושלמי נפל בארץ ובת"כ פ' קדושים פרק ג' פ' ב' הובא המשנה ונפל לארץ עיי' תיו"ט.
+
+E1: Chapter 7, mishnah 3: "it fell from his hand to the ground", and in the Yerushalmi "it fell on the ground"; and in Sifra, Kedoshim, chapter 3, section 2, the mishnah is cited [as] "and it fell to the ground"; see *Tosafot Yom Tov*.
+
+======== u27  (2 H, 2 E)
+H1: — שם עולים עיי' לעיל פ"ה מ"ו.
+H2: ובת"כ עולים ועיי"ש בק"א.
+
+E1: — Ibid.: *olim*: see above 5:6.
+E2: And in Sifra *olim*; and see there in *Korban Aharon*.
+
+======== u28  (1 H, 1 E)
+H1: שם מ"ד אם יש לה כתף או נטף ובת"כ שם פ' ג' יש לה כתף אבל לא נטף נטף אבל לא כתף והוא קצת הוספה, וכן איתא בתוספתא פ"ד. —
+
+E1: Ibid., mishnah 4: "if it has a shoulder or a pendant"; and in Sifra there, section 3: "it has a shoulder but not a pendant, a pendant but not a shoulder"; and this is something of an addition; and so it is in the Tosefta, chapter 4. —
+
+======== u29  (1 H, 1 E)
+H1: שם נקרצת, כן הוא בכל נוסחאות המשנה ועיי' בר"ש וברמב"ם, ובת"כ שם נקצרת.
+
+E1: Ibid.: *nikreẓet*: so it is in all the versions of the Mishnah (and see R. Samson of Sens and Maimonides), and in Sifra there *nikẓeret*.
+
+======== u30  (1 H, 2 E)
+H1: שם מ"ז. הך משנה הובא בת"כ שם ויש שם הוספה „שיכול הואיל והתיר הכתוב את העוללות לעניים יכול יבואו עניים ויטלו אותן בכל שעה שירצו אם כן למה נאמר וכו' (ויש שם ט"ס והמאמר שיכול וכו' שייך לסוף המשנה וכצ"ל א"כ למה נאמר וכי תבצור לא תעולל אין לעניים בעוללות קודם הבציר שיכול וכו' ע"ש בק"א), והך הוספה אינה מעיקר המשנה.
+
+E1: Ibid., mishnah 7.
+E2: This mishnah is cited in Sifra there, and there is an addition there: "For one might think: since Scripture has permitted the defective clusters to the poor, one might think that the poor may come and take them whenever they wish; if so, why is it said etc." (and there is a scribal error there, and the saying "for one might think etc." belongs to the end of the mishnah, and one should read thus: "If so, why is it said, 'When you gather the grapes of your vineyard, you shall not glean' [Deut 24:21]? The poor have no [right to] the defective clusters before the vintage, for one might think etc."; see there in *Korban Aharon*); and this addition is not of the substance of the Mishnah.
+
+======== u31  (1 H, 1 E)
+H1: שם מ"ח משיעבור הימנה וירושלמי ממנה.
+
+E1: Ibid., mishnah 8: "once it has passed over it" (*ha-yimenah*), and Yerushalmi *mimenah*.
+
+======== u32  (1 H, 1 E)
+H1: פ"ח מ"א משילכו הנמושות ירושלמי אית תניי תני נמושות ואית תניי תני משושות והובא בר"ש.
+
+E1: Chapter 8, mishnah 1: "once the last gleaners (*ha-nemushot*) have gone": Yerushalmi: "Some Tannaim teach *nemushot*, and some Tannaim teach *meshushot*"; and it is cited by R. Samson of Sens.
+
+======== u33  (1 H, 1 E)
+H1: שם מ"ב על דבר שבני אדם נוהגין כן, בירושלמי על דבר שכן דרך בני אדם להיות נוהגין כן.
+
+E1: Ibid., mishnah 2: "concerning a thing that people are accustomed to"; in the Yerushalmi "concerning a thing that it is the way of people to be accustomed to".
+
+======== u34  (1 H, 1 E)
+H1: שם מ"ג ואין נאמנין על הגריסין לא חיין ולא מבושלין ובירושלמי בין חיין בין מבושלין.
+
+E1: Ibid., mishnah 3: "and they are not trusted concerning grits, neither raw nor cooked", and in the Yerushalmi "whether raw or cooked".
+
+======== u35  (1 H, 1 E)
+H1: שם מ"ו היה לו דבר מועט, בירושלמי היה לו ממועט ונראה ט"ס.
+
+E1: Ibid., mishnah 6: "if he had a small thing"; in the Yerushalmi "if he had of a little", and it seems to be a scribal error.
+
+======== u36  (1 H, 1 E)
+H1: שם מ"ח היו ממושכנין לבעל חובו או לכתובת אשתו, ירושלמי בכתובת אשתו או לבעל חובו.
+
+E1: Ibid., mishnah 8: "if they were pledged to his creditor or for his wife's ketubah"; Yerushalmi "for his wife's ketubah or to his creditor".
+
+======== u37  (1 H, 1 E)
+H1: מ"ט אינו נפטר מן העולם וכו' עיי' בתיו"ט שי"ס גורסין אינו מת מן הזקנה וכן הוא בירושלמי.
+
+E1: Mishnah 9: "he does not depart from the world etc.": see in *Tosafot Yom Tov* that some books read "he does not die of old age", and so it is in the Yerushalmi.
+
+======== u38  (2 H, 2 E)
+H1: שם ועליו הכתוב אומר וכו' ובירושלמי ועל זה נאמר וכו'.
+H2: — שם שנא' צדק וכו' ועיי' בתיו"ט י"ס גורסין שנא' ודורש רעה וכו' אבל זאת הגי' אינה בנוסחאות שלפנינו ולא בירושלמי.
+
+E1: Ibid.: "and of him Scripture says etc.", and in the Yerushalmi "and of this it is said etc."
+E2: — Ibid.: "as it is said: 'Justice etc.'" [Deut 16:20]; and see in *Tosafot Yom Tov*: some books read "as it is said: 'and he who seeks evil etc.'" [Prov 11:27]; but this reading is not in the versions before us, nor in the Yerushalmi.
+
+======== u40  (2 H, 2 E)
+H1: פ"א מ"א והחומץ שביהודה וי"ס לא גורסין שביהודה ועיי' בתיו"ט וכן הירושלמי לא גרס ביהודה.
+H2: — שם דופרא עיי' לקמן שביעית פ"ט מ"ד.
+
+E1: Chapter 1, mishnah 1: "and the vinegar-wine that is in Judea": some books do not read "that is in Judea" (and see *Tosafot Yom Tov*), and so the Yerushalmi does not read "in Judea".
+E2: — Ibid.: *dufra*: see below, Shevi'it 9:4.
+
+======== u41  (1 H, 1 E)
+H1: שם מ"ב ובלבד שיחזור כן הוא בכל נוסחאות המשנה וגם בירושלמי, ובבלי ב"מ נ"ה הגי' ויחזור ועיי' בר"ש שזאת הגי' ישרה בעיניו.
+
+E1: Ibid., mishnah 2: "provided that he returns": so it is in all the versions of the Mishnah and also in the Yerushalmi; and in the Bavli, Bava Metzia 55, the reading is "and he returns"; and see R. Samson of Sens, that this reading is right in his eyes.
+
+======== u42  (1 H, 1 E)
+H1: שם מ"ד הא אם הקדים כן הוא בנוסחאות הבבליות, ובירושלמי ואם הקדים ועיי' בתיו"ט.
+
+E1: Ibid., mishnah 4: "but if he set aside first": so it is in the Babylonian versions, and in the Yerushalmi "and if he set aside first"; and see *Tosafot Yom Tov*.
+
+======== u43  (6 H, 11 E)
+H1: פ"ב מ"ה במשנה זאת רבו הגירסאות.
+H2: להרמב"ם היתה הגי' „את שדרכו להמדד בגסה ומדדו בדקה טפלה דקה לגסה ואת שדרכו להמדד בדקה ומדדו בגסה טפלה גסה לדקה“ וכן הוא במשנה ד"ר ובמשב"ם ובמשנה שבגמ', וגי' הר"ש (עיי"ש) והרע"ב את שדרכו להמדד בדקה ומדדו בגסה טפלה דקה לגסה, ועל החלוקה השני את שדרכו להמדד בגסה לא דיברו הר"ש והרע"ב כלום, ובמ' ירושלמית הגי' את שדרכו למדד בדקה ומדדו בגסה בגסה ומדדו בדקה בא טפילה דקה לגסה (הנה הירושלמי תופס הב' צדדים לקולא).
+H3: ובש"ס שם ר"מ אומר את שדרכו למדד בגסה ומדד בדקה טפלה דקה לגסה תני ר' חייא כן את שדרכו להימדד בגסה ומדדו בדקה טפלה דקה לגסה והוא בבירור ט"ס דהא איתא עלה שם וכן פלטר מידה דקה וחנות מידה גסה טפילה היא הגסה לדקה וצ"ל את שדרכו להימדד בדקה וכו' טפלה הגסה לדקה (וכן הגיה רא"פ), וההיא תני ר' חייא כוונתו אהתוספתא (דכן דרך הירושלמי להביא התוספתא בשם תני ר' חייא) פ"ג דאיתא שם בזה"ל: את שדרכו למוד בדקה ומדדו בין בגסה ובין בדקה דקה טפילה לגסה את שדרכו להימדד בגסה ומדדו בין בדקה ובין בגסה טפילה גסה לדקה ע"כ.
+H4: הנה מזה יעלה לנו: א) שהגי' במ' ירושלמית היא מוטעת ע"י הסופרים וכן צ"ל את שדרכו למוד בגסה ומדדו בדקה טפלה דקה לגסה.
+H5: ב) גם המשנה בבלית היא מוטעת קצת לפי' הרמב"ם אשר אחז בשיטת הירושלמי, דהבבא את שדרכו למדוד בדקה וכו' אינה מן המשנה כ"א מן התוספתא לפי עדות הירושלמי.
+H6: והתיו"ט ז"ל אשר כתב ובסדר המשנה דירושלמי כגי' הרב וכו' לא דק.
+
+E1: Chapter 2, mishnah 5: In this mishnah the readings are many.
+E2: Maimonides' reading was: "What is usually measured in large measure and he measured it in small measure, the small is subordinate to the large; and what is usually measured in small measure and he measured it in large measure, the large is subordinate to the small"; and so it is in the Mishnah of the first printed edition, and in the Mishnah editions, and in the Mishnah in the Gemara.
+E3: And the reading of R. Samson of Sens (see there) and of R. Obadiah of Bertinoro is: "What is usually measured in small measure and he measured it in large measure, the small is subordinate to the large"; and about the second division, "what is usually measured in large measure", R. Samson of Sens and R. Obadiah of Bertinoro said nothing at all.
+E4: And in the Jerusalem Mishnah the reading is: "What is usually measured in small measure and he measured it in large measure, in large measure and he measured it in small measure, comes⚠3 [to be] subordinate, the small to the large" (thus the Yerushalmi takes both sides leniently).
+E5: And in the Talmud there: "R. Meir says: What is usually measured in large measure and he measured it in small measure, the small is subordinate to the large.
+E6: R. Ḥiyya taught thus: What is usually measured in large measure and he measured it in small measure, the small is subordinate to the large."
+E7: And this is plainly a scribal error, for it says about it there: "And so a baker [sells by] small measure and a shop by large measure: the large is subordinate to the small"; and one should read: "What is usually measured in small measure etc., the large is subordinate to the small" (and so R. Elijah of Fulda emended).
+E8: And that "R. Ḥiyya taught" refers to the Tosefta (for it is the way of the Yerushalmi to cite the Tosefta under the name "R. Ḥiyya taught"), chapter 3, where it says thus: "What is usually measured in small measure and he measured it, whether in large or in small measure, the small is subordinate to the large; what is usually measured in large measure and he measured it, whether in small or in large measure, the large is subordinate to the small."
+E9: End of quotation.
+E10: From this we conclude: a) that the reading in the Jerusalem Mishnah was corrupted by the scribes, and one should read thus: "What is usually measured in large measure and he measured it in small measure, the small is subordinate to the large"; b) the Babylonian Mishnah too is somewhat corrupted according to the explanation of Maimonides, who held to the view of the Yerushalmi; for the clause "what is usually measured in small measure etc." is not from the Mishnah but from the Tosefta, according to the testimony of the Yerushalmi.
+E11: And *Tosafot Yom Tov*, of blessed memory, who wrote "and in the order of the Mishnah of the Yerushalmi [it is] according to the reading of the Rav etc.", was not precise.
+
+======== u44  (1 H, 1 E)
+H1: פ"ג מ"ב הרוצה לחזום, כן הוא בכל נוסחאות המשנה, ובתוספתא פ"ד הרוצה להחזיר וצ"ע.
+
+E1: Chapter 3, mishnah 2: "one who wishes to cut off" (*laḥzom*): so it is in all the versions of the Mishnah, and in the Tosefta, chapter 4, "one who wishes to return" (*le-haḥazir*); and the matter needs study.
+
+======== u45  (2 H, 3 E)
+H1: שם שאינו מחוסר, כן הוא בנוסחאות שלנו ובמ' ד"ר וכן היתה גי' הרמב"ם בפירושו, וגי' הירושלמי מעשר, וכן היתה גי' הר"ש.
+H2: והוא ג"כ כמו מחוסר, אבל המשנה הירושלמית היא לישנא קלילא ומחלפת החי"ת בעי"ן, ודוגמתו מסיח דעת בגמ' בבלית מסיע דעת בגמ' ירושלמית (ונראה שהיה בירושלמי מעסר והחילוף הסמ"ך בשי"ן נראה פה מידי סופרים שלא ידעו פתרון מ' מעוסר).
+
+E1: Ibid.: "that is not lacking" (*meḥussar*): so it is in our versions and in the Mishnah of the first printed edition, and so was Maimonides' reading in his commentary; and the reading of the Yerushalmi is מעשר, and so was the reading of R. Samson of Sens.
+E2: And it too is like *meḥussar*, but the Jerusalem Mishnah is "light speech" and interchanges ḥet with ayin; and its like is *mesiaḥ da'at* in the Babylonian Gemara, *mesia' da'at* in the Jerusalem Gemara.
+E3: (And it seems that in the Yerushalmi it was מעסר, and the change of samekh to shin appears here to come from the hands of scribes who did not know the meaning of the word *me'usar*.)
+
+======== u46  (3 H, 3 E)
+H1: שם מ"ד המוליך חטים לטוחן כותי וכו', כן הוא בנוסחאות שלנו וכן הובא בבלי גיטין ס"א.
+H2: ובירושלמי המוליך חיטין לטחון עם הכותי או לטחון עם הארץ.
+H3: ובמ' ד"ר לטחון כותי וכו' והוא במ' טוחן, ועיי"ש בירושלמי לטחון הנכרי, וכן בש"ס שם לטחון במ' טוחן.
+
+E1: Ibid., mishnah 4: "one who takes wheat to a Samaritan miller etc.": so it is in our versions, and so it is cited in the Bavli, Gittin 61.
+E2: And in the Yerushalmi: "one who takes wheat to grind with the Samaritan, or to grind with the am ha-areẓ".
+E3: And in the Mishnah of the first printed edition "to grind [with] a Samaritan etc.", and this is in place of the word "miller"; and see there in the Yerushalmi "to grind [with] the gentile", and so in the Talmud there "to grind" in place of the word "miller".
+
+======== u47  (1 H, 1 E)
+H1: פ"ד מ"ב אע"פ שאינו מאמינו וכבר נרשם שם על הצד ירושלמי נאמן.
+
+E1: Chapter 4, mishnah 2: "even though he does not trust him"; and it is already noted there in the margin: "Yerushalmi: [he does not hold him] trustworthy".
+
+======== u48  (1 H, 1 E)
+H1: מ"ד למודים לאכל אצלו, ובירושלמי למודים לוכל אצלו ממנו.
+
+E1: Mishnah 4: "accustomed to eat (*le'ekhol*) with him", and in the Yerushalmi "accustomed to eat (*le-khol*) with him, from him".
+
+======== u49  (3 H, 3 E)
+H1: פ"ה מ"א (הרי בצד זה, ובירושלמי זה בצד זה).
+H2: — מ"ב ומאה חולין כן הוא בכל נוסחאות המשנה וכן הוא גי' הרמב"ם, וגי' הר"ש והרע"ב.
+H3: ובירושלמי שם בגמ' הובא התוספתא פ"ה והגי' מחולין, ואפשר שגם במשנה שבירושלמי עיקר הגי' כן.
+
+E1: Chapter 5, mishnah 1: (*harei be-ẓad zeh*, and in the Yerushalmi *zeh be-ẓad zeh*).
+E2: — Mishnah 2: "and a hundred of ordinary produce": so it is in all the versions of the Mishnah, and so is the reading of Maimonides, and the reading of R. Samson of Sens and R. Obadiah of Bertinoro.
+E3: And in the Yerushalmi there, in the Gemara, the Tosefta, chapter 5, is cited, and the reading is "of ordinary produce" (*me-ḥullin*); and it may be that in the Mishnah in the Yerushalmi too this is the original reading.
+
+======== u50  (2 H, 2 E)
+H1: שם מ"ג מ"ד טפוסין טפוס, כן הוא עיקר המלה (ומקורה מל' יונית τύπος), ובמ' ירושלמית מ"ג תפוסים, מ"ד טופוס.
+H2: — מ"ה פרוסות פת, ירושלמי פרוסות בלא מ' פת.
+
+E1: Ibid., mishnah 3, mishnah 4: *tefusin*, *tefus*: this is the original form of the word (and its source is the Greek word τύπος); and in the Jerusalem Mishnah, mishnah 3, תפוסים, mishnah 4, *tofus*.
+E2: — Mishnah 5: "slices of bread"; Yerushalmi "slices", without the word "bread".
+
+======== u51  (2 H, 4 E)
+H1: שם מ"ט ר' אליעזר אוסר כן הוא בנוסחאות המשנה בגמ' ובמשניות, ובירושלמי ר' לעזר (ר' אלעזר) וכן במ' ד"ר אלעזר, והוא הנכון דבתוספתא פ"ה נשנה ר"א בפלוגתא עם ר"מ ור"י ור"ש עיי"ש היטב, והוא א"כ ר' אלעזר בן שמוע חבר של התנאים אלו עיי' לעיל פרק ב'.
+H2: — ודע דמשנתנו קיצרה קצת, דאחר הבבא משל ישראל על של כותים הול"ל להתנא להשמיענו משל כותים על של ישראל, וכמו שהיא שנויה ברישא משל ישראל על של נכרי משל נכרי על של ישראל, ועיי' תוספתא הנ"ל (הובא בר"ש) ושם נשנות כל הבבות בארוכה.
+
+E1: Ibid., mishnah 9: "R. Eliezer forbids": so it is in the versions of the Mishnah in the Gemara and in the Mishnah editions; and in the Yerushalmi "R. La'zar" (R. Eleazar), and so in the Mishnah of the first printed edition "Eleazar".
+E2: And this is correct, for in the Tosefta, chapter 5, R. Eleazar is taught in a dispute with R. Meir, R. Judah and R. Simeon (see there carefully); and if so, this is R. Eleazar ben Shammua, a colleague of these Tannaim; see above, chapter 2.
+E3: — And know that our mishnah is somewhat abridged: after the clause "from that of an Israelite for that of Samaritans" the Tanna should have let us hear "from that of Samaritans for that of an Israelite", as it is taught in the first part: "from that of an Israelite for that of a gentile, from that of a gentile for that of an Israelite".
+E4: And see the Tosefta mentioned above (cited by R. Samson of Sens), where all the clauses are taught at length.
+
+======== u52  (1 H, 1 E)
+H1: פ"ו מ"ח מ"ט מ"י בירושלמי הגי' ואני אטול, ובמשנה ד"ר ואני, ובמשב"ם ובגמ' העמידו ב' הגירסאות בערבוביא. —
+
+E1: Chapter 6, mishnah 8, mishnah 9, mishnah 10: in the Yerushalmi the reading is "and I will take", and in the Mishnah of the first printed edition "and I"; and in the Mishnah editions and in the Gemara they set the two readings side by side in confusion. —
+
+======== u53  (1 H, 1 E)
+H1: שם מי"א ואם ידוע שיש לו שדה אחר, ובירושלמי שיש לו שדה והוא יותר נכון.
+
+E1: Ibid., mishnah 11: "and if it is known that he has another field", and in the Yerushalmi "that he has a field"; and this is more correct.
+
+======== u54  (4 H, 5 E)
+H1: שם מי"ב לוקח סתם ופטור כן הוא בנוסחאות שלנו ובירושלמי לוקח סתם פטור וצ"ל ופטור כפי מה שפירשו הרמב"ם והרע"ב להירושלמי.
+H2: ולפי הר"ש הגי' לקח סתם פטור, וגם גי' הירושלמי לפ"ז לקח סתם פטור ופי' הרמב"ם והרע"ב הוא דחוק מאוד, והירושלמי
+H3: — עיי"ש היטב בש"ס
+H4: — יפורש יותר כפי' הר"ש ונאריך בזה אי"ה בחלק ב'.
+
+E1: Ibid., mishnah 12: "one who buys (*loqeaḥ*) without specifying, and is exempt": so it is in our versions; and in the Yerushalmi "*loqeaḥ* without specifying, exempt", and one should read "and is exempt", in accordance with the way Maimonides and R. Obadiah of Bertinoro explained the Yerushalmi.
+E2: And according to R. Samson of Sens the reading is "[if] he bought (*laqaḥ*) without specifying, exempt", and accordingly the reading of the Yerushalmi too is "*laqaḥ* without specifying, exempt".
+E3: And the explanation of Maimonides and R. Obadiah of Bertinoro is very forced, and the Yerushalmi
+E4: — see there carefully in the Talmud
+E5: — is better explained according to the explanation of R. Samson of Sens; and we shall expand on this, God willing, in Part Two.
+
+======== u55  (2 H, 2 E)
+H1: פ"ז באחרונה, בירושלמי באחרונות.
+H2: — מ"ד מ"ה בירושלמי ובמ' ד"ר ועשרה מעשר, ובמשנה שלנו יש חילופי גירסאות והוסיפו מ' ראשון.
+
+E1: Chapter 7: "the last" (*ba-aḥaronah*), in the Yerushalmi *ba-aḥaronot*.
+E2: — Mishnah 4, mishnah 5: in the Yerushalmi and in the Mishnah of the first printed edition "and ten [of] tithe", and in our Mishnah there are variant readings, and they added the word "first".
+
+======== u56  (2 H, 2 E)
+H1: שם מ"ו היו לפניו וכו' ואמר מעשרות זו בזו וכו' הבבא זאת אינה במשנה ירושלמית ועיי' בר"ש שכתב שהיא בבא שאינה צריכה, אבל בכל הנוסחאות שלנו וכן בתוספתא פ"ח איתא להך בבא, והובאה ג"כ תמורה ד'.
+H2: ונראה שנשמטה בירושלמי על ידי שגיאת הסופרים.
+
+E1: Ibid., mishnah 6: "if there were before him etc. and he said: the tithes of these in these etc.": this clause is not in the Jerusalem Mishnah (and see R. Samson of Sens, who wrote that it is a superfluous clause); but in all our versions, and likewise in the Tosefta, chapter 8, this clause is present, and it is also cited in Temurah 4.
+E2: And it seems that it was omitted in the Yerushalmi through an error of the scribes.

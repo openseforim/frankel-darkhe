@@ -117,6 +117,12 @@ page's footnote block.
   **each row or footnote**) and give a note for each: `{"he": "<the Hebrew words>", "note": "<why; your best
   reading>"}`. Keep notes short and factual; no notes on things you are sure of.
 - Headings: translate as headings (`Chapter One`, `The History of the Mishnah`, `R. Yoḥanan ben Beroka`).
+- **Variant lists** (from printed p. 223 on): Frankel compares three versions (p. 219: the Mishnah in the Babylonian
+  Talmud, in the Jerusalem Talmud, and in the books of Mishnayot). Render the sigla always the same way:
+  משבמ"ש / משב"מ / משב"ם / משב"ש → "the Mishnah editions"; משב"ג → "the Mishnah in the Gemara"; משנה בבלית → "the
+  Babylonian Mishnah"; ציון (the Mishnah quoted at the head of a Yerushalmi discussion) → "the citation"; keep
+  ד"ר (דפוס ראשון) → "the first printed edition" ("the Mishnah of the first printed edition"). Keep the list items
+  `שם מ"ב` as "Ibid. 2:" etc. Lists lettered א) ב) ג) in the body → a) b) c).
 
 ## 3. Output
 
