@@ -14,7 +14,8 @@ paragraph by paragraph, and the scripts that build the reader.
 |---|---|---|
 | 1. The author's preface | VII–X (files p018–p021) | 24-Nov-2026. Hebrew checked against the scan line by line; 12 rows translated; 1 uncertain rendering. |
 | 2–18 | pp. 1–164 (files p022–p185): Chapters One and Two, the early sages, the first to fourth generations to the opening of R. Yose | 04-Dec-2026. Hebrew checked against the scan; translated by 33 subagents in 5-page units (`scripts/BRIEF.md`, `data/work/uNN.json`), assembled by `scripts/f_assemble.py`; uncertain readings and doubtful references marked ⚠ |
-| 19– | pp. 164–343 (files p185–p364) | OCR only (`data/he_raw/`); units 34–69 in `data/work/units.json`. Unit 34 must skip p187 and p188 lines 1–3 (unit 33 translated that paragraph); the R. Yose rows of unit 33 (from p185 line 31) go into the next part |
+| 19–29 | pp. 164–235 (files p185–p256): R. Yose to R. Simeon ben Menasya, Rabbi; Chapter Three (the redactors of the Mishnah); the versions of the Mishnah and the variants in Berakhot, Peah and Demai | 05-Dec-2026. Hebrew checked against the scan; translated by 14 subagents (units 34–47), the same method as parts 2–18; sentence pairs; source citations as Sefaria links |
+| 30– | pp. 235–343 (files p256–p364) | OCR only (`data/he_raw/`); units 48–69 in `data/work/units.json`. Part 30 begins at the first heading of p256 (the variants in Kilayim); unit 47 translated the paragraph that runs into p257 |
 
 ## Sources
 
