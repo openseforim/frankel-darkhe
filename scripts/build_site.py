@@ -21,6 +21,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import config as C  # noqa: E402
+import cite  # noqa: E402  (citations -> Sefaria links, as in the Weiss reader)
 DOCS = ROOT / "docs"
 e = html.escape
 TOK = re.compile(r"\{page:(p\d{3})\}")
@@ -162,8 +163,10 @@ def italics(text):
     return re.sub(r"\*([^*\n]+)\*", r"<i>\1</i>", text)
 
 
-def fmt_en(text):
-    text = italics(e(text, quote=False))
+def fmt_en(text, before=""):
+    """English: italics, citations as Sefaria links (a.ref; /assets/os-verses.js shows the text in a popup),
+    [translator's references], footnote calls, ⚠ marks. `before`: the earlier sentences of the same paragraph."""
+    text = cite.link_outside_osv(italics(e(text, quote=False)), before)
     text = re.sub(r"\[([^\]]+)\]", r'<span class="ref">[\1]</span>', text)
     text = re.sub(r"\{(\d{1,2})\}", r'<sup class="fn" id="fnref-\1"><a href="#fn-\1">\1</a></sup>', text)
     return re.sub(r"\s*⚠(\d+)", r' <a class="warn" href="#n\1" id="r\1" title="uncertain rendering">⚠\1</a>', text)
@@ -196,7 +199,8 @@ def part_page(num):
         if sg:
             hp, ep = seg_split(h, sg["he_cuts"]), seg_split(x, sg["en_cuts"])
             he_html = " ".join(f'<span class="s" data-s="{k}">{fmt_he(s, None)}</span>' for k, s in enumerate(hp, 1))
-            en_html = " ".join(f'<span class="s" data-s="{k}">{fmt_en(s)}</span>' for k, s in enumerate(ep, 1))
+            en_html = " ".join(f'<span class="s" data-s="{k}">{fmt_en(s, " ".join(ep[:k - 1]))}</span>'
+                               for k, s in enumerate(ep, 1))
             cls += " segd"
         else:
             he_html, en_html = fmt_he(h, None), fmt_en(x)
@@ -212,7 +216,7 @@ def part_page(num):
     if marks - set(warn):
         sys.exit(f"part {num}: notes missing for ⚠{sorted(marks - set(warn))}")
     warn_rows = "\n".join(f'<li id="n{k}"><a href="#r{k}">⚠{k}</a> <span lang="he" dir="rtl" class="he-inline">{e(v["he"])}</span>'
-                          f' — {italics(e(v["note"], quote=False))}</li>' for k, v in warn.items())
+                          f' — {cite.link(italics(e(v["note"], quote=False)))}</li>' for k, v in warn.items())
     pages = ", ".join(page_label(s) for s in dict.fromkeys(split_spec(x)[0] for x in stems))
     page = HEAD.format(title=f"{e(title)} — {C.SHORT}") + f"""<header class="chapter">
 <nav class="crumb" aria-label="Parts"><span><a href="index.html">All parts</a> · Part {num}</span></nav>
