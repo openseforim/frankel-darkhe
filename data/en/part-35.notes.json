@@ -1,0 +1,42 @@
+{
+ "1": {
+  "he": "נדרים פ\"ט מ\"ה מ\"ח מ\"י",
+  "note": "The print looks like מ\"ח מ\"ח מ\"י (8, 8, 10); the first is read as מ\"ה (5) by sense (the print confuses ה and ח). The editor should check the image."
+ },
+ "2": {
+  "he": "ר' ליעזר",
+  "note": "The Yerushalmi form of the name, kept as printed; it can be R. Eliezer or R. Eleazar."
+ },
+ "3": {
+  "he": "זענטענץ",
+  "note": "German Sentenz, printed in Hebrew letters; given here in Latin letters."
+ },
+ "4": {
+  "he": "ונחלקה",
+  "note": "Printed thus (singular feminine); translated as ונחלקו, \"and they disagreed\"."
+ },
+ "5": {
+  "he": "שבת פי\"ט מי\"א",
+  "note": "Printed thus, it seems (the editor should check the image). Shabbat 19 has six mishnayot; the place is 19:1, as Frankel gives it above."
+ },
+ "6": {
+  "he": "קידושין פ\"א מ\"ו",
+  "note": "Printed מ\"ו, it seems (the editor should check the image). The Mishnah discussed at Eruvin 27a (\"Every positive commandment that time causes\") is Kiddushin 1:7 in the usual editions."
+ },
+ "7": {
+  "he": "בהגהת רי\"פ",
+  "note": "Expanded as R. Isaiah Pick (Berlin), whose glosses are printed in the Talmud; Frankel gives only the abbreviation."
+ },
+ "8": {
+  "he": "למהרי\"ק",
+  "note": "Expanded as R. Joseph Karo, whose *Kelalei ha-Gemara* is printed with *Halikhot Olam*; Frankel gives only the abbreviation."
+ },
+ "9": {
+  "he": "פ\"ג שם מ\"א עד מ\"ו",
+  "note": "Kept as printed. Arakhin 3 has five mishnayot in the usual editions."
+ },
+ "10": {
+  "he": "מנחות פ\"ה מ\"ז",
+  "note": "As printed. In the common editions this mishnah is Menachot 5:6."
+ }
+}

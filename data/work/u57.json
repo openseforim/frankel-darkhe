@@ -1,0 +1,216 @@
+{
+ "unit": 57,
+ "pages": [
+  "p302",
+  "p303",
+  "p304",
+  "p305",
+  "p306"
+ ],
+ "rows": [
+  {
+   "start": "p302:1",
+   "kind": "h",
+   "en": "Rule 21",
+   "notes": {}
+  },
+  {
+   "start": "p302:2",
+   "kind": "p",
+   "en": "Sometimes there are found statements that explain some statement or word, and they are from sages later in time.",
+   "notes": {}
+  },
+  {
+   "start": "p302:4",
+   "kind": "p",
+   "en": "Remark. See Kilayim 2:6, Shevi'it 1:1, \"and the words of these are close to being like the words of those\". Terumot 6:6, \"from the place where R. Eliezer is lenient, R. Akiva is stringent\". Eruvin 8:2, Kelim 17:11, 27:11, \"these and those intend to be lenient\". Pesachim 1:1, \"and why did they say 'two rows in the cellar'\" (and it refers to Beit Shammai and Beit Hillel there, and the commentators have already remarked on this). Zevachim 1:3, \"and Ben Azzai added only etc.\" Ibid. 9:1, \"there is nothing between the words of Rabban Gamaliel and the words of R. Joshua\"; Bekhorot 9:5, \"and why did they say 'on the twenty-ninth of Elul' and did not say 'on the first of Tishri' etc.\" (and it is the giving of a reason for the words of R. Eleazar⚠1 and R. Simeon there). Temurah 3:4, \"but is not the freewill-offering also a burnt-offering? What is there between the words of R. Eliezer and the words of the Sages?\" Keritot 5:3, \"thus R. Akiva concedes to R. Tarfon in the case of a small trespass\". Kelim 14:7, \"metal vessels become unclean and become clean etc., the words of R. Eliezer; R. Joshua says: they do not become clean etc.; how so? If he sprinkled on them etc., these are clean, the words of R. Eliezer; R. Joshua says: there is no sprinkling etc.\" Ibid. 15:1, \"there is nothing between the words of R. Meir and the words of R. Judah\", and so again in other places. — And sometimes it comes to explain the word. See Mikvaot 9:2, \"the clay of the mire (*tit ha-yaven*) and the potters' clay and *gatz yevani*; which is the clay of the mire etc.; the potters' clay, as its plain sense; and *gatz yevani*, these are the pegs of the roads\". Zavim 3:3, \"the zav and the clean person who sat in a ship; which is a large ship? R. Judah says etc.\" Oholot 8:2, \"the overhanging boughs (*sekhakhot*) etc.; these are the *sekhakhot*\". Ibid. 9:3, 7, \"or an *afutzah*; which is an *afutzah* etc.\" (And in the Tosefta there, 14, \"and which is a *gavlit*? Any that is crooked etc.\", and it is cited there in *Tosafot Yom Tov* in the name of the *Arukh*.) — And these \"which is\" etc. are for the most part from later sages, as will be understood in most of these places with a little study. And see Nega'im 7:2, \"if their appearances changed, whether toward leniency or toward stringency; how toward leniency? It was like snow and became like the plaster of the Sanctuary, or like white wool, or like the membrane of an egg etc.; how toward stringency? It was like the membrane of an egg and became like white wool\", and R. Eleazar ben Azariah and R. Eleazar Ḥisma and R. Akiva disagreed there. Now at the beginning of Nega'im it is stated: \"the appearances of leprous marks etc., and the *se'et* is like the membrane of an egg, the second to it is like white wool, the words of R. Meir\"; and how would R. Meir disagree with all those Tannaim of Nega'im 7, for whom it is agreed without hesitation that the membrane of an egg is the lighter one, that is, the derivative (*toladah*), and white wool is the graver one, that is, the principal (*av*)? And this shows clearly that this \"how toward leniency, how toward stringency\" is an explanation of a later generation, and the first statement was \"if their appearances changed, whether toward leniency or toward stringency, R. Eleazar ben Azariah declares clean etc.\"; and those later sages who added the explanation \"how toward leniency etc.\" stated anonymously in accordance with the Sages of chapter 1. And see Sifra, beginning of the section of Nega'im, and there this statement \"how toward leniency etc.\" is absent. — And see Kilayim 4:1, \"which is the bald patch of the vineyard (*karaḥat ha-kerem*) etc.; which is the *meḥol* of the vineyard\", and it too is a later explanation, and we have already remarked on this at Rule 7. Bekhorot 6:11, \"the tail of the calf that does not reach the hock (*arkov*) etc.; and of which hock did they speak? R. Ḥanina ben Antigonus says etc.\"",
+   "notes": {
+    "1": {
+     "he": "ר\"א ור\"ש",
+     "note": "ר\"א is not expanded in the print. Rendered R. Eleazar here (Frankel says on p. 285 that these Tannaim lived in the generation before Rabbi); in Terumot 6:6 and Kelim 14:7 rendered R. Eliezer; in Temurah 3:4 rendered R. Eliezer, because on p. 285 Frankel gives \"R. Eleazar\" as the better reading against it."
+    }
+   }
+  },
+  {
+   "start": "p303:1",
+   "kind": "h",
+   "en": "Rule 22",
+   "notes": {}
+  },
+  {
+   "start": "p303:2",
+   "kind": "p",
+   "en": "Sometimes some halakhah comes, and afterwards a dispute of the Tannaim as to in what manner it was said. And sometimes a dispute of Tannaim about the manner of a dispute of earlier Tannaim.",
+   "notes": {}
+  },
+  {
+   "start": "p303:4",
+   "kind": "p",
+   "en": "Remark. See Zevachim 9:1, \"the altar sanctifies what is fit for it; R. Joshua says: whatever is fit for the altar-fires, if it went up it shall not come down etc.; Rabban Gamaliel says: whatever is fit for the altar, if it went up it shall not come down\" (and see there Tosafot, 83, s.v. *ha-mizbeaḥ*). Shevi'it 3:9, \"shoulder-stones come from any place; and these are shoulder-stones etc., the words of R. Meir; R. Yose says: shoulder-stones, as their name\". Ma'aser Sheni 3:6, \"Beit Shammai say: it shall return, and Beit Hillel say: he shall redeem etc.; R. Simeon ben Judah says in the name of R. Yose: Beit Shammai and Beit Hillel did not disagree etc.; about what did they disagree etc.\" Chullin 11:2, R. Dosa ben Harkinas and the Sages disagreed about the words of Beit Hillel. And in the Tosefta there are found many disputes of the later ones about the words of the earlier ones, and we treated this at length above, chapter 2, beginning of the article \"The later disciples of R. Akiva\".",
+   "notes": {}
+  },
+  {
+   "start": "p303:14",
+   "kind": "p",
+   "en": "And we also find in the Mishnah two Tannaim who stated a halakhah in the name of some Tanna, and each one of them stated it in a different manner. See Kilayim 3:7, R. Meir and R. Yose ben ha-Ḥotef Efrati in the name of R. Ishmael. And in the Yerushalmi there it is stated: \"at the beginning of his days R. Ishmael used to teach as R. Meir, and at the end of his days he used to teach as R. Yose ben ha-Ḥotef\"; see there in R. Samson of Sens. And the author of *Sefer Keritut*, rule 29, decided from this for every place where two Tannaim disagreed according to one Tanna. And the matter still requires study.",
+   "notes": {}
+  },
+  {
+   "start": "p303:20",
+   "kind": "p",
+   "en": "And know that we find in the Mishnah a dispute about the words of a later Tanna, and not only about his halakhah but about his argumentation between him and his colleagues; see Shevuot 1:4, 5. And it seems somewhat that Mishnah 5 was not taught by Rabbi, and it is an addition from the sages who came after Rabbi; see above, p. 215.",
+   "notes": {}
+  },
+  {
+   "start": "p303:23",
+   "kind": "h",
+   "en": "Rule 23",
+   "notes": {}
+  },
+  {
+   "start": "p303:24",
+   "kind": "p",
+   "en": "Sometimes there entered in the middle of the statement, that is, between the subject and the predicate, statements of Tannaim who add to the subject, and at the end comes the predicate, which applies to all these subjects.",
+   "notes": {}
+  },
+  {
+   "start": "p303:27",
+   "kind": "p",
+   "en": "Remark 1. See Ma'asrot 5:8, \"garlic of Baalbek (*shum ba'al bekhi*) and onion of Rikhpa and Cilician split beans and Egyptian lentils, R. Meir says: also the *karkas*, R. Yose says: also the *kotnin*, are exempt from tithes\"; the main statement is \"garlic of Baalbek etc. and Egyptian lentils are exempt from tithes\", and the words of R. Meir and R. Yose, which are joined to the subject, entered between the subject and the predicate. Kelim 20:1, \"pillows and bolsters etc. — R. Judah says: also the *ravtzal* and the *mezudah*, of whatever size — these are unclean\". Nega'im 6:7, \"twenty-four tips of limbs etc. and the tips of the breasts in a woman — R. Judah says: also of a man; R. Eleazar⚠1 says: also the warts and the wens — do not become unclean on account of quick flesh\". Zavim 4:2, \"if he knocked on the beam etc. and on the *se'ah* of the mill of olives — R. Yose says: also on the beam of the bath-keepers — it is clean\". Tevul Yom 1:1, \"pieces of dough that cling to one another etc. and the froth of new wine — R. Judah says: also that of rice — Beit Shammai say: it is a connective for a tevul yom, and Beit Hillel say: it is not a connective\". Ibid. 3, \"a knob behind the loaf, and a small grain of salt, and a scorched crust less than a finger — R. Yose says: whatever is eaten with it — are unclean etc.\" And likewise ibid. 4 (R. Yose says: whatever is not eaten with it). Oktzin 1:6 (R. Eliezer bar Ẓadok says: two handbreadths). — And sometimes a statement entered within a statement; see Gittin 7:6, \"on condition that you nurse my son — how long does she nurse him? Two years; R. Judah says: eighteen months — if the son died or the father died, this is a get\". And see Oktzin 1:2, \"the roots of the garlic etc. and the radish and the *nafus* (the words of R. Meir; R. Judah says: the root of a large radish combines, and its fibre does not combine), the roots of the mint etc. and its covering (R. Eleazar⚠2 says: also the *sig* of the *retzafot*), these become unclean\" etc.",
+   "notes": {
+    "1": {
+     "he": "ר\"א אומר אף היבלות",
+     "note": "ר\"א is not expanded. Rendered R. Eleazar, because in Remark 2 Frankel counts ר\"א among the disciples of R. Akiva; the Mishnah editions have R. Eliezer in Nega'im 6:7."
+    },
+    "2": {
+     "he": "ר\"א אומר אף הסיג של רצפות",
+     "note": "ר\"א rendered R. Eleazar for the same reason. *sig* and *retzafot* are left transliterated; the meaning of the words is disputed."
+    }
+   }
+  },
+  {
+   "start": "p304:14",
+   "kind": "p",
+   "en": "Remark 2. The statement into which a statement entered between the subject and the predicate is older than the statement appended to it, as will easily be understood. And the author of these appended statements is for the most part R. Judah, and sometimes R. Meir, R. Yose, R. Eleazar⚠1, R. Eliezer bar Ẓadok, the disciples of R. Akiva. And from this one may conjecture that the main statement in these statements was taught by R. Akiva or by R. Meir, who brought them⚠2 to the house of study, and the Tannaim mentioned added to it.",
+   "notes": {
+    "1": {
+     "he": "ר\"א",
+     "note": "Not expanded; among the disciples of R. Akiva it is R. Eleazar (ben Shammua)."
+    },
+    "2": {
+     "he": "אשר הביאו לבהמ\"ד",
+     "note": "הביאו can be read \"who brought it\" (singular object) or \"who brought [them]\"; rendered \"brought them\"."
+    }
+   }
+  },
+  {
+   "start": "p304:19",
+   "kind": "h",
+   "en": "Rule 24",
+   "notes": {}
+  },
+  {
+   "start": "p304:20",
+   "kind": "p",
+   "en": "The Mishnah many times brings also the give-and-take that was between the disputing Tannaim, and especially between the early Tannaim.",
+   "notes": {}
+  },
+  {
+   "start": "p304:22",
+   "kind": "p",
+   "en": "Remark. Give-and-take between Beit Shammai and Beit Hillel: see Terumot 5:4, Beitzah 1:6, Yevamot 15 (2) 3, Nazir 5:3, Gittin 4:5, Eduyot 1:14, Makhshirin 1:4.",
+   "notes": {}
+  },
+  {
+   "start": "p304:25",
+   "kind": "p",
+   "en": "Between Rabban Gamaliel and the Sages: Pe'ah 6:6, Ketubot 8:1. — Between Rabban Gamaliel and R. Joshua: Yadayim 4:4. — Between Rabban Gamaliel (and R. Joshua) and R. Akiva: Keritot 3:7, 8, Nega'im 7:4, and R. Akiva comes there by way of a question.",
+   "notes": {}
+  },
+  {
+   "start": "p304:28",
+   "kind": "p",
+   "en": "Between R. Eliezer and R. Joshua: Pesachim 6:5, Zevachim 7:4, 8:10. — Between R. Eliezer and R. Joshua and R. Akiva: Pesachim 6:1, 2, Nedarim 10:6, Nazir 7:4. — Between R. Eliezer and R. Joshua and R. Neḥunya ben Elinatan of Kefar ha-Bavli: Eduyot 6:2, 3. — Between R. Eliezer and R. Akiva: Pe'ah 7:7, Yevamot 12:3, Keritot 3:10. — Between R. Eliezer and the Sages: Bava Batra 9:7, Niddah 4:6, Kelim 8:1 (and we have already remarked above, at Rule 13, that this \"they said to him\" is R. Yoḥanan ben Nuri). — R. Eliezer and his disciples and R. Judah ben Betera (see above, p. 96): Nega'im 9:3, 11:7.",
+   "notes": {}
+  },
+  {
+   "start": "p304:37",
+   "kind": "p",
+   "en": "Between R. Joshua and R. Eleazar ben Azariah and R. Ishmael and R. Tarfon: Yadayim 4:3. — Between R. Judah ben Betera and the Sages: Shevuot 3:6.",
+   "notes": {}
+  },
+  {
+   "start": "p305:2",
+   "kind": "p",
+   "en": "Between R. Tarfon and the Sages: Bava Kamma 2:5. — Between R. Tarfon and R. Akiva: Terumot 9:2, Keritot 5:2, 3.",
+   "notes": {}
+  },
+  {
+   "start": "p305:4",
+   "kind": "p",
+   "en": "Between R. Ishmael and R. Akiva: Shevuot 3:5. Between R. Ishmael and R. Joshua: Avodah Zarah 2:5. Between R. Ishmael and Ben Nanas: Bava Batra 10:8. — Between R. Yose the Galilean and R. Akiva: Avodah Zarah 3:5. — Between R. Akiva and R. Yoḥanan ben Nuri: Temurah 1:1, (Oholot 2:7,) Nega'im 10:1, Oktzin 3:5. — Between R. Akiva and the Sages: Makhshirin 6:8. — Between R. Akiva and his disciples: ibid., Kelim 25:4, Zavim 2:2. And see Shevi'it 8:9, 10. — Between R. Yose the Galilean and the Sages: Zevachim 13:1, 2, and see there 8:12. — Between Ben Azzai and R. Akiva: Shekalim 4:6, Bava Batra 9:10. — Between R. Ḥananiah ben Ḥakhinai and the Sages: Makkot 3:9. —",
+   "notes": {}
+  },
+  {
+   "start": "p305:14",
+   "kind": "p",
+   "en": "Between the later Tannaim: R. Judah and the Sages: Demai 2:2, 3, Shevi'it 5:1, Ma'aser Sheni 3:10, Bava Metzia 4:9, Sanhedrin 2:2, Avodah Zarah 1:1. And in most of these mishnayot only the objection of the Sages to R. Judah is taught, and in the Tosefta the reply of R. Judah to the Sages is also stated; see Shevi'it 5:1 and in the Tosefta there, 4; Nega'im 13:10 and in the Tosefta there, 7; Demai 2:2, Tosefta there, 2.",
+   "notes": {}
+  },
+  {
+   "start": "p305:20",
+   "kind": "p",
+   "en": "Between R. Simeon and the Sages: Ma'aser Sheni 2:2, Yevamot 8:3, Sanhedrin 9:3, Makkot 3:2, Shevuot 1:4, 5, Zevachim 8:3 (between R. Simeon and R. Judah: Shekalim 2:4, Nega'im 10:2. And see Sukkah 2:1).",
+   "notes": {}
+  },
+  {
+   "start": "p305:24",
+   "kind": "p",
+   "en": "Between R. Meir and the Sages: Shevi'it 7:2, Gittin 1:6, Chullin 4:4, Keritot 3:4. — Between R. Meir and R. Judah: Zevachim 7:6, and see there R. Yose.",
+   "notes": {}
+  },
+  {
+   "start": "p305:27",
+   "kind": "p",
+   "en": "Between R. Yose and the Sages: Kilayim 3:7, Shekalim 4:1, Yevamot 7:3. And see Kelim 18:4.",
+   "notes": {}
+  },
+  {
+   "start": "p305:29",
+   "kind": "p",
+   "en": "Now most of the give-and-take is between the first Tannaim, and it comes for the most part at length; and the lesser part of it is between the later Tannaim, and it is stated for the most part briefly.",
+   "notes": {}
+  },
+  {
+   "start": "p305:31",
+   "kind": "h",
+   "en": "Rule 25",
+   "notes": {}
+  },
+  {
+   "start": "p305:32",
+   "kind": "p",
+   "en": "Sometimes the Mishnah brings at length a proof for the halakhah, or to refute the reasoning that stands against the halakhah.",
+   "notes": {}
+  },
+  {
+   "start": "p305:34",
+   "kind": "p",
+   "en": "Remark 1. See Terumot 3:7, \"and whence that the first fruits should precede the terumah etc.\" Bikkurim 1:2, \"and for what reason does he not bring etc.\"; Menachot 7:6, \"whence, for one who says 'I take upon myself a thank-offering', that he shall bring only from unconsecrated produce etc.\" — Zevachim 12:3, \"the hides of lesser holy offerings etc.; the altar does not prove etc.\" Menachot 8:5, \"the meal-offerings too would be so by logic etc.; Scripture says 'pure, beaten' [Exod 27:20] etc.\" Chullin 10:1, \"for it would be by logic: and if unconsecrated animals etc.; Scripture says 'and I have given them' [Lev 7:34] etc.\" Bekhorot 9:1, \"for it would be by logic: and if new and old etc.; Scripture says 'and flock' [Lev 27:32] etc.\" Arakhin 4:4, \"indeed, if he did⚠1 etc.; Scripture says 'year', 'year' etc.\" Temurah 6:4, \"for it would be by logic: if consecrated animals etc.; Scripture says 'for any vow' [Deut 23:19] etc.\" — And we also find that the Mishnah explains the reasoning of such-and-such a Tanna and the reasoning of the one who disagrees with him. See Terumot, end of chapter 6, \"from the place where R. Eliezer is lenient, from there R. Akiva is stringent, as it is said etc.\" — And see Chullin 4:4, much give-and-take by way of reasoning.",
+   "notes": {
+    "1": {
+     "he": "הן אם עשה וכו' ת\"ל שנה שנה",
+     "note": "Short citation of Arakhin 4:4; rendered word for word. No verse reference added for 'year', because the Mishnah's verses were not checked."
+    }
+   }
+  },
+  {
+   "start": "p306:8",
+   "kind": "p",
+   "en": "Remark 2. By way of these two rules the Mishnah goes out of the boundary that the first ones set for it, for the essence of the Mishnah is to teach the halakhah briefly, and not by way of give-and-take, to refute the opposing reasonings etc. And it seems that this is what the Yerushalmi, end of Horayot, intended when it said: \"Always run after the Mishnah more than the Talmud; that which you say is as long as Rabbi had not sunk into it most mishnayot, but once Rabbi had sunk most mishnayot, always run after the Talmud more than the Mishnah\"; thus far. And the word *talmud* that is said here, its meaning is the explanation of the Mishnah and not the Gemara, for it said \"as long as Rabbi had not sunk into it most mishnayot\", and so it refers to the time before Rabbi, and the meaning is the explanation of the Mishnah, of the kind of the Tosefta and the baraita. Now before Rabbi the Mishnah was taught briefly, and the *talmud*, that is, the explanation and the proofs and what there is to refute and to build etc., was taught by itself; and this is the meaning of the statement \"that which you say is as long as Rabbi had not sunk into it most mishnayot\" (and read: \"as long as Rabbi had not sunk it into most of the mishnayot\", that is, the *talmud* into most mishnayot), \"but once Rabbi had sunk into most mishnayot\", that is, that he added the explanation and the give-and-take to the Mishnah, and the Mishnah did not remain in its first form, \"always run after the Talmud more than the Mishnah\". — And it seems that this is also the meaning of the statement in Bava Metzia 33: \"Always run to the Mishnah more than the Gemara etc.; R. Yoḥanan said: in the days of Rabbi this teaching was taught; everyone left the Mishnah and went after the Gemara; he then expounded to them: and always run to the Mishnah more than the Gemara\"; that is, since they saw that Rabbi multiplied the explanations in the Mishnah, they left the Mishnah and occupied themselves with the Gemara, that is, with the explanation of the Mishnah, for the reason that we have mentioned, and therefore Rabbi then expounded to them \"and always run to the Mishnah rather than the Gemara\" (and Rashi of blessed memory explained there in another way). — And there results for us from this: the give-and-take etc. was added to the Mishnah by Rabbi, and see above, Rule 21, Remark; and many explanatory statements that were cited there are from the arrangement of Rabbi, such as that of Bekhorot 9:5, Temurah 3:4 (and the principal reading there is R. Eleazar; see there in the Talmud, folio 18), Kelim 15:1, and the Tannaim mentioned in these mishnayot lived in the generation before Rabbi. And this way was not right in the eyes of the men of his generation, and it is possible that for this reason Rabbi abandoned his first plan, and shortened in many places the give-and-take of the first ones, such as that of Terumot 5:4, and in the Tosefta there, 6, there is a long argumentation on this between Beit Shammai and Beit Hillel. And see Shabbat 1:5 and in the Tosefta there, 1, and likewise in other places. — And know that this way of explanation is for the most part in Seder Kodashim, and from this one may conjecture somewhat that Rabbi arranged Seder Kodashim first; and we shall speak of this at length in Part Two.",
+   "notes": {}
+  }
+ ],
+ "footnotes": [],
+ "report": "Pages p302-p306 (printed 281-285), Rules 21-25 of the Rules of the Mishnah; the pages have no footnotes. The OCR had lost all four centred rule headings that stand on their own line (Rules 21, 22, 23, 25) and five short line ends or lines (p303 'ונראה', p304 'עמו).' and 'שאלה.', p305 'וכו'.', p306 'ערכין'); these were restored from the images, with ה/ח, מ/ט and quotation-mark errors. The headings for Rules 21, 22, 23 have no OCR line, so their 'start' is the line before (p302:1, p303:1, p303:23); the editor should check the choice R. Eliezer / R. Eleazar for the unexpanded ר\"א."
+}

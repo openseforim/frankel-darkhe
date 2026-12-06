@@ -1,0 +1,50 @@
+u4: H1=E1 | H2=E2
+u5: H1=E1 | H2=E2-3 | H3=E4 | H4=E5
+u7: H1=E1 | H2=E2-3
+u8: H1=E1 | H2=E2
+u9: H1=E1 | H2=E2 | H3=E3
+u10: H1=E1 | H2=E2 | H3=E3
+u14: H1=E1 | H2=E2
+u17: H1=E1 | H2=E2 | H3=E3 | H4=E4-5 | H5=E6 | H6=E7
+u19: H1=E1 | H2=E2
+u21: H1=E1-2 | H2=E3
+u22: H1=E1 | H2=E2 | H3=E3
+u24: H1=E1 | H2=E2
+u26: H1=E1 | H2=E2
+u27: H1=E1 | H2=E2 | H3=E3
+u30: H1=E1 | H2=E2
+u31: H1=E1-2
+u32: H1=E1 | H2=E2
+u33: H1=E1 | H2=E2
+u35: H1=E1 | H2=E2 | H3=E3
+u36: H1=E1 | H2=E2
+u37: H1=E1 | H2=E2-3 | H3=E4 | H4=E5
+u38: H1=E1 | H2=E2
+u41: H1=E1 | H2=E2 | H3=E3-4
+u42: H1=E1 | H2=E2 | H3=E3 | H4=E4
+u43: H1=E1 | H2=E2 | H3-4=E3-4
+u44: H1=E1-3 | H2=E4 | H3=E5 | H4=E6
+u45: H1=E1 | H2=E2-3
+u47: H1=E1 | H2=E2
+u49: H1=E1 | H2=E2 | H3=E3 | H4=E4
+u50: H1=E1 | H2=E2
+u52: H1=E1 | H2=E2
+u59: H1=E1 | H2=E2
+u61: H1=E1 | H2=E2
+u63: H1=E1 | H2=E2 | H3=E3
+u64: H1=E1-2
+u65: H1=E1 | H2=E2 | H3=E3
+u67: H1=E1 | H2=E2 | H3=E3
+u68: H1=E1 | H2=E2-3 | H3=E4 | H4=E5 | H5=E6 | H6=E7
+u71: H1=E1 | H2=E2-4 | H3=E5
+u76: H1=E1 | H2=E2
+u77: H1=E1 | H2=E2
+u80: H1=E1 | H2=E2
+u81: H1=E1 | H2=E2 | H3=E3
+u85: H1=E1-2 | H2=E3 | H3=E4 | H4=E5-6 | H5=E7
+u87: H1=E1 | H2=E2 | H3=E3
+u88: H1=E1 | H2=E2
+u89: H1=E1 | H2=E2
+u91: H1=E1-2
+u96: H1=E1 | H2=E2
+u98: H1=E1 | H2=E2

@@ -1,0 +1,66 @@
+{
+ "1": {
+  "he": "כרם שהוא נוטע",
+  "note": "So printed (נוטע, \"he plants\"); the Mishnah has נטוע, \"that is planted\". Kept as printed."
+ },
+ "2": {
+  "he": "בדברי ר\"א",
+  "note": "The abbreviation ר\"א is expanded as R. Eliezer, in accordance with Frankel's argument."
+ },
+ "3": {
+  "he": "ב\"פ מ\"ב",
+  "note": "Printed ב\"פ, a transposition of פ\"ב (chapter 2); the Hebrew is kept as printed."
+ },
+ "4": {
+  "he": "חמוניה סנטריה ושורון חבטון עלייהו",
+  "note": "Aramaic of the Yerushalmi, as printed (עלייהו, plural suffix); rendered by sense: the watchmen saw him and began to beat him."
+ },
+ "5": {
+  "he": "מה נתני דקרין דקלין",
+  "note": "Quoted without punctuation; rendered as a question about the two forms. The printed reference reads פי\"ד הל ג' (no stroke after הל)."
+ },
+ "6": {
+  "he": "אמנם",
+  "note": "The last letter is printed as a final mem (אמנם); the footnote quotes the same words with אמנוס. Probably a misprint in the body; kept as printed."
+ },
+ "7": {
+  "he": "שם מ\"ח",
+  "note": "Printed מ\"ח (8); chapter 6 of Shevi'it has six mishnayot in the common editions, and these words are in 6:5. Possibly מ\"ה (the print confuses ה and ח); kept as printed."
+ },
+ "8": {
+  "he": "וגם מ\"ש פ\"ב מ\"א יפקד מושבה",
+  "note": "מ\"ש read as מעשר שני (Ma'aser Sheni 2:1, the parallel mishnah, which also has no clause on drinking); יפקד מושבה after 1 Sam 20:18."
+ },
+ "9": {
+  "he": "(ועדיין הדבר צע\"ג",
+  "note": "The parenthesis that opens here is not closed in the print; left open in the English."
+ },
+ "10": {
+  "he": "התוספות",
+  "note": "In the passage quoted from Kaftor va-Feraḥ, התוספות (four times) is the Tosefta, as the content shows; translated \"the Tosefta\"."
+ },
+ "11": {
+  "he": "חרים וכור",
+  "note": "Place names as printed in the quotation; transliteration uncertain (the Yerushalmi reading given beside it is הרי מכוור)."
+ },
+ "12": {
+  "he": "שנישוך",
+  "note": "Printed so (the last letter is a final kaf in the scan); the word gives no sense, probably a corruption of שבמישור or the like, as the Yerushalmi reading given beside it shows. Left transliterated."
+ },
+ "13": {
+  "he": "(והוא אינו",
+  "note": "The parenthesis that opens here is not closed in the print; left open in the English."
+ },
+ "14": {
+  "he": "נעתק בטעות",
+  "note": "נעתק taken as \"was removed, dropped\" (the entry is missing there); it can also mean \"was copied\"."
+ },
+ "15": {
+  "he": "במבוא ד' עדעלמאן",
+  "note": "ד' taken as דפוס: the introduction of Edelmann's edition (of Kaftor va-Feraḥ, Berlin 1852)."
+ },
+ "16": {
+  "he": "חלה פי\"ד מ\"ח",
+  "note": "Printed פי\"ד (chapter 14); Challah has four chapters. Probably פ\"ד מ\"ח (Challah 4:8, where Amanah is named). Kept as printed."
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "1": {
+  "he": "תנו תרומה בי רבה",
+  "note": "Printed תרומה (singular, letter-spaced as a tractate name); the tractate is Terumot."
+ },
+ "2": {
+  "he": "חגי' דריש סוטה",
+  "note": "Printed with ח (חגי'); read הגי' = הגירסא, 'the reading'. The Hebrew file keeps the printed letter."
+ },
+ "3": {
+  "he": "עשה להן סדר במטעמים",
+  "note": "Word-play: מטעמים is 'savory dishes' (Gen 27:4) and here 'reasons' (טעמים). Rendered 'with reasons'."
+ },
+ "4": {
+  "he": "ר' ישעיה אחרון זקן",
+  "note": "The page clearly prints זקן after ר' ישעיה אחרון; probably a misprint for ז\"ל (R. Isaiah di Trani the Younger, Riaz). The word is kept in the Hebrew file and not translated."
+ },
+ "5": {
+  "he": "מס' מועד.",
+  "note": "The heading is printed מס' מועד, not ס' מועד as the other four headings (ס' זרעים, ס' נשים, ס' נזיקין). Translated as an order heading."
+ },
+ "6": {
+  "he": "ואיידי דתנא נדרים תנא סוטה",
+  "note": "So printed. In Sotah 2a the chain is Ketubot, Nedarim, Nazir, Sotah; Frankel leaves out Nazir. Kept as he gives it."
+ },
+ "7": {
+  "he": "בשבת איש עם אשתו",
+  "note": "The last letters of the word at the line end are small and unclear (בשבת / בשבח); read בשבת, 'in the dwelling (living together)'."
+ },
+ "8": {
+  "he": "כי מס' הוריות נשנית ביום שהורידו את ר\"ג מנשיאותו",
+  "note": "So printed (p. 261). The sentence is about Tractate Eduyot, which by tradition (Berakhot 28a) was taught 'on that day'; הוריות looks like a slip for עדיות. Kept as printed."
+ },
+ "9": {
+  "he": "מהר\"א שטיין",
+  "note": "Abbreviation expanded as R. Isaac (Eisik) Stein, the commentator of the Semag (Venice 1547); the first name is not printed."
+ },
+ "10": {
+  "he": "רי\"ב",
+  "note": "Printed רי\"ב (checked on the image); the passage quoted (Rosh Hashanah 31b) names Rabban Yoḥanan ben Zakkai (ריב\"ז), and the translation follows that."
+ },
+ "11": {
+  "he": "אמר רב\"א",
+  "note": "Printed רב\"א; rendered Rava. The abbreviation can also be read as another name (Rav bar A...)."
+ },
+ "12": {
+  "he": "לית פירקא דידכו",
+  "note": "Literal rendering of the Aramaic as Frankel quotes it; the sense of the quotation is not certain."
+ },
+ "13": {
+  "he": "ר' יהוסף הלוי",
+  "note": "As printed; R. Joseph ha-Levi ibn Migash."
+ },
+ "14": {
+  "he": "במ' הורגלנו",
+  "note": "במ' taken as במלת, 'in the word'."
+ },
+ "15": {
+  "he": "בשנת לב אבות על בנים",
+  "note": "A chronogram; the words אבות על are printed in larger letters (= 509, that is 5509 = 1749 CE, if only those letters count). The year is not added to the English; the editor must decide."
+ },
+ "16": {
+  "he": "אמשטרדם (אמשטירלדם)",
+  "note": "The parenthesis gives a second spelling of the place name, as printed (checked on the image)."
+ },
+ "17": {
+  "he": "והגי' נסדרה ע\"פ הסדר אשר יסד הרמב\"ם",
+  "note": "Printed והגי' (the reading). The clause does not fit well after 'he left the way of Maimonides'; perhaps והגמ' (the Gemara) is meant. Translated as printed."
+ },
+ "18": {
+  "he": "מהגאון ראז\"ו",
+  "note": "Abbreviation read as ראז\"ו on the image (second letter not fully clear) and expanded as R. Elijah [son of] Zalman of Vilna; the expansion is the translator's."
+ },
+ "19": {
+  "he": "ברכות נ'",
+  "note": "Printed נ' (50), checked on the image; the parallel passage is at Berakhot 20a, so כ' may be meant. Kept as printed."
+ },
+ "20": {
+  "he": "הגאון רי\"פ",
+  "note": "Abbreviation expanded as R. Isaiah Pick (Berlin); the expansion is the translator's."
+ },
+ "21": {
+  "he": "הכל מקדימין",
+  "note": "Frankel's short form of the Mishnah quoted in Makkot 2a (the plotting witnesses 'go first to that same death'); rendered literally."
+ },
+ "22": {
+  "he": "ריש כל הנחנקין",
+  "note": "Printed כל הנחנקין; the chapter is usually named Elu hen ha-neḥenakin. Kept as printed."
+ }
+}

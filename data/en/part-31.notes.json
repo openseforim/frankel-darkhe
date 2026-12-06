@@ -1,0 +1,82 @@
+{
+ "1": {
+  "he": "והוא מזכה שטרא אליבא דבי תרי",
+  "note": "Talmudic idiom (to write the deed in favour of both sides): the reading agrees with each of the two versions in one half. Translated literally."
+ },
+ "2": {
+  "he": "ביצה י\"ז.",
+  "note": "The point after י\"ז can be the folio mark (17a) or the end of the sentence; given as a bare 17."
+ },
+ "3": {
+  "he": "חִסית ולא חֲסית",
+  "note": "The two words are printed with vowel points; the points are small in the scan. Read as ḥiriq under the first ḥet and ḥataf pataḥ under the second."
+ },
+ "4": {
+  "he": "בפיסקא",
+  "note": "The heading words of the Mishnah quoted in the Yerushalmi Gemara. Left as *piska*, because the fixed term \"the citation\" is kept for ציון."
+ },
+ "5": {
+  "he": "מדברי ר\"י",
+  "note": "ר\"י is expanded as R. Judah, because the words quoted are his in Mishnah Ma'asrot 1:2."
+ },
+ "6": {
+  "he": "עד שיעשה מוקצה",
+  "note": "Literally \"until he makes a *mukẓeh*\" (a place where figs are spread to dry); the rendering of the term is uncertain."
+ },
+ "7": {
+  "he": "ר\"ה ז'",
+  "note": "So printed (clear in the scan). The words quoted are those of Mishnah Ma'asrot 1:5; the reference was not checked."
+ },
+ "8": {
+  "he": "לפדי",
+  "note": "Aramaic; a dish made of figs (a compote or relish). Left transliterated."
+ },
+ "9": {
+  "he": "הגאון רי\"פ",
+  "note": "Abbreviation expanded as R. Isaiah Pick (Berlin), the author of glosses on the Talmud; the expansion is the translator's."
+ },
+ "10": {
+  "he": "חכובש",
+  "note": "Printed with ḥet (חכובש); read הכובש, as in the Mishnah. The print confuses ה and ח."
+ },
+ "11": {
+  "he": "ואם נפה",
+  "note": "Printed נפה, with he; read נפח. The print confuses ה and ח."
+ },
+ "12": {
+  "he": "וא\"כ לר\"ע מותר לפרוט מעות בג' רביעי דינר",
+  "note": "Rendered literally; Frankel's inference from the Yerushalmi reading without the word ma'ot."
+ },
+ "13": {
+  "he": "בזנא",
+  "note": "So printed (checked on the scan). The Yerushalmi (Ma'aser Sheni 5:1) has זונא שאל לרבי, 'Zona asked Rabbi'; translated accordingly."
+ },
+ "14": {
+  "he": "קדמיא נטע רבעי ותניינא נטע רבעי",
+  "note": "So printed, נטע twice. The Yerushalmi has 'the first, kerem reva'i, and the second, neta reva'i'; the first נטע is probably a slip for כרם."
+ },
+ "15": {
+  "he": "רי\"פ ז\"ל",
+  "note": "Expanded as R. Isaiah Pick (Berlin), whose glosses are printed in the Talmud; the abbreviation alone is printed."
+ },
+ "16": {
+  "he": "ומאמנם",
+  "note": "Printed with a final mem (checked on the scan); the Yerushalmi has ומאמנס, so ם may be a misprint for ס."
+ },
+ "17": {
+  "he": "שם מי\"ב",
+  "note": "As printed. In Sefaria's Mishnah, Ben Antinos is in Challah 4:11."
+ },
+ "18": {
+  "he": "ועד יש",
+  "note": "Printed ועד; read ועוד, 'and further'."
+ },
+ "19": {
+  "he": "ערך מתה",
+  "note": "Read from the scan as מתה; the middle letter could be ח (מחה). The entry of the Arukh was not checked."
+ },
+ "20": {
+  "he": "ופסחים כ\"ז ע\"א מ\"ט תמורה י\"ב",
+  "note": "As printed (ע\"א מ\"ט). Perhaps a misprint for ע\"ז מ\"ט, Avodah Zarah 49, where this mishnah is quoted."
+ }
+}

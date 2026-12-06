@@ -1,0 +1,54 @@
+{
+ "1": {
+  "he": "כלל טו.",
+  "note": "The print has טו (15) a second time; this is Rule 16 (it stands between Rule 15 on p. 277 and Rule 17). Printer's error."
+ },
+ "2": {
+  "he": "ולא שסחר ממש",
+  "note": "The print has שסחר; read שחסר ('that it is lacking'), two letters transposed. The Hebrew file keeps the print."
+ },
+ "3": {
+  "he": "עדיות פ\"ח מ\"ה",
+  "note": "The testimony of Yose ben Yo'ezer is Eduyot 8:4 in the current editions. Frankel's reference is kept."
+ },
+ "4": {
+  "he": "לומר בשם רבו",
+  "note": "The print has בשם רבו ('in the name of his teacher'); the Mishnah (Eduyot 1:3) has בלשון רבו ('in the language of his teacher'), and that reading is the point of Frankel's proof. Translated as printed."
+ },
+ "5": {
+  "he": "כלל כ\"ז כ\"ח כ\"ט פ\"ט",
+  "note": "The print reads פ\"ט (89) after 27, 28, 29; the reading is clear, but the jump in the numbers is not expected (perhaps ל\"ט, 39). Not checked against Sefer Keritut."
+ },
+ "6": {
+  "he": "במ' דברי תנא פלוני",
+  "note": "The abbreviation במ' is read as במקום ('where'), as in Rule 17; במלות ('with the words') is also possible."
+ },
+ "7": {
+  "he": "עדיות פ\"ג מ\"ג",
+  "note": "The testimony of R. Ḥanina the deputy high priest on the small village is Eduyot 2:3 in the current editions. Frankel's reference is kept."
+ },
+ "8": {
+  "he": "ר\"א ור\"ש",
+  "note": "ר\"א is not expanded in the print. Rendered R. Eleazar here (Frankel says on p. 285 that these Tannaim lived in the generation before Rabbi); in Terumot 6:6 and Kelim 14:7 rendered R. Eliezer; in Temurah 3:4 rendered R. Eliezer, because on p. 285 Frankel gives \"R. Eleazar\" as the better reading against it."
+ },
+ "9": {
+  "he": "ר\"א אומר אף היבלות",
+  "note": "ר\"א is not expanded. Rendered R. Eleazar, because in Remark 2 Frankel counts ר\"א among the disciples of R. Akiva; the Mishnah editions have R. Eliezer in Nega'im 6:7."
+ },
+ "10": {
+  "he": "ר\"א אומר אף הסיג של רצפות",
+  "note": "ר\"א rendered R. Eleazar for the same reason. *sig* and *retzafot* are left transliterated; the meaning of the words is disputed."
+ },
+ "11": {
+  "he": "ר\"א",
+  "note": "Not expanded; among the disciples of R. Akiva it is R. Eleazar (ben Shammua)."
+ },
+ "12": {
+  "he": "אשר הביאו לבהמ\"ד",
+  "note": "הביאו can be read \"who brought it\" (singular object) or \"who brought [them]\"; rendered \"brought them\"."
+ },
+ "13": {
+  "he": "הן אם עשה וכו' ת\"ל שנה שנה",
+  "note": "Short citation of Arakhin 4:4; rendered word for word. No verse reference added for 'year', because the Mishnah's verses were not checked."
+ }
+}

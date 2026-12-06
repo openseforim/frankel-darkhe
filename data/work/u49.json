@@ -1,0 +1,291 @@
+{
+ "unit": 49,
+ "pages": [
+  "p262",
+  "p263",
+  "p264",
+  "p265",
+  "p266"
+ ],
+ "rows": [
+  {
+   "start": "p262:2",
+   "kind": "p",
+   "en": "Ibid. 7: \"the unripe figs, once they begin to shine (*mi-she-yazriḥu*)\"; the Yerushalmi: *mi-she-hizriḥu*, and it is like mishnah 8, *mi-she-hevi*. — Ibid.: \"in the other\" (*bi-she'ar*): so it is in all the versions; and in the commentary of Maimonides \"and the other\" (*u-she'ar*), and it seems that it is a scribal error or an error of the translator from Arabic into Hebrew. — \"is liable (*ḥayyav*) to tithes\", and so in mishnah 8; and in the Yerushalmi *ḥayyavin*. — Mishnah 9: \"olives, once they yield (*mi-she-yakhnisu*)\"; in the Yerushalmi \"olives that have yielded (*she-hikhnisu*)\".",
+   "notes": {}
+  },
+  {
+   "start": "p262:7",
+   "kind": "p",
+   "en": "5:6: \"and the *deker*\"; and in the Yerushalmi \"and the *dekel*\"; and possibly it is the same thing and is not a scribal error, for the Yerushalmi interchanges resh and lamed with one another. And see Yerushalmi Shabbat 14:3: \"what do we teach, *dekarin* [or] *dekalin*?\"⚠1",
+   "notes": {
+    "1": {
+     "he": "מה נתני דקרין דקלין",
+     "note": "Quoted without punctuation; rendered as a question about the two forms. The printed reference reads פי\"ד הל ג' (no stroke after הל)."
+    }
+   }
+  },
+  {
+   "start": "p262:10",
+   "kind": "p",
+   "en": "Ibid. 8: \"and he sells him produce at the time of sowing\"; and in the Yerushalmi \"even at the time of sowing\", and so it is in R. Samson of Sens.",
+   "notes": {}
+  },
+  {
+   "start": "p262:12",
+   "kind": "p",
+   "en": "6:1: \"and as far as Amanah\": see in the commentary of Maimonides: \"and there are some who read *Amnam*⚠1, and it is Amanah, and there are some who read *Amnos*\"{p262:2}.",
+   "notes": {
+    "1": {
+     "he": "אמנם",
+     "note": "The last letter is printed as a final mem (אמנם); the footnote quotes the same words with אמנוס. Probably a misprint in the body; kept as printed."
+    }
+   }
+  },
+  {
+   "start": "p262:14",
+   "kind": "p",
+   "en": "Ibid. 3: \"R. Ḥanina ben Antigonus says: if they cannot (*einam yekholin*) be plucked\": so it is in all the versions of the Mishnah, Babylonian and Jerusalem, and Maimonides too read so in his commentary; but R. Samson of Sens in his commentary, and Rashi and R. Nissim and R. Asher, Nedarim 58, read \"if they can (*yekholin*) be plucked\"; see there.",
+   "notes": {}
+  },
+  {
+   "start": "p262:18",
+   "kind": "p",
+   "en": "Ibid. 8⚠1: \"R. Simeon said: I have heard explicitly\": so it is in the Babylonian versions, and so it is cited in Sifra, Behar, chapter 1; but in the Yerushalmi the reading is \"Rabbi said\". Now in the Tosefta, chapter 5, too there are variant readings, for it says there: \"Produce of the seventh year that went out to outside the Land is removed in its place: the words of Rabbi; R. Simeon ben Eleazar says etc.\", and it is cited here in R. Samson of Sens; and in the Yerushalmi on our mishnah this Tosefta is cited and it reads \"the words of R. Simeon\". It seems that in our mishnah the error arose in the Yerushalmi from the similar words \"R. Simeon, I have heard\" (*R. Shimon shamati*), and the scribe omitted the word \"Simeon\" (and in the Tosefta he erred in the opposite way and added the word \"Simeon\", because after it comes R. Simeon ben Eleazar. And in the Tosefta the reading \"Rabbi\" seems more correct, for Rabbi is for the most part the disputant of R. Simeon ben Eleazar, see chapter 2; and see Bavli Pesachim 52: this Tosefta is cited and it reads neither \"Rabbi\" nor \"R. Simeon\"). — And the reading of \"Rabbi\" in place of \"R. Simeon\" is also in the Yerushalmi, mishnah 6.",
+   "notes": {
+    "1": {
+     "he": "שם מ\"ח",
+     "note": "Printed מ\"ח (8); chapter 6 of Shevi'it has six mishnayot in the common editions, and these words are in 6:5. Possibly מ\"ה (the print confuses ה and ח); kept as printed."
+    }
+   }
+  },
+  {
+   "start": "p262:29",
+   "kind": "p",
+   "en": "7:2: \"whatever is not food for man (*ma'akhal adam*)\": so it is in the Babylonian versions (and in the Mishnah of the first printed edition: \"whatever is not of the food of man (*me-okhel adam*), of the food etc.\"), and so Maimonides reads in his commentary and in his code, chapter 7, see *Tosafot Yom Tov*; but in the Jerusalem Mishnah it says \"whatever is of the food of man and of the food etc.\" (*kol she-hu me-okhel adam u-me-okhel*), and so is the reading of R. Samson of Sens here.",
+   "notes": {}
+  },
+  {
+   "start": "p262:33",
+   "kind": "p",
+   "en": "Mishnah 3: \"he shall not be buying (*lokeaḥ*)\": Tosafot, Avodah Zarah 62, s.v. *nimẓa*, wrote that one should read \"gathering\" (*loket*), see there; and R. Samson of Sens on our mishnah brings the Tosefta, chapter 5, \"he shall not be gathering\" (*loket*); but in all the versions of the Mishnah the reading is *lokeaḥ*.",
+   "notes": {}
+  },
+  {
+   "start": "p263:2",
+   "kind": "p",
+   "en": "Ibid. 6: \"they have [the law of] the seventh year etc.\"; and R. Samson of Sens attests that in all the books, Niddah 8, we read \"they have removal and their price has removal\"; and it is not found in the versions of the Mishnah that are before us.",
+   "notes": {}
+  },
+  {
+   "start": "p263:5",
+   "kind": "p",
+   "en": "8:1: \"for food (*le-ma'akhal*) etc.\"; and in the Yerushalmi the reading is always *le-okhel*; and see above, 7:2.",
+   "notes": {}
+  },
+  {
+   "start": "p263:6",
+   "kind": "p",
+   "en": "Ibid. 2: \"The seventh-year produce is given for eating and for drinking and for anointing: to eat a thing that is usually eaten, and to anoint etc.\" And in the Tosefta, chapter 6, it says: \"The seventh-year produce is given etc.: to eat a thing that is usually eaten, and to drink a thing that is usually drunk, and to anoint etc. How 'to eat' etc.? How 'to drink' etc.?\"; and see in R. Samson of Sens that there is need for the clause \"to drink a thing etc.\"; and see also Tosefta Terumot 9. And one must find a reason why the Mishnah did not also say \"to drink a thing that is usually drunk\". Now it is among the ways of the Tosefta to bring the Mishnah and to explain it, as will be made clear below, chapter 5. And in the Yerushalmi it is proved that it read in our mishnah \"to drink a thing etc.\", for it says there in the Gemara on our mishnah: \"How 'to eat (*lokhal*) a thing that is usually eaten'? They do not oblige him etc. How 'to drink a thing that is usually drunk' etc.?\" Thus the Yerushalmi had before it the reading in the mishnah \"to drink a thing that is usually drunk\" (and Maimonides, Hilkhot Shemittah 5:2, wrote: \"for eating and for drinking etc. How? To eat a thing that is usually eaten and to drink a thing that is usually drunk\"). But this reading is not found in any version in our mishnah, and also [in] Ma'aser Sheni 2:1 its place is empty⚠1; and it requires study.",
+   "notes": {
+    "1": {
+     "he": "וגם מ\"ש פ\"ב מ\"א יפקד מושבה",
+     "note": "מ\"ש read as מעשר שני (Ma'aser Sheni 2:1, the parallel mishnah, which also has no clause on drinking); יפקד מושבה after 1 Sam 20:18."
+    }
+   }
+  },
+  {
+   "start": "p263:20",
+   "kind": "p",
+   "en": "Ibid. 3: \"nor figs by number\": so it is in all the versions; and see in *Tosafot Yom Tov*, that in the manuscript Mishnayot \"nor figs by number\" was not written.",
+   "notes": {}
+  },
+  {
+   "start": "p263:22",
+   "kind": "p",
+   "en": "Ibid. 4: \"One who says to a labourer etc., his wage is permitted etc.\" And in the Bavli, Avodah Zarah 62, the mishnah is cited in the reverse: \"One who says to a labourer: Here is this dinar for you (in the Mishnah: *issar*), gather me vegetables for it today, his wage is forbidden; gather me vegetables today, his wage is permitted.\"",
+   "notes": {}
+  },
+  {
+   "start": "p263:25",
+   "kind": "p",
+   "en": "Ibid. 6: \"and in the *kotev*\"; and in the Yerushalmi the reading is *ba-kotvi*, and in the Tosefta, chapter 7, the reading is *katvi*.",
+   "notes": {}
+  },
+  {
+   "start": "p263:26",
+   "kind": "p",
+   "en": "Ibid. 11: \"with straw or with stubble\"; and in the Yerushalmi \"with straw and with stubble\".",
+   "notes": {}
+  },
+  {
+   "start": "p263:27",
+   "kind": "p",
+   "en": "9:1: \"and the wild *rebuzin*\" (*ve-ha-rebuzin ha-shotim*): so it is in all our versions; but according to the reading of Rashi, Sukkah 39, one should read \"and the *shotim*\" (*ve-ha-shotim*), see *Tosafot Yom Tov*. And Maimonides in his commentary read *ha-rebuzin ha-shotim*, and in his code there appears some scribal error, and see Hilkhot Shemittah 4:3 and 8:12, and the corrector there has already remarked on this. And the reading of R. Samson of Sens is *ve-ha-shotim*, see there. And so is the reading of *Kaftor va-Feraḥ*, chapter 48, p. 107, and see there, that he explains the word *shotim*.",
+   "notes": {}
+  },
+  {
+   "start": "p263:32",
+   "kind": "p",
+   "en": "\"R. Simeon says: all the aftergrowths are permitted, except the aftergrowths of cabbage\": so it is in all the versions of the Mishnah, and so it is proved from the Gemara of the Yerushalmi here and at the beginning of Berakhot; but from the Bavli, Pesachim 51, it is proved that the reading is \"all the aftergrowths are forbidden, except the aftergrowths of cabbage\"; and the Tosafot labored there much over this; but the Tosafot, Bekhorot 22, s.v. *tirom ve-tirkav*, wrote that it is one of the mishnayot in which there is a dispute between the people of Babylonia and the people of the Land of Israel. (And the matter still requires great study⚠1, for R. Simeon ben Lakonia, who said there in Pesachim concerning the aftergrowths of cabbage \"I [am one] who saw R. Simeon ben Yoḥai eating\", see there, was of the people of the Land of Israel, see Bava Metzia 85, and he reads as the reading of the Bavli. And it seems more likely to say that the people of the Land of Israel themselves had two different (opposed) versions in this mishnah, as we have seen above in many places and in particular in tractate Berakhot; and the version in which there was \"all the aftergrowths are forbidden etc.\" went down to Babylonia; and it requires study. And see in the book *Kaftor va-Feraḥ*, chapter 47, page 102: the mishnah is cited in this wording: \"R. Ishmael says: all the aftergrowths are permitted etc.\"; and by this all the doubts would easily be relieved for us, and there is no dispute between the Bavli and the Yerushalmi, for in our mishnah it is R. Ishmael and in the Talmud, Pesachim there, it is R. Simeon; but this too brings no healing, for certainly one must read in our mishnah \"R. Simeon\", since he comes after R. Judah. — And we have already remarked above that R. Simeon was many times interchanged with R. Ishmael through the error of the scribes; and so it happened also in the version of the author of *Kaftor va-Feraḥ*, or to the copyists of the book.",
+   "notes": {
+    "1": {
+     "he": "(ועדיין הדבר צע\"ג",
+     "note": "The parenthesis that opens here is not closed in the print; left open in the English."
+    }
+   }
+  },
+  {
+   "start": "p264:13",
+   "kind": "p",
+   "en": "Mishnah 2: \"and in Judea: the mountain and the lowland and the valley (*ve-ha-emek*)\": so it is in the Mishnah editions and in the Mishnah in the Gemara, and so it is in the commentary of Maimonides and in his code, Hilkhot Shemittah 6. And in the Yerushalmi the reading is \"and the Negev\" (*ve-ha-negev*) (and so in the Mishnah of the first printed edition); but it is a scribal error, for thus it says there in the Gemara: \"Which is the mountain that is in Judea etc., and its lowland, this is the lowland of the South, and its valley, from Ein Gedi as far as Jericho\"; and it is from the Tosefta, see below. Thus it is clear to you that the reading of the Yerushalmi in the Mishnah was \"the valley\" (*ha-emek*).",
+   "notes": {}
+  },
+  {
+   "start": "p264:18",
+   "kind": "p",
+   "en": "And know that in our mishnah one clause is lacking; for the Tanna begins with Judea and Transjordan and Galilee, and said \"three lands to each one\", and he specifies the three lands in Galilee and in Judea, and of the three lands of Transjordan he said nothing. And this is what compelled Maimonides to explain that the statement \"and the lowland of Lod etc.\" to the end of the mishnah explains the three lands of Transjordan. Now, not only does the language of the Mishnah oppose this, for it should have said \"and in Transjordan: the lowland of Lod\", as it said \"and in Judea: the mountain etc.\"; the matter in itself is very difficult, for it is known that Lod and Beit Ḥoron etc. are in the Land of Israel and not in Transjordan. And the author of *Kaftor va-Feraḥ* already sensed this and wrote [that] according to the opinion of Maimonides the meaning here is the western side of the Jordan. Now this too is opposed to reality: Lod is at the western edge, near the Western Sea (the Great Sea), and how shall it be reckoned to the western side of the Jordan, which is in the east of the Land of Israel? And the Rabbi, the author of *Kaftor va-Feraḥ*, chapter 48, p. 100, also found difficulty in this and wrote in these words: \"And there is cause for wonder from the Tosefta⚠1, which places the Transjordan mentioned here at the side of the Jordan eastward, that is, the land of Sihon and Og; for thus we say there: 'Three lands for removal: Judea and Transjordan and the Galilee etc. Which is its mountain? This is the King's Mountain; and its lowland, the lowland of Lod (and in the Yerushalmi the reading is \"this is the lowland of the South\", and it is the correct one, see below); its valley, from Ein Gedi as far as Jericho etc. R. Simeon ben Eleazar says: Which is the mountain that is in Transjordan (and in the Yerushalmi: \"Which is the mountain that is in Transjordan? R. Simeon ben Eleazar says\"), such as Ḥarim and Kor⚠2 (and in the Yerushalmi: \"the mountains of Makhvar\") and Gedor and its neighbours; its lowland, Heshbon and all its cities *she-nishokh*⚠3 (in the Yerushalmi: \"that are in the plain\"), Dibon and Baal Peor and Baal Meon etc.' And you already know that Heshbon is the city of Sihon; and the Tosefta here made the lowland Baal Peor and Baal Meon and the others, all of them of that land, not of the Land of Israel at all; and so Gedor is mentioned among the places of Transjordan proper, at the end of tractate Arakhin; and the Tosefta is always the explanation of the Mishnah, and how, then, shall the explanation be the opposite of what is sought? And the Mishnah, in mentioning the three parts of each one, mentioned Galilee and Judea and did not go back to mention Transjordan, but said simply 'and the lowland of Lod etc.'; and the Tosefta went back and mentioned Galilee and Transjordan, and Judea it did not go back to mention, but said simply 'Which is its mountain?'; and it stands to reason that the Tosefta is the main thing in this.\" Thus far the words of the author of *Kaftor va-Feraḥ*. And still no healing has come by this to our mishnah: the Tanna begins with three, and takes two and leaves one. And more surprising is the language of the Tosefta, \"Which is the mountain that is in Transjordan etc., its lowland, its valley etc.\"; yet there is no mention in our mishnah of a mountain, a lowland and a valley in Transjordan, and the Tosefta begins \"Which is the mountain etc.\", and in saying \"which\" it attaches itself to the Mishnah, as is the way of the Tosefta, see chapter 5. Therefore it seems clear that these words were lacking in the Mishnah: \"and Transjordan: the mountain and the lowland and the valley of it\"; and the scribes erred and passed their eyes from the first words \"the mountain etc.\" to the last words \"the mountain etc.\" (and such an error is called in the language of the nations homoeoteleuton); and by this everything comes out right, and the Tosefta explains well \"Which is the mountain that is in Transjordan etc.\" And the Mishnah adds further \"and the lowland of Lod is like the lowland of the South\", that is, it is reckoned to Judea, for the lowland of Judea is the lowland of the South, as the Tosefta says according to the reading of the Yerushalmi; \"and its mountain is like the King's Mountain\", and that is the mountain of Judea, and as the Tosefta says above etc. — (And in the Mishnah of the first printed edition it says \"and the lowland of Lod and the lowland of the South\", and it is a scribal error.)",
+   "notes": {
+    "1": {
+     "he": "התוספות",
+     "note": "In the passage quoted from Kaftor va-Feraḥ, התוספות (four times) is the Tosefta, as the content shows; translated \"the Tosefta\"."
+    },
+    "2": {
+     "he": "חרים וכור",
+     "note": "Place names as printed in the quotation; transliteration uncertain (the Yerushalmi reading given beside it is הרי מכוור)."
+    },
+    "3": {
+     "he": "שנישוך",
+     "note": "Printed so (the last letter is a final kaf in the scan); the word gives no sense, probably a corruption of שבמישור or the like, as the Yerushalmi reading given beside it shows. Left transliterated."
+    }
+   }
+  },
+  {
+   "start": "p265:20",
+   "kind": "p",
+   "en": "Ibid. 4: \"and on account of the *dufra*\"; and in the Yerushalmi *difra*, and so it is there in the Talmud. And see Eruvin 18a: this mishnah is cited and it has *diyofra*, and the Talmud explains: \"What is *diyofra*? Ulla said: a tree that bears fruit twice (*dyo*) in the year.\" And Maimonides in his commentary on our mishnah read *dufra*, see there. And see there also, that he brought the language of the Mishnah, Demai 1:1. And in R. Samson of Sens on our mishnah: \"*dufra*: the *Arukh* explained [it] as *diyofra*\" (and it is not⚠1 in the *Arukh* of R. Benjamin Musafia nor in *Ma'arkhe Lashon*, for there the entry \"*dufra*\" was dropped⚠2 by mistake; but in the *Arukh* of the old printing of the year 1488 of their reckoning, which is in the library of the Seminary, there is the entry \"*Dufra*. At the beginning of tractate Demai: 'all the *shitin* are exempt except those of the *dufra*'; and in chapter 9 of Shevi'it: 'they eat on account of the *tefiḥin* and on account of the *difra*'; and at the beginning of the Gemara of 'Osin Pasin': 'we learned there, R. Judah: all the *shitin* are exempt except the *diyofra*'\". And in R. Samson of Sens the reading in Demai 1:1 is *diyofra*. — And in the Jerusalem Mishnah the reading in Demai and in Shevi'it is *difra* (and in the Jerusalem Talmud on our mishnah, *difrin*); and in the Mishnah of the first printed edition the reading in Demai is *dufra* and in our mishnah *difra*. And in the Tosefta, chapter 7 of Shevi'it, *difra*.",
+   "notes": {
+    "1": {
+     "he": "(והוא אינו",
+     "note": "The parenthesis that opens here is not closed in the print; left open in the English."
+    },
+    "2": {
+     "he": "נעתק בטעות",
+     "note": "נעתק taken as \"was removed, dropped\" (the entry is missing there); it can also mean \"was copied\"."
+    }
+   }
+  },
+  {
+   "start": "p265:34",
+   "kind": "p",
+   "en": "And in truth it all goes to one place, for the word is composed of δύο (δίς) and of φόρα, that is, bearing twice; and sometimes they pronounced [it] in haste *dufra* or *difra*, and sometimes properly *diyofra*. —",
+   "notes": {}
+  },
+  {
+   "start": "p265:37",
+   "kind": "p",
+   "en": "Ibid.: \"as long as the summer fruit has not ended\" (*ad she-lo yikhleh ha-kayitz*): so it is in all the Babylonian versions; but in the Yerushalmi \"until the summer fruit ends\" (*ad she-yikhleh ha-kayitz*).",
+   "notes": {}
+  },
+  {
+   "start": "p265:39",
+   "kind": "p",
+   "en": "Ibid. 5: \"and the halakhah is according to his words\": in the Jerusalem Mishnah it is absent; and see in *Tosafot Yom Tov*.",
+   "notes": {}
+  },
+  {
+   "start": "p265:40",
+   "kind": "p",
+   "en": "Ibid. 7: \"From when (*me-ematai*) may one benefit etc.? From when it falls (*mi-she-tered*)\": so it is in the Babylonian versions of the Mishnah; but in the Yerushalmi \"Until when (*ad ematai*) etc.? Until it falls (*ad she-tered*)\"; and so it is cited in Ta'anit 6 in all the books, according to the testimony of R. Samson of Sens on our mishnah; and R. Samson of Sens declared this reading corrupt; and see in R. Asher on our mishnah, who reconciles the two readings.",
+   "notes": {}
+  },
+  {
+   "start": "p266:5",
+   "kind": "p",
+   "en": "Ibid. 8: \"R. Yose says: both the poor and the rich eat\": so is the reading in all the versions of the Mishnayot, and so it is cited in Sifra, Behar, chapter 1. And Maimonides had before him the reading \"both the poor etc. do not eat\"; see in his commentary, 5:3, and in his code, Hilkhot Shemittah 7:2; and Naḥmanides, on the portion Behar, already objected to him; and see in *Tosafot Yom Tov* on our mishnah.",
+   "notes": {}
+  },
+  {
+   "start": "p266:10",
+   "kind": "p",
+   "en": "10:1: \"with a deed and without a deed\"; and Maimonides in his commentary appears to have read \"without a deed and with a deed\"; see *Tosafot Yom Tov*.",
+   "notes": {}
+  },
+  {
+   "start": "p266:12",
+   "kind": "p",
+   "en": "Ibid. 5: \"he writes a prozbul\": see *Tosafot Yom Tov*. — Mishnah 6: \"he transfers\" (*mezakkeh hu*): so it is in all the versions in the Mishnah and also in the Yerushalmi; but in Gittin 37 it has *mezakkehu*; and see in *Tosafot Yom Tov*, who found so in manuscript Mishnayot. And see what we remarked above, 4:5. — Ibid.: \"they write for a man (*la-ish*)\"; in the Yerushalmi *la-adam*.",
+   "notes": {}
+  },
+  {
+   "start": "p266:16",
+   "kind": "p",
+   "en": "Ibid. 9: \"the spirit of the Sages is pleased with him (*mimmennu*)\"; and in the Yerushalmi always *heimennu*.",
+   "notes": {}
+  },
+  {
+   "start": "p266:17",
+   "kind": "h",
+   "en": "Tractate Terumot",
+   "notes": {}
+  },
+  {
+   "start": "p266:18",
+   "kind": "p",
+   "en": "1:1: \"a gentile who separated terumah etc., even with permission\": so is the reading in all the versions of the Mishnah; and in the Bavli, Yevamot 113, it has \"even with the permission of an Israelite\", and it is an addition in the manner of the Talmud.",
+   "notes": {}
+  },
+  {
+   "start": "p266:21",
+   "kind": "p",
+   "en": "Ibid. 3: \"R. Judah says: his terumah is terumah\"; and in Niddah 46 it is cited \"R. Judah says: his terumah is not terumah\"; and see in R. Samson of Sens and in R. Asher, that the reading of our mishnah is the primary one.",
+   "notes": {}
+  },
+  {
+   "start": "p266:23",
+   "kind": "p",
+   "en": "Ibid. 5: \"nor from first tithe whose terumah has been taken, nor from second tithe and consecrated property that have been redeemed\": so it is in the Mishnah editions and in the Mishnah in the Gemara and in the Yerushalmi; and Maimonides reads \"has not been taken etc., have not been redeemed\"; see in his commentary and in his code, Hilkhot Terumot 5:13, and see in *Kesef Mishneh* there and in *Tosafot Yom Tov* on our mishnah. And in the Mishnah of the first printed edition: \"nor from first tithe whose terumah has been taken, nor from second tithe and consecrated property that have not been redeemed\"; and this is \"assigning the deed to both parties\"⚠1.",
+   "notes": {
+    "1": {
+     "he": "והוא מזכה שטרא אליבא דבי תרי",
+     "note": "Talmudic idiom (to write the deed in favour of both sides): the reading agrees with each of the two versions in one half. Translated literally."
+    }
+   }
+  },
+  {
+   "start": "p266:29",
+   "kind": "p",
+   "en": "2:3: \"One who immerses etc. One who tithes and one who cooks on the Sabbath etc.\": so it is in all the versions; and in the Tosefta, chapter 4, it is taught: \"One who separates terumah and one who tithes on the Sabbath etc. One who immerses vessels on the Sabbath etc.\"; it implies somewhat that the clause \"one who tithes etc.\" was taught before the clause of \"one who immerses\", as befits the order of the tractate, which speaks of terumah; for the clause of \"one who tithes etc.\" belongs to the tractate, and the other clauses are taught incidentally to this clause. And apparently also before the Babylonian Talmud, Gittin 54, this clause of \"one who tithes etc.\" was arranged at the head of the mishnah, and therefore it raises a difficulty there from it first; see there Tosafot, s.v. *ha-me'asser*, who found difficulty in this. And see also Beitzah 17⚠1. And from the Talmud Yerushalmi nothing can be decided.",
+   "notes": {
+    "1": {
+     "he": "ביצה י\"ז.",
+     "note": "The point after י\"ז can be the folio mark (17a) or the end of the sentence; given as a bare 17."
+    }
+   }
+  },
+  {
+   "start": "p266:38",
+   "kind": "p",
+   "en": "Ibid. 5: \"the food of *politikin*\": so it is in all the Babylonian versions, and so it is cited in the *Arukh*; and in the Yerushalmi *politikim*.",
+   "notes": {}
+  }
+ ],
+ "footnotes": [
+  {
+   "page": "p262",
+   "n": "2",
+   "en": "And see in the book *Kaftor va-Feraḥ*, chapter 11: he brings this commentary of Maimonides in this wording: \"and there are some who read *Amnos*\"; thus far. And in the book *Kaftor va-Feraḥ* there it also has *Samnos*. And see in the introduction of Edelmann's edition⚠1, p. XLVIII, the words of the scholar Zunz at length on this; he also showed there the site of this mountain and its boundary etc. And see Challah 14:8⚠2.",
+   "notes": {
+    "1": {
+     "he": "במבוא ד' עדעלמאן",
+     "note": "ד' taken as דפוס: the introduction of Edelmann's edition (of Kaftor va-Feraḥ, Berlin 1852)."
+    },
+    "2": {
+     "he": "חלה פי\"ד מ\"ח",
+     "note": "Printed פי\"ד (chapter 14); Challah has four chapters. Probably פ\"ד מ\"ח (Challah 4:8, where Amanah is named). Kept as printed."
+    }
+   }
+  }
+ ],
+ "report": "Pages p262-p266 (printed pp. 241-245): the variant lists of Shevi'it 4:7 to the end and Terumot 1:1-2:5. OCR fixes: three short lines the OCR dropped (p263 'פ\"ז מ\"ב.' and 'שוטים.', p265 'מ\"א.'), the word 'ולפני' on p266, the footnote on p262 (first line was garbage), the Greek on p265, quotation marks, and ה/ח, ו/ז confusions. The editor should check the doubts marked: 'שם מ\"ח' in Shevi'it 6, 'חלה פי\"ד', 'אמנם', 'שנישוך', and two parentheses that the print does not close."
+}

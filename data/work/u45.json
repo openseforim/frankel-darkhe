@@ -65,7 +65,7 @@
   {
    "start": "p244:20",
    "kind": "p",
-   "en": "Chapter 1, Mishnah 1: \"And not only this did they say.\" So it is in the Mishnah in the Babylonian and the Palestinian Gemara (but in the Palestinian Mishnah it reads \"not\", and in the citation [of the Mishnah at the head of the discussion in the Yerushalmi Gemara] \"and not\"; see below); in the Mishnah editions \"and not only this, but\"; and in the Mishnah of the first printed edition \"not only this\".",
+   "en": "1:1: \"And not only this did they say.\" So it is in the Mishnah in the Babylonian and the Palestinian Gemara (but in the Palestinian Mishnah it reads \"not\", and in the citation [of the Mishnah at the head of the discussion in the Yerushalmi Gemara] \"and not\"; see below); in the Mishnah editions \"and not only this, but\"; and in the Mishnah of the first printed edition \"not only this\".",
    "notes": {}
   },
   {
@@ -83,7 +83,7 @@
   {
    "start": "p245:2",
    "kind": "p",
-   "en": "Ibid., Mishnah 2: \"Between blue and *karti*\": Bavli fol. 9, and the Mishnah editions and the first printing. And in the Yerushalmi \"between blue and *karatan*\", and so it is in the citation.",
+   "en": "Ibid. 2: \"Between blue and *karti*\": Bavli fol. 9, and the Mishnah editions and the first printing. And in the Yerushalmi \"between blue and *karatan*\", and so it is in the citation.",
    "notes": {}
   },
   {
@@ -101,7 +101,7 @@
   {
    "start": "p245:9",
    "kind": "p",
-   "en": "Ibid., Mishnah 3: Bavli fol. 10: \"Beit Shammai say: in the evening etc. he should recline and recite; [in the morning] he should stand; and Beit Hillel say: he recites\" etc., always in the singular; and in the Yerushalmi \"they should recline, they should recite, they should stand\", \"they recite\", in the plural; and so it is in the Mishnah of the first printed edition (there too \"*yikru*\"); and in the Mishnah editions \"they should recline, they should recite, and they should stand\", and in the words of Beit Hillel the singular: \"every man recites\".",
+   "en": "Ibid. 3: Bavli fol. 10: \"Beit Shammai say: in the evening etc. he should recline and recite; [in the morning] he should stand; and Beit Hillel say: he recites\" etc., always in the singular; and in the Yerushalmi \"they should recline, they should recite, they should stand\", \"they recite\", in the plural; and so it is in the Mishnah of the first printed edition (there too \"*yikru*\"); and in the Mishnah editions \"they should recline, they should recite, and they should stand\", and in the words of Beit Hillel the singular: \"every man recites\".",
    "notes": {}
   },
   {
@@ -113,7 +113,7 @@
   {
    "start": "p245:16",
    "kind": "p",
-   "en": "Ibid., Mishnah 5: \"R. Eleazar ben Azariah said\": so it is in all our Mishnayot; and in the Palestinian Mishnah \"R. Eleazar ben Azariah said to them\".",
+   "en": "Ibid. 5: \"R. Eleazar ben Azariah said\": so it is in all our Mishnayot; and in the Palestinian Mishnah \"R. Eleazar ben Azariah said to them\".",
    "notes": {}
   },
   {
@@ -125,7 +125,7 @@
   {
    "start": "p245:23",
    "kind": "p",
-   "en": "Chapter 2, Mishnah 1: \"If he directed his heart, he has fulfilled his obligation\": in the Babylonian Mishnah, fol. 19.⚠1 And the Mishnah editions, the Mishnah of the first printed edition and the Palestinian Mishnah add: \"and if not, he has not fulfilled his obligation\".",
+   "en": "2:1: \"If he directed his heart, he has fulfilled his obligation\": in the Babylonian Mishnah, fol. 19.⚠1 And the Mishnah editions, the Mishnah of the first printed edition and the Palestinian Mishnah add: \"and if not, he has not fulfilled his obligation\".",
    "notes": {
     "1": {
      "he": "במשנה בבלית ד' י\"ט",
@@ -148,25 +148,25 @@
   {
    "start": "p246:20",
    "kind": "p",
-   "en": "Ibid., Mishnah 5: \"And it happened that Rabban Gamaliel married a wife and recited [the Shema] on the first night; they said to him\" etc., \"that a bridegroom is exempt from reciting the Shema\": so it is in the Babylonian Mishnah. And in the Palestinian Mishnah: \"It happened etc. and he recited on the first night that he married etc., that a bridegroom is exempt from reciting the Shema on the first night\". And in the Mishnah editions: \"It happened that Rabban Gamaliel recited on the first night that he married etc., that a bridegroom is exempt from reciting the Shema on the first night\". And in the Mishnah of the first printed edition: \"And when Rabban Gamaliel married his wife, he recited on the first night that he married; they said to him etc., that a bridegroom is exempt from reciting the Shema on the first night\".",
+   "en": "Ibid. 5: \"And it happened that Rabban Gamaliel married a wife and recited [the Shema] on the first night; they said to him\" etc., \"that a bridegroom is exempt from reciting the Shema\": so it is in the Babylonian Mishnah. And in the Palestinian Mishnah: \"It happened etc. and he recited on the first night that he married etc., that a bridegroom is exempt from reciting the Shema on the first night\". And in the Mishnah editions: \"It happened that Rabban Gamaliel recited on the first night that he married etc., that a bridegroom is exempt from reciting the Shema on the first night\". And in the Mishnah of the first printed edition: \"And when Rabban Gamaliel married his wife, he recited on the first night that he married; they said to him etc., that a bridegroom is exempt from reciting the Shema on the first night\".",
    "notes": {}
   },
   {
    "start": "p246:26",
    "kind": "p",
-   "en": "Ibid., Mishnayot 6 and 7: \"You taught us, our master\": so it is in the Babylonian Mishnah. And in the Mishnah editions and the Mishnah of the first printed edition \"Did you not teach us\" etc. And in the Palestinian Mishnah \"Our master, did you not teach us thus?\" And in the citation there, on Mishnah 6: \"You taught us, our master\", and on Mishnah 7: \"Did you not teach us, our master?\" —",
+   "en": "Ibid. 6 and 7: \"You taught us, our master\": so it is in the Babylonian Mishnah. And in the Mishnah editions and the Mishnah of the first printed edition \"Did you not teach us\" etc. And in the Palestinian Mishnah \"Our master, did you not teach us thus?\" And in the citation there, on Mishnah 6: \"You taught us, our master\", and on Mishnah 7: \"Did you not teach us, our master?\" —",
    "notes": {}
   },
   {
    "start": "p246:29",
    "kind": "p",
-   "en": "Ibid., Mishnah 7: \"That one does not accept condolences for slaves\"; and the Mishnah of the first printed edition adds: \"and for maidservants\".",
+   "en": "Ibid. 7: \"That one does not accept condolences for slaves\"; and the Mishnah of the first printed edition adds: \"and for maidservants\".",
    "notes": {}
   },
   {
    "start": "p246:31",
    "kind": "p",
-   "en": "Chapter 3, Mishnah 1: \"One whose dead\" etc. In the opinion of Rashi this is Chapter 4, and \"The morning prayer\" is Chapter 3; see Tosafot 17, s.v. *Mi she-meto*. But in all the versions before us \"One whose dead\" is Chapter 3.",
+   "en": "3:1: \"One whose dead\" etc. In the opinion of Rashi this is Chapter 4, and \"The morning prayer\" is Chapter 3; see Tosafot 17, s.v. *Mi she-meto*. But in all the versions before us \"One whose dead\" is Chapter 3.",
    "notes": {}
   },
   {

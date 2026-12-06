@@ -138,6 +138,29 @@ PARTS.update({
     29: ("Variants in Peah and Demai",
          "Variant readings of the Mishnah in tractates Peah and Demai",
          ["p250+1"] + _pages(251, 255) + ["p256-1"]),
+    30: ("Variants in Kilayim and Shevi'it",
+         "Variant readings of the Mishnah in tractates Kilayim and Shevi'it",
+         ["p256+1"] + _pages(257, 265) + ["p266-1"]),
+    31: ("Variants in Terumot, Ma'asrot, Ma'aser Sheni, Challah, Orlah and Bikkurim",
+         "Variant readings of the Mishnah in the last six tractates of Seder Zera'im",
+         ["p266+1"] + _pages(267, 274)),
+    32: ("The order of the Orders and the tractates",
+         "The six Orders and their sequence; the order of the tractates inside each Order, from Zera'im to Tahorot; "
+         "the end of Chapter Three",
+         _pages(275, 286)),
+    33: ("Chapter Four: The rules of the Mishnah, Rules 1–13",
+         "The purpose of the rules; the anonymous Mishnah, the individual and the many, the Sages, disputes and "
+         "their order",
+         _pages(287, 297) + ["p298-1"]),
+    34: ("The rules of the Mishnah, Rules 14–25",
+         "Rules 14 to 25, with their remarks",
+         ["p298+1"] + _pages(299, 306)),
+    35: ("The rules of the Mishnah, Rules 26–33",
+         "Rules 26 to 33, with their remarks",
+         _pages(307, 311) + ["p312-1"]),
+    36: ("The rules of the Mishnah, Rules 34–45",
+         "Rules 34 to 45, with their remarks; the end of Chapter Four",
+         ["p312+1"] + _pages(313, 324) + ["p325-1"]),
 })
 
 ABOUT = """Zacharias Frankel (1801–1875), chief rabbi of Dresden and from 1854 the first head of the Jewish Theological
@@ -171,7 +194,7 @@ phrases identified in gray brackets.</li>
 WORK = {"schema": 1, "slug": "frankel-darkhe", "order": 37, "kind": "translation",
         "title": "Zacharias Frankel, *Darkhe ha-Mishnah*", "short_title": "*Darkhe ha-Mishnah*", "title_he": TITLE_HE,
         "author": "Zacharias Frankel (1801–1875)",
-        "status_label": "In progress · preface and pp. 1–235 of 343",
+        "status_label": "In progress · preface and pp. 1–303 of 343",
         "start": "part-01.html", "start_label": "The author's preface",
         "summary": "The first critical history of the Mishnah and its sages, with an English translation paragraph by paragraph.",
         "base_edition": {"label": "Leipzig 1859; HathiTrust scan", "scan_url": "https://babel.hathitrust.org/cgi/pt?id=hvd.hwmg1g"},

@@ -1,0 +1,62 @@
+{
+ "1": {
+  "he": "חולין פ\"ה",
+  "note": "Read as folio 85 (the statement is at Chullin 85a), not as chapter 5."
+ },
+ "2": {
+  "he": "ולא זכר דברי האומר",
+  "note": "Literal; the sense is that Rabbi did not give the statement in the name of its author."
+ },
+ "3": {
+  "he": "עירובין פ\"א",
+  "note": "Read as folio 81 (the statement of R. Joshua ben Levi is at Eruvin 81b-82a), not as chapter 1."
+ },
+ "4": {
+  "he": "להכי מהדר רבי ושנאה בל' יחיד",
+  "note": "So printed (בל' יחיד). The sense expected, and Rashi there, is that the first opinion is taught again in the language of the many (“the Sages”); perhaps a slip for בל' רבים."
+ },
+ "5": {
+  "he": "בזה הפרק",
+  "note": "So printed, 'in this chapter'; the sense needs 'in this tractate' (chapters 1-3, of the last Mishnah, stand before chapter 4). Translated as printed."
+ },
+ "6": {
+  "he": "וקידושין פ\"ז מ\"ד",
+  "note": "So printed (7:4). Kiddushin has four chapters; the Mishnah meant is Kiddushin 4:7. The two numbers are transposed in the print."
+ },
+ "7": {
+  "he": "ערכין פ\"א מ\"ד",
+  "note": "So printed (1:4). The list at the head of the Remark and the line below have Arakhin 8:4 (פ\"ח מ\"ד); probably a misprint for 8:4."
+ },
+ "8": {
+  "he": "ר\"א אומר",
+  "note": "The abbreviation can be R. Eliezer or R. Eleazar; not checked against the Mishnah."
+ },
+ "9": {
+  "he": "כלל יט.",
+  "note": "The print runs the letters together (כלליט..); read as 'Rule 19'."
+ },
+ "10": {
+  "he": "איזה תלמוד",
+  "note": "The print appears to have תלמוד; the sense needs תלמיד ('some student'), and so it is translated."
+ },
+ "11": {
+  "he": "ר' טרפון מתיר וחכמים אוסרין",
+  "note": "So printed ('permits ... forbid'); the Tosefta as known has 'declares impure ... declare pure' (מטמא ... מטהרין). Translated as printed; not checked."
+ },
+ "12": {
+  "he": "מטמאין כלי נתר מאחוריהן ככלי שטף",
+  "note": "Rendering of the terms: 'convey/contract impurity from their outer sides like vessels that are rinsed (kelei shetef)'."
+ },
+ "13": {
+  "he": "ע\"ז ט\"ז.",
+  "note": "The point after ט\"ז can be the full stop of the sentence or the mark of side a; given as a bare folio."
+ },
+ "14": {
+  "he": "וכל האונין אדומים",
+  "note": "Reading of the print is clear (האונין); the meaning of the word is not sure. Best reading: red berries or red buds."
+ },
+ "15": {
+  "he": "מהר\"י חאגיז",
+  "note": "The abbreviation is expanded as R. Jacob Ḥagiz, the author of Teḥillat Ḥokhmah."
+ }
+}
