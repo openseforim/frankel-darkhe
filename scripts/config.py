@@ -7,7 +7,7 @@ SUBTITLE = "The ways of the Mishnah, with an English translation paragraph by pa
 EDITION = "Leipzig 1859"
 SCAN_NAME = "the HathiTrust scan"
 NOTES_HEAD = "Frankel's notes"
-REST = "The introduction to the Mishnah: the Oral Law, the tannaim, the redaction"
+REST = ""  # the part of the book not translated yet; empty since the translation is complete (06-Dec-2026)
 
 # page files are the pages of the HathiTrust PDF of hvd.hwmg1g (file pNNN = PDF page NNN). The PDF's first page is
 # HathiTrust's notice, so file pNNN is image seq NNN-1 in the HathiTrust viewer (checked by the owner in the viewer, 24-Nov-2026).
@@ -161,6 +161,23 @@ PARTS.update({
     36: ("The rules of the Mishnah, Rules 34–45",
          "Rules 34 to 45, with their remarks; the end of Chapter Four",
          ["p312+1"] + _pages(313, 324) + ["p325-1"]),
+    37: ("Chapter Five: The books useful for understanding the Mishnah; the Tosefta and the halakhic midrashim",
+         "The Tosefta; Mekhilta, Sifra and Sifrei; the baraita",
+         ["p325+1"] + _pages(326, 333) + ["p334-1"]),
+    38: ("The Aramaic Targums, the Septuagint and Josephus",
+         "What the Aramaic Targums, the Septuagint and Josephus give for the understanding of the Mishnah",
+         ["p334+1", "p335", "p336", "p337-1"]),
+    39: ("The commentaries on the Mishnah: Rav Hai Gaon and Maimonides",
+         "The books that explain the Mishnah; the commentary of Rav Hai on Seder Tahorot; the commentary of "
+         "Maimonides",
+         ["p337+1"] + _pages(338, 349) + ["p350-1"]),
+    40: ("The commentaries on the Mishnah: from R. Samson of Sens to R. Obadiah of Bertinoro",
+         "R. Samson of Sens, R. Isaac ben Melchizedek, R. Abraham ben David, Rav Shemaiah, R. Meir of Rothenburg, "
+         "R. Asher, R. Obadiah of Bertinoro; the later commentaries and the translations",
+         ["p350+1"] + _pages(351, 361)),
+    41: ("Additions and table of errata",
+         "Frankel's additions to the book and his table of errata",
+         _pages(362, 364)),
 })
 
 ABOUT = """Zacharias Frankel (1801–1875), chief rabbi of Dresden and from 1854 the first head of the Jewish Theological
@@ -194,7 +211,7 @@ phrases identified in gray brackets.</li>
 WORK = {"schema": 1, "slug": "frankel-darkhe", "order": 37, "kind": "translation",
         "title": "Zacharias Frankel, *Darkhe ha-Mishnah*", "short_title": "*Darkhe ha-Mishnah*", "title_he": TITLE_HE,
         "author": "Zacharias Frankel (1801–1875)",
-        "status_label": "In progress · preface and pp. 1–303 of 343",
+        "status_label": "Complete · 41 parts",
         "start": "part-01.html", "start_label": "The author's preface",
         "summary": "The first critical history of the Mishnah and its sages, with an English translation paragraph by paragraph.",
         "base_edition": {"label": "Leipzig 1859; HathiTrust scan", "scan_url": "https://babel.hathitrust.org/cgi/pt?id=hvd.hwmg1g"},

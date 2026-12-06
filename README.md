@@ -15,7 +15,10 @@ paragraph by paragraph, and the scripts that build the reader.
 | 1. The author's preface | VII–X (files p018–p021) | 24-Nov-2026. Hebrew checked against the scan line by line; 12 rows translated; 1 uncertain rendering. |
 | 2–18 | pp. 1–164 (files p022–p185): Chapters One and Two, the early sages, the first to fourth generations to the opening of R. Yose | 04-Dec-2026. Hebrew checked against the scan; translated by 33 subagents in 5-page units (`scripts/BRIEF.md`, `data/work/uNN.json`), assembled by `scripts/f_assemble.py`; uncertain readings and doubtful references marked ⚠ |
 | 19–29 | pp. 164–235 (files p185–p256): R. Yose to R. Simeon ben Menasya, Rabbi; Chapter Three (the redactors of the Mishnah); the versions of the Mishnah and the variants in Berakhot, Peah and Demai | 05-Dec-2026. Hebrew checked against the scan; translated by 14 subagents (units 34–47), the same method as parts 2–18; sentence pairs; source citations as Sefaria links |
-| 30– | pp. 235–343 (files p256–p364) | OCR only (`data/he_raw/`); units 48–69 in `data/work/units.json`. Part 30 begins at the first heading of p256 (the variants in Kilayim); unit 47 translated the paragraph that runs into p257 |
+| 30–36 | pp. 235–303 (files p256–p325): the variants in Kilayim to Bikkurim; the order of the Orders and the tractates; Chapter Four (the rules of the Mishnah, Rules 1–45) | 06-Dec-2026. Translated by 15 subagents (units 48–62), the same method; additions to the brief in `data/work/brief-addendum-48-69.md`; one form for the list items and sigla of the variant lists (`data/work/normalize_48_69.py`); sentence pairs |
+| 37–41 | pp. 304–343 (files p325–p364): Chapter Five (the Tosefta, the halakhic midrashim, the Targums, the Septuagint, Josephus, the commentaries on the Mishnah from Rav Hai Gaon to R. Obadiah of Bertinoro); the additions and the table of errata | 06-Dec-2026. Translated by 7 subagents (units 63–69); sentence pairs |
+
+The translation is complete: the preface and all 343 pages, in 41 parts (69 units). Not included: the supplement *Tosafot u-mafteaḥ* (Leipzig 1867).
 
 ## Sources
 

@@ -1,0 +1,340 @@
+# Part 37: Chapter Five: The books useful for understanding the Mishnah; the Tosefta and the halakhic midrashim
+# Write the alignment to part-37.align.txt (see scripts/seg_align.py)
+
+======== u3  (4 H, 4 E)
+H1: המשנה היא קצרה הן מצד מקור וטעמי ההלכות, הן מצד הלשון והענין.
+H2: ונשארה בידינו ברכה בספרים המפיצים אור על פני המשנה או בלמדם להועיל מאין יצאו ההלכות ואיך נאמרו, גם מוסיפים דעת החולקים ועל מה נוסדה, או בצאתם לקראת נשק לפרש כל מאמר ומאמר המשנה למען ירוץ הקורא בה.
+H3: והספרים ממין הראשון הם המגלים יסודי המשנה אבל לא נתחברו להיות לה כעין ביאור, והספרים ממין השני באים לפרש ולבאר המשנה ולהיות לעזר להמעיין ולעות היעף דבר.
+H4: ונעבור בזה הפרק על שני מיני ספרים אלה.
+
+E1: The Mishnah is brief, both in respect of the source and the reasons of the halakhot, and in respect of the language and the subject matter.
+E2: And a blessing has remained in our hands in the books that spread light over the face of the Mishnah, either by teaching to profit [Isa 48:17] whence the halakhot came out and how they were said (they also add the opinion of the disputants and on what it is founded), or by going out to meet the weapons [Job 39:21] to explain each and every statement of the Mishnah, so that the reader may run in it [Hab 2:2].
+E3: The books of the first kind are those that uncover the foundations of the Mishnah, but they were not composed to be a kind of commentary on it; and the books of the second kind come to explain and clarify the Mishnah and to be a help to the student, and to sustain the weary with a word [Isa 50:4].
+E4: And in this chapter we shall go over these two kinds of books.
+
+======== u4  (1 H, 1 E)
+H1: הספרים המגלים יסודי המשנה הם: התוספתא, המכילתא, הספרא, הספרי, ועוד נמצאו ספרים אחרים המלמדים באיזה מקומות להועיל, והם התרגומים הארמיים ובראשם תרגומו של אונקלס, העתקת ע' זקנים לל' יונית, ספרי יוסף הכהן.
+
+E1: The books that uncover the foundations of the Mishnah are: the Tosefta, the Mekhilta, the Sifra, the Sifrei; and there are also other books that teach to profit in some places, and they are the Aramaic Targums, and at their head the Targum of Onkelos, the translation of the Seventy Elders into the Greek language [the Septuagint], the books of Joseph the priest [Josephus].
+
+======== u6  (3 H, 3 E)
+H1: שם הספר מורה על עצמותו: הוספות, כלו' להמשנה.
+H2: והתוספתא מצויה בידינו בששה סדרים כסדרי המשנה וכמעט לכל מסכתא ומסכתא (עיי' לעיל סוף פ"ג).
+H3: וטרם נבאר מידי מי יצאה התוספתא ואם עמד טעמה בה ולא נמר במשך העתים, נזכיר ענינה בקוצר מלין.
+
+E1: The name of the book indicates its nature: additions, that is, to the Mishnah.
+E2: And the Tosefta is found in our hands in six orders like the orders of the Mishnah, and for nearly each and every tractate (see above, end of chapter 3).
+E3: And before we explain from whose hands the Tosefta came out, and whether its taste remained in it and was not changed [Jer 48:11] in the course of the times, we shall mention its content in few words.
+
+======== u7  (7 H, 8 E)
+H1: א) התוספתא באה להשלים המשנה אם נפקד חלק מחלקיה, עיי' תרומות פ"א מ"א חמשה לא יתרומו ואם תרמו אין תרומתן תרומה, מ"ו חמשה לא יתרומו ואם תרמו תרומתן תרומה.
+H2: ועוד נשאר לדון על הרבה אישים התורמין אשר קצתם אין תרומתן תרומה, וקצתם אין תורמין לכתחילה, וקצתם תורמין לכתחילה אבל יש מן הצורך להודיענו שתורמין לכתחילה.
+H3: וכל זה נוסף בתוספתא שם פ"א הגנב והגזלן והאנס וכו' הבן והשכיר והעבד והאשה וכו' אריס פועל אפוטרופוס וכו' ע"ש.
+H4: וכן נפקד לפעמים במשנה חלק מחלקי המסכתא ונשלם בתוספתא.
+H5: מס' ברכות נשנו דיני ק"ש וברכותיה, ברכות הנהנין לפניהם ולאחריהם, ברכות הנסים וגדולי בריאי הטבע ועל המאורעות.
+H6: ונפקד ענין אחד: ברכות המצוות.
+H7: וזה בא בתוספתא שם פ"ו.
+
+E1: a) The Tosefta comes to complete the Mishnah where one of its parts is missing.
+E2: See Terumot 1:1: "Five may not separate terumah, and if they separated, their terumah is not terumah"; 1:6: "Five may not separate terumah, and if they separated, their terumah is terumah."
+E3: And there still remains to judge of many persons who separate terumah, of whom some, their terumah is not terumah, and some may not separate at the outset, and some may separate at the outset but there is need to inform us that they may separate at the outset.
+E4: And all this is added in the Tosefta there, chapter 1: "The thief and the robber and the extortioner" etc. "the son and the hired man and the slave and the wife" etc. "a sharecropper, a laborer, a guardian" etc.; see there.
+E5: And likewise sometimes a part of the parts of the tractate is missing in the Mishnah and is completed in the Tosefta.
+E6: In Tractate Berakhot were taught the laws of the recitation of the Shema and its blessings, the blessings over enjoyments before them and after them, the blessings over miracles and over the great created things of nature and over events.
+E7: And one subject is missing: the blessings over the commandments.
+E8: And this comes in the Tosefta there, chapter 6.
+
+======== u8  (12 H, 11 E)
+H1: ומכלל זה מה שהמשנה שונה לפעמים איזה הלכה בקיצור נמרץ או בדרך העברה והתוספתא מרחבת כל צדדי ההלכה והנאמר בה.
+H2: עיי' דמאי פ"ב מ"ג המקבל עליו להיות חבר אינו מוכר וכו' והמשנה אינה יורדת לפרטי דיני חבר כמה ימים צריך לקבל עליו חברות ואיך יתנהג עם בני ביתו וכו', והתוספתא שם פ"ב פ"ג מביאה כל הלכות השייכות לענין זה.
+H3: — שם פ"ו מ"ד נזכרו בקיצור דיני ישראל המקבל שדה מכהן וכו' ובאים בארוכה תוספתא שם פ"ז.
+H4: — כלאים פ"ד מ"ד מחיצת הקנים אם אין בין קנה ג' טפחים וכו' ובתוספתא פ"ד מפורשין דיני מחיצה בביאור מרובה.
+H5: — וכן מוספת התוספתא על דיני המשנה, או שונה במקומו מה שבא במשנה שלא במקומו, או מחברת יחד הרבה דינים של פרטי אחד השייך לדין הנשנה במשנה.
+H6: עיי' גיטין פ"ג מ"ד ג' דברים אמר ר"א בן פרטא לפני חכמים וכו' ובתוספתא שם פ"ב ועוד שלשה הוסיפו גררתו חיה או ששטפו נהר או שנפלה עליו מפולת נותנין עליו חומרי חיים וחומרי מתים.
+H7: נגעים פ"ד מ"א יש בשער לבן מה שאין בפשיון וכו' עד סוף מ"ג, והתוספתא פ"ב מוספת יש בשער לבן מה שאין בשער צהוב ובשער צהוב מה שאין בשער לבן וכו'.
+H8: וכן מרחבת פרה פ"ז כל האופנים של הרי זה אומר מטמאיך לא טמאוני ואתה טמאתני אשר קצתם נזכרו במשנה פ"ח שם.
+H9: — ועיי' תוספתא דמאי פ"א אוצר של ישראל ונכרים מטילין לתוכו אם רוב נכרים ודאי ואם רוב ישראל דמאי וכו' ועיקר זה הדין נשנה מכשירין שלא במקומו פ"ב מ"י (וכבר רמזנו על זה לעיל פ"ד כלל מב הערה ד).
+H10: ועיי' תוספתא תרומות פ"א אפוטרופין תורמין ומעשרין על נכסי יתומין, ונשנו שם כל דיני אפוטרופוס.
+H11: — וכן מרחבת התוספתא הדרך אגב ומוספת על המשנה (עיי' פ"ד כלל לט).
+H12: תוספתא גיטין פ"ג הכהנים שפיגלו במקדש שוגגין פטורין מזידין חייבין מפני תיקון העולם (והוא ע"פ המשנה שם פ"ה ד'), שליח ב"ד שהכה ברשות ב"ד והזיק בשוגג פטור במזיד חייב מפני תיקון העולם, רופא אומן שריפא ברשות ב"ד בשוגג פטור וכו' וכן החותך עובר במעי אשה והזיק בשוגג פטור וכו'.
+
+E1: And included in this is that the Mishnah sometimes teaches some halakhah with extreme brevity or in passing, and the Tosefta expands all the sides of the halakhah and what is said in it.
+E2: See Demai 2:3: "One who takes upon himself to be a ḥaver does not sell" etc.; and the Mishnah does not go down into the particulars of the laws of the ḥaver, how many days he must take the fellowship upon himself, and how he is to conduct himself with the members of his household, etc.; and the Tosefta there, chapters 2 and 3, brings all the halakhot that belong to this subject.
+E3: — Ibid. 6:4 the laws of an Israelite who receives a field from a priest etc. are mentioned briefly, and they come at length in the Tosefta there, chapter 7.
+E4: — Kilayim 4:4: "A partition of reeds: if there are not three handbreadths between one reed" etc.; and in the Tosefta, chapter 4, the laws of the partition are set out in ample explanation.
+E5: — And likewise the Tosefta adds to the laws of the Mishnah, or teaches in its place what came in the Mishnah not in its place, or joins together many laws of one particular that belongs to the law taught in the Mishnah.
+E6: See Gittin 3:4: "Three things R. Eleazar ben Parta said before the Sages" etc.; and in the Tosefta there, chapter 2: "And they added three more: one whom a wild beast dragged off, or whom a river swept away, or on whom a ruin fell: they put on him the stringencies of the living and the stringencies of the dead."
+E7: Nega'im 4:1: "There is in white hair what there is not in the spreading" etc. to the end of mishnah 3; and the Tosefta, chapter 2, adds: "There is in white hair what there is not in yellow hair, and in yellow hair what there is not in white hair" etc. And likewise it expands, Parah 7, all the cases of "This one says: Those that made you unclean did not make me unclean, but you made me unclean", some of which are mentioned in the Mishnah, chapter 8 there.
+E8: — And see Tosefta Demai 1: "A storehouse into which Israelites and gentiles put [produce]: if the majority are gentiles, it is certainly [untithed]; and if the majority are Israelites, it is demai" etc.; and the main part of this law is taught in Makhshirin, not in its place, 2:10 (and we already alluded to this above, chapter 4, Rule 42, Remark 4).
+E9: And see Tosefta Terumot 1: "Guardians separate terumah and tithes from the property of orphans", and all the laws of the guardian are taught there.
+E10: — And likewise the Tosefta expands the way of "incidentally" and adds to the Mishnah (see chapter 4, Rule 39).
+E11: Tosefta Gittin 3: "The priests who made [an offering] piggul in the Temple: if unwittingly, they are exempt; if deliberately, they are liable, for the sake of the good order of the world" (and this is according to the Mishnah there, 5:4); "an agent of the court who struck by permission of the court and did damage: unwittingly, he is exempt; deliberately, he is liable, for the sake of the good order of the world; an expert physician who healed by permission of the court: unwittingly, he is exempt" etc. "and likewise one who cuts up the fetus in the womb of a woman and did damage: unwittingly, he is exempt" etc.
+
+======== u9  (10 H, 13 E)
+H1: ב) התוספתא נקשרת לפעמים בחיבור פנימי עם המשנה כעין פירוש לחלק הקודם.
+H2: עיי' שקלים פ"ג מ"ב בשלש קופות וכו' וכתוב בהן אל"ף בי"ת גי"מל, תוספתא פ"ב למה כותבין על הקופות א' ב' ג' מפני שמתחילין ומוציאין מן הראשונה שלמה הראשונה מוציאין מן השנייה וכו'.
+H3: וכן תרומות פ"א מ"א ו' לא יתרומו וכו' החרש והשוטה והקטן תוספתא פ"א איזהו שוטה היוצא יחידי בלילה וכו'.
+H4: קידושין פ"א מ"ז כל מצות עשה שהזמן גרמא אנשים חייבין ונשים פטורות, תוספתא פ"א איזהו מצות עשה שהזמן גרמא כגון סוכה ולולב וכו'.
+H5: כלים פ"א מ"ה שיעור בשר כדי להעלות ארוכה, תוספתא שם ב"ק פ"א וכמה היא כדי להעלות ארוכה רואין אותו כאילו יחור של תאנה שנפשח ומעורה בקליפה קטנה.
+H6: נגעים פ"ז מ"ד אמר ר"ע שאלתי את ר' גמליאל ור' יהושע וכו' התחלתי מביא להם ראייות (ולא נתפרשה הראייה במשנה), תוספתא פ"ג התחלתי מביא להם ראייות מפני מה עד שלא בא אצל הכהן טהור לא מפני שלא ראה הכהן סימן טומאה שבו וכו' (והובא שם בר"ש).
+H7: והנה במקומות אלה ובמ"א התוספתא אינה חוזרת להביא עיקר המאמר אבל היא המשנה למאמר המשנה ומקושרת בו כסיפא לרישא.
+H8: ומזה הוא מה שנקרא עירובין ל"ה ע"א מאמר התוספתא כזה ,,סיפא" להמשנה דזבים ע"ש.
+H9: — ולפעמים מביאה התוספתא מאמר המשנה עם תוספת איזה תיבות לביאור.
+H10: כלאים פ"ט מ"ח אמר רשב"א נלוז ומליז הוא את אביו שבשמים עליו ובתוספתא פ"ה אמר רשב"א למה נקרא שמו שעטנז מפני שמליז וכו'⟦1⟧.
+
+E1: b) The Tosefta is sometimes bound in an inner connection with the Mishnah, as a kind of commentary on the preceding part.
+E2: See Shekalim 3:2: "With three baskets" etc. "and on them was written *alef*, *bet*, *gimel*"; Tosefta, chapter 2: "Why do they write on the baskets *alef*, *bet*, *gimel*?
+E3: Because they begin and take out from the first; when the first is finished, they take out from the second" etc. And likewise Terumot 1:1: "Six⚠1 may not separate terumah" etc. "the deaf-mute, the imbecile and the minor"; Tosefta, chapter 1: "Who is an imbecile?
+E4: One who goes out alone at night" etc. Kiddushin 1:7: "Every positive commandment that time causes, men are obligated and women are exempt"; Tosefta, chapter 1: "What is a positive commandment that time causes?
+E5: Such as sukkah and lulav" etc. Kelim 1:5: "the measure of flesh sufficient to bring healing"; Tosefta there, Bava Kamma 1: "And how much is 'sufficient to bring healing'?
+E6: They regard it as if it were a shoot of a fig tree that was split off and is attached by a small piece of bark."
+E7: Nega'im 7:4: "R. Akiva said: I asked Rabban Gamaliel and R. Joshua" etc. "I began to bring them proofs" (and the proof is not set out in the Mishnah); Tosefta, chapter 3: "I began to bring them proofs: Why, as long as he has not come to the priest, is he clean?
+E8: Is it not because the priest has not seen the sign of uncleanness that is on him" etc. (and it is cited there in R. Samson of Sens).
+E9: Now in these places and elsewhere the Tosefta does not go back to bring the main statement, but it is the continuation⚠2 of the statement of the Mishnah and is bound to it as a latter clause to a former clause.
+E10: And from this is that in Eruvin 35a such a statement of the Tosefta is called the "latter clause" (*sefa*) of the Mishnah of Zavim; see there.
+E11: — And sometimes the Tosefta brings the statement of the Mishnah with the addition of some words for explanation.
+E12: Kilayim 9:8: "R. Simeon ben Eleazar said: He is perverse (*naloz*), and he turns (*meliz*) his Father in heaven against him"; and in the Tosefta, chapter 5: "R. Simeon ben Eleazar said: Why is it called *sha'atnez*?
+E13: Because he turns (*meliz*)" etc.{1}
+
+======== u10  (3 H, 3 E)
+H1: ג) התוספתא מביאה המחלוקות אשר לא נזכרו במשנה, או שהמשנה סתמה כאחד החולקים או שלא נתנה מקום להמחלוקת וכאשר זכרנו בפרק הקודם.
+H2: וגם במחלוקת הבאה במשנה התוספתא מארכת בשקלא וטריא בין החולקים ובמשנה מקצרת לרוב.
+H3: וכל זה נראה לעינים כמעט בכל פרק ופרק מהתוספתא.
+
+E1: c) The Tosefta brings the disputes that were not mentioned in the Mishnah, either because the Mishnah stated [the law] anonymously in accordance with one of the disputants, or because it gave no place to the dispute, as we mentioned in the preceding chapter.
+E2: And also in a dispute that comes in the Mishnah, the Tosefta is lengthy in the give-and-take between the disputants, whereas in the Mishnah it is for the most part brief.
+E3: And all this is visible to the eye in almost every chapter of the Tosefta.
+
+======== u11  (4 H, 4 E)
+H1: ונפן עתה למחברי התוספתא.
+H2: סנהדרין פ"ו איתא סתם מתניתין ר"מ סתם תוספתא ר' נחמיה וכו' וכולהי אליבא דר"ע, וחולין קמ"א איתא כל מתניתא דלא מתניא בי ר' חייא ור' אושעיא לא תתובו מינה בבי מדרשא.
+H3: ולדעת רש"י עירובין י"ט ע"א כתובות ס"ט ע"ב ב"מ פ"ה ע"ב מתניתא היא תוספתא, וא"כ יש לנו שוני התוספתא: ר' נחמיה בדור קודם, ור' חייא ור' אושעיא בדור אחרון.
+H4: ועוד יבואר לקמן שגם חכמים אחרים התעסקו בהתוספתא.
+
+E1: Let us now turn to the authors of the Tosefta.
+E2: In Sanhedrin 86 it is stated: "An anonymous Mishnah is R. Meir; an anonymous Tosefta is R. Nehemiah, etc.; and all of them are according to R. Akiva"; and in Chullin 141 it is stated: "Any *matnita* that was not taught in the school of R. Ḥiyya and R. Oshaiah, do not raise objections from it in the house of study."
+E3: And in the opinion of Rashi, Eruvin 19a, Ketubot 69b, Bava Metzia 85b, *matnita* is the Tosefta; and if so, we have the teachers of the Tosefta: R. Nehemiah in an earlier generation, and R. Ḥiyya and R. Oshaiah in a later generation.
+E4: And it will further be explained below that other sages too occupied themselves with the Tosefta.
+
+======== u12  (11 H, 14 E)
+H1: ועיקר התוספתא יצאה בראשונה ע"י ר"ע כלו' הוא הניח יסוד התוספתא ועל פיו סידר אותה ר' נחמיה.
+H2: ובתחילת ההשקפה ימצא זרות בזה: ר"ע אשר התחיל לסדר המשנה איך ירה הוא ג"כ אבן פנתה של התוספתא, ולמה לא הכניס מיד במשנה כל מה שאסף אל התוספתא.
+H3: אבל תנוח דעת השואל כאשר ישים פניו לחלקי התוספתא אשר זכרנו בסימן ב' ג' ויערוך ערכם לערך המשנה.
+H4: המשנה נסדרה בקיצור נמרץ למען תהיה לזכרון לכל הוגי בה, והתוספתא באה לפרש המשנה או לשנות ולפרט המחלוקת (ועיי' לעיל ד' 218).
+H5: והנה ר"ע שם להמשנה מקום לעצמה ולהפירוש מקום לעצמו; קיצור ההלכות הכניס במשנה, והפירוש הכניס בתוספתא כאלה המקומות שזכרנו.
+H6: וע"ע פאה פ"ז מ"ד ותוספתא פ"ג.
+H7: במשנה איתא איזהו עוללת כל שאין לה לא כתף ולא נטף, והתוספתא מפרשת איזהו כתף פסיגים המחוברים בשדרה זו על גב זו ונטף הענבים המחוברות בשדרה ויורדות.
+H8: הנה במשנה הביא הדין בקיצור למען יקל על זכרון הקורא, ולהפירוש והביאור נתן מקום לעצמו והוא התוספתא.
+H9: וכן הוא בענין המחלוקות אשר זכרנו סימן ג'.
+H10: ולכן יתכן בצדק שר"ע בעצמו התחיל לסדר המשנה והתוספתא, ור"מ השלים על ידו המשנה, ור' נחמיה התוספתא.
+H11: והנה רבי השלים בנין המשנה והוסיף על משנת ר"ע ור"מ ונקראה המשנה על שמו, וכמו כן עשו ר' חייא ור' אושעיא והשלימו התוספתא והוסיפו הרבה על התוספתא של ר' נחמיה עד שנקראה התוספתא על שמם⟦2⟧.
+
+E1: And the core of the Tosefta first went forth through R. Akiva; that is, he laid the foundation of the Tosefta, and according to him R. Nehemiah arranged it.
+E2: At first glance one finds something strange in this: R. Akiva, who began to arrange the Mishnah, how did he also lay the cornerstone of the Tosefta, and why did he not put at once into the Mishnah all that he gathered into the Tosefta?
+E3: But the mind of the questioner will be at rest when he turns to the parts of the Tosefta that we mentioned in sections b and c and weighs their value against the value of the Mishnah.
+E4: The Mishnah was arranged with the utmost brevity, so that it might be a remembrance for all who study it, and the Tosefta comes to explain the Mishnah, or to teach and detail the dispute (and see above, p. 218).
+E5: Now R. Akiva set a place of its own for the Mishnah and a place of its own for the explanation; the abridgment of the halakhot he put into the Mishnah, and the explanation he put into the Tosefta, as in those places that we mentioned.
+E6: And see further Pe'ah 7:4 and Tosefta 3.
+E7: In the Mishnah it is stated: "What is a defective cluster (*olelet*)?
+E8: Any that has neither shoulder (*katef*) nor pendant (*natef*)"; and the Tosefta explains: "What is a shoulder?
+E9: Sprigs that are attached to the stalk one above the other.
+E10: And a pendant?
+E11: The grapes that are attached to the stalk and hang down."
+E12: Thus in the Mishnah he brought the law briefly, so that it might be easy for the reader's memory, and to the explanation and the elucidation he gave a place of its own, and that is the Tosefta.
+E13: And so it is in the matter of the disputes that we mentioned in section c. And therefore it is rightly plausible that R. Akiva himself began to arrange the Mishnah and the Tosefta, and R. Meir completed after him⚠3 the Mishnah, and R. Nehemiah the Tosefta.
+E14: Now Rabbi completed the building of the Mishnah and added to the Mishnah of R. Akiva and R. Meir, and the Mishnah was called by his name; and so likewise did R. Ḥiyya and R. Oshaiah: they completed the Tosefta and added much to the Tosefta of R. Nehemiah, until the Tosefta was called by their name.{2}
+
+======== u13  (6 H, 7 E)
+H1: ושם תוספתא נזכר בבלי מגילה כ"ח ע"ב, קידושין מ"ט ע"ב, סנהדרין פ"ו, ובירושלמי פאה פ"ב הל' ו'.
+H2: וז"ל הירושלמי: אמר ר' זעירא אמר שמואל אין למדין הלכה לא מן ההלכות ולא מן ההגדות, ולא מן התוספות.
+H3: וזה המאמר בא ג"כ שם סוף פ"א דחגיגה⟦3⟧.
+H4: והנה בכל המקומות אלה נאמרה מ' תוספתא על כלל התוספתא ואך במקומות מתי מספר באה מ' תוספתא על איזה מאמר פרטי.
+H5: עיי' בבלי יומא ע' ע"א או לר"א דתני בדבי שמואל או לר"ע דתוספתא וכו' ר"ע דתוספתא מאי היא דתניא ר"ע אומר פר העולה ושבעת כבשים וכו'.
+H6: — ובירושלמי נקראת התוספתא אם הכוונה על איזה מאמר שלה משנה, ובבבלי מתניתא ועיי' לקמן.
+
+E1: And the name Tosefta is mentioned in the Bavli, Megillah 28b, Kiddushin 49b, Sanhedrin 86, and in the Yerushalmi, Pe'ah 2:6.
+E2: And this is the wording of the Yerushalmi: "R. Ze'ira said in the name of Samuel: One does not derive halakhah from the halakhot, nor from the aggadot, nor from the toseftot."
+E3: And this statement comes there also at the end of chapter 1 of Chagigah.{3}
+E4: Now in all these places the word Tosefta is said of the Tosefta as a whole, and only in a very few places does the word Tosefta come for some particular statement.
+E5: See Bavli Yoma 70a: "either according to R. Eliezer, as was taught in the school of Samuel, or according to R. Akiva of the Tosefta, etc. R. Akiva of the Tosefta, what is it?
+E6: As it was taught: R. Akiva says: The bull of the burnt offering and the seven lambs, etc."
+E7: — And in the Yerushalmi the Tosefta, when some statement of it is meant, is called *mishnah*, and in the Bavli *matnita*; and see below.
+
+======== u15  (5 H, 5 E)
+H1: לשלשת ספרים אלה יש דרך מיוחד ונבדל מדרך המשנה והוא המדרש: המשנה באה להורות ההלכה המופשטת, והמכילתא ספרא וספרי נתיסדו להוציא הלכה מן המקרא ולפרש אותו ע"פ ההלכה.
+H2: ובזה הם הולכים במסילת הסופרים אשר חיברו ההלכות להמקרא וביארו אותו על פיהן (עיי' לעיל פ"א); אך יש בינם ובין הסופרים: הלכת הסופרים היתה פשוטה וכן דרך המדרש שלהם, ומדרש אלה הספרים הוא לפעמים רחוק מדרך הפשט, כי עיקר כוונתם ברוב מקומות לתת טעם לההלכה המופשטת אשר נתיסדה על דרך ההיקש והקיש מן ההקיש וכו'.
+H3: ולכן באו בהם ג"כ הרבה מדרשי המקרא אשר הם לבד אסמכתא וזכרון, וההלכות היוצאות מהן הן מדרבנן, וכמו שהעירו התו' עירובין ל"א ע"א, ב"ב ס"ו ע"א, בכורות נ"ד ע"א, וכן כתב הרמב"ן בהרבה מקומות בפירושו להתורה, ועיי' רש"י פסחים ט"ז ע"ב סוף ד"ה אלה.
+H4: — ודרך הספרים אלה להוציא הלכה מן המקרא הוא על ב' אופנים: או שבראשונה בא פירוש המקרא ואליו יחובר ,,מכאן אמרו" והוא נמשך לרוב למשנה ולפעמים לברייתא, כגון מכילתא פ' החודש פ"ה והיה לכם למשמרת מגיד הכתוב שהיו מבקרין אותו ד' ימים וכו' מכאן אמרו אין פותחין מששה טלאין המבוקרין וכו' והוא משנה ערכין פ"ב וכן בהרבה מקומות; או שסומכים לקרא מחלוקת התנאים החולקים בפי' המקרא זה ובמה שבא ללמדנו, וזה נמצא לרוב בכל פרשה ופרשה.
+H5: — ונחזור פה בקיצור על כל אחד מהספרים אלה.
+
+E1: These three books have a way that is distinctive and separate from the way of the Mishnah, and it is midrash: the Mishnah comes to teach the abstract halakhah, whereas the Mekhilta, Sifra and Sifrei were founded to derive halakhah from Scripture and to interpret it according to the halakhah.
+E2: In this they walk in the path of the Scribes, who joined the halakhot to Scripture and explained it according to them (see above, chapter 1).
+E3: But there is [a difference] between them and the Scribes: the halakhah of the Scribes was simple, and so was their way of midrash, whereas the midrash of these books is at times far from the way of the plain sense, for their main intention in most places is to give a reason for the abstract halakhah, which was founded on the way of analogy, and analogy from analogy, etc. And therefore there came in them also many midrashim of Scripture that are only a support (*asmakhta*) and a reminder, and the halakhot that issue from them are rabbinic, as Tosafot noted, Eruvin 31a, Bava Batra 66a, Bekhorot 54a; and so Naḥmanides wrote in many places in his commentary on the Torah; and see Rashi, Pesachim 16b, end of s.v.
+E4: *elleh*. — And the way of these books in deriving halakhah from Scripture is in two manners: either the interpretation of the verse comes first and to it is joined "from here they said", which for the most part refers to a Mishnah and sometimes to a baraita, for example Mekhilta, the section Ha-Ḥodesh, chapter 5: "'And it shall be for you to keep' [Exod 12:6]: Scripture tells that they would inspect it for four days, etc. From here they said: There are never fewer than six inspected lambs, etc.", and it is the Mishnah, Arakhin 2, and so in many places; or they attach to the verse the dispute of the Tannaim who disagree about the interpretation of this verse and about what it comes to teach us, and this is found frequently in every section.
+E5: — And we shall here go over each one of these books briefly.
+
+======== u16  (10 H, 11 E)
+H1: מכילתא. המכילתא היא המדרש לקצת פרשיות דס' שמות והן: פ' בא מן החודש הזה לכם, פ' בשלח, יתרו, משפטים עד הנה אנכי שולח, לפ' שבת בפ' כי תשא, וכן לריש פ' ויקהל פ' שבת.
+H2: והמכילתא נתיסדה בעיקרה למדרש הלכה אף שבאו בה הרבה מדרשי הגדה⟦4⟧.
+H3: — שם ,,מכילתא" על זה הספר לא נזכר בש"ס, וגם במקומות אשר הזכירו ומנו תוספתא ספרא ספרי הלכתא עיי' במקומות הנזכרים לעיל וברכות מ"ז נפקדה המכילתא.
+H4: וכן לא בא שם מכילתא בירושלמי על ספר זה.
+H5: ובעל הלכות גדולות הוא הראשון המזכיר המכילתא⟦5⟧.
+H6: ור' שמואל הנגיד במבוא התלמוד קרא בשם ,,מכילתא דר' ישמעאל".
+H7: והרמב"ם בהקדמתו לס' יד החזקה כתב וז"ל: וחברו חכמי המשנה חיבורים אחרים לפרש דברי התורה, ר' הושעיא תלמידו של רבינו הקדוש חיבר באור ס' בראשית, ור' ישמעאל פירש מאלה שמות עד סוף התורה והוא הנקרא מכילתא וכן ר"ע חיבר מכילתא⟦6⟧.
+H8: — ובבבלי נזכרו בסתם הרבה מאמרים מהמכילתא ובירושלמי נזכר עליהם לפעמים ר' ישמעאל.
+H9: עיי' בבלי ריש תפלת השחר המדרש וחם השמש ונמס וכו' והוא מהמכילתא פ' בשלח, ובירושלמי שם איתא דתני ר' ישמעאל.
+H10: וכן בבלי שם מ"ח איתא ת"ר מנין לברכת המזון מן התורה שנאמר ואכלת ושבעת וברכת וכו' והוא מהמכילתא פ' בא פט"ז, ובירושלמי ריש ג' שאכלו איתא כר' ישמעאל דר' ישמעאל אמר הטוב והמטיב דבר תורה דכתיב ואכלת ושבעת וברכת וכו'.
+
+E1: Mekhilta. The Mekhilta is the midrash on some sections of the book of Exodus, and they are: the portion Bo from "This month shall be for you", the portion Beshallaḥ, Yitro, Mishpatim up to "Behold, I send", on the section of the Sabbath in the portion Ki Tissa, and likewise on the beginning of the portion Vayakhel, the section of the Sabbath.
+E2: And the Mekhilta was founded in its essence for halakhic midrash, although many aggadic midrashim came into it.{4}
+E3: — The name "Mekhilta" for this book is not mentioned in the Talmud, and also in the places that mentioned and counted Tosefta, Sifra, Sifrei, *hilkheta* (see the places mentioned above, and Berakhot 47) the Mekhilta is missing.
+E4: And likewise the name Mekhilta does not come in the Yerushalmi for this book.
+E5: And the author of *Halakhot Gedolot* is the first who mentions the Mekhilta.{5}
+E6: And R. Samuel ha-Nagid in *Mevo ha-Talmud* called it by the name "Mekhilta de-Rabbi Ishmael".
+E7: And Maimonides in his introduction to the book *Yad ha-Ḥazakah* wrote as follows: "And the sages of the Mishnah composed other compositions to explain the words of the Torah: R. Hoshaiah, the disciple of our holy Rabbi, composed an explanation of the book of Genesis, and R. Ishmael explained from 'And these are the names' to the end of the Torah, and it is what is called Mekhilta; and likewise R. Akiva composed a Mekhilta."{6}
+E8: — And in the Bavli many statements from the Mekhilta are mentioned anonymously, and in the Yerushalmi R. Ishmael is sometimes named for them.
+E9: See the Bavli, beginning of [the chapter] Tefillat ha-Shaḥar, the midrash "And when the sun grew hot, it melted" [Exod 16:21], etc., and it is from the Mekhilta, Beshallaḥ, and in the Yerushalmi there it is stated: "as R. Ishmael taught".
+E10: And likewise in the Bavli there, 48, it is stated: "Our Rabbis taught: Whence is the Grace after Meals from the Torah?
+E11: As it is said: 'And you shall eat and be satisfied and bless' [Deut 8:10], etc.", and it is from the Mekhilta, Bo, chapter 16, and in the Yerushalmi, beginning of [the chapter] Sheloshah she-Akhlu, it is stated: "according to R. Ishmael, for R. Ishmael said: 'Who is good and does good' is from the Torah, as it is written: 'And you shall eat and be satisfied and bless', etc."
+
+======== u17  (4 H, 5 E)
+H1: ספרא. ונקרא ג"כ תורת כהנים, הוא המדרש לס' ויקרא חוץ מפ' מלואים⟦7⟧.
+H2: הספרא הולך על דרך המדרש אשר זכרנו ומוסיף עליו, כי הספרא לא בא בהרבה מקומות להוציא הלכה כ"א למשא ומתן של דברים ולהוכיח שהמקרא הבא להורות איזה הלכה אינו מיותר, ובזה מאריך ומביא קושיא בל' ומה תלמוד לומר וכו' וסתירה להקושיא בל' לא אם אמרת, וחוזר להקשות וחוזר ומתרץ עד שמישב המקרא על מכונו ושאינו שלא לצורך.
+H3: ודרך זה נמצא ג"כ לפעמים להמכילתא והספרי, אך בספרים אלה הוא ע"פ המיעוט ובספרא הוא דרך המלך.
+H4: — סתם ספרא הוא ר' יהודה ואליבא דר"ע סנהדרין פ"ו וכן נאמר בהרבה מקומות בש"ס מאן סתם ספרא ר' יהודה, והכוונה על עיקר המאמרים של הספרא⟦8⟧.
+
+E1: Sifra. It is also called Torat Kohanim; it is the midrash on the book of Leviticus, except the section of the Consecration (*Millu'im*).{7}
+E2: The Sifra follows the way of midrash that we mentioned and adds to it, for in many places the Sifra does not come to derive a halakhah but for the give-and-take of the matter, and to prove that the verse that comes to teach some halakhah is not superfluous; and in this it goes on at length and brings a difficulty in the formula "and what does Scripture teach, etc." and a refutation of the difficulty in the formula "No; if you said", and it again raises a difficulty and again resolves it, until it settles the verse on its base and [shows] that it is not without need.
+E3: This way is found at times also in the Mekhilta and the Sifrei, but in these books it is in the minority [of places] and in the Sifra it is the main road.
+E4: — An anonymous Sifra is R. Judah, and according to R. Akiva, Sanhedrin 86; and so it is said in many places in the Talmud: "Who is [the author of] an anonymous Sifra?
+E5: R. Judah"; and the meaning refers to the main statements of the Sifra.{8}
+
+======== u18  (13 H, 14 E)
+H1: ספרי. הוא המדרש לס' במדבר ולס' דברים.
+H2: עיקר ענינו הוא להוציא ההלכה מן המקרא ולכן בא ברוחב למצוות אלה הספרים ומדלג הספורים והתוכחות או מפרשם בקיצור.
+H3: הספרי לס' במדבר מתחיל מן פ' וישלחו מן המחנה.
+H4: ובסוף פ' ברכות כהנים איתא ,,מן רישא ועד כאן צ"ח ברייתא".
+H5: ולפנינו לא נמצאו כ"א מ"ג ברייתות.
+H6: ובסוף פ' קרח איתא ,,סליק ספר וידבר שו"ח ברייתות".
+H7: ובסוף ס' במדבר ,,סליק להו ספר במדבר סיני ברוך הגבר אשר יבטח באדני, והן קל"ו ברייתות".
+H8: וגם המנין זה וגם המנין הקודם אינו מדוייק לפי מספר הברייתות שלפנינו.
+H9: — ולהמעיין בספרי יבורר כי יש מחבר אחר לספרי דספר במדבר ומחבר אחר לספרי דס' דברים.
+H10: הספרי לס' במדבר מאריך במדרש המקרא ולפעמים הולך בדרך השקלא והטריא של הספרא, והספרי לס' דברים מקצר הן בדרך משא ומתן של הדברים הן בהוציאו ההלכה מן המקרא.
+H11: — סתם ספרי ר' שמעון ואליבא דר"ע, כן איתא בסנהדרין פ"ו בהגירסאות שלפנינו; אבל להר"ש מקינון בס' כריתות לשון למודים שער ב' כלל י"ג הגי' סתם ספרי ר' ישמעאל.
+H12: ואפשר שהוא ע"י הטעות והחילוף השגור להסופרים בין ר' שמעון ור' ישמעאל (עיי' לעיל ד' 24), אבל יותר נראה שגם הגי' ר' שמעון גם הגי' ר' ישמעאל הן ישנות, ולהרמב"ם היה בבירור הגי' ר' ישמעאל⟦9⟧.
+H13: ובחלק ג' נבאר שבאמת היו ב' מחברים להספרי: ר' ישמעאל (כלו' תלמידי ר"י עיי' לעיל ד' 149) ור' שמעון; והספרי אשר בידינו מורכב משני חיבורים של שני מחברים, וזה הוא מקור ב' הגירסאות סתם ספרי ר' ישמעאל סתם ספרי ר' שמעון⟦10⟧.
+
+E1: Sifrei. It is the midrash on the book of Numbers and on the book of Deuteronomy.
+E2: Its main concern is to derive the halakhah from Scripture, and therefore it comes at breadth for the commandments of these books and skips the narratives and the rebukes, or explains them briefly.
+E3: The Sifrei on the book of Numbers begins from the section "And they shall send out of the camp" [Num 5:2].
+E4: And at the end of the section of the Priestly Blessings it is stated: "From the beginning to here, 98 baraita".
+E5: And before us only 43 baraitot are found.
+E6: And at the end of the portion Koraḥ it is stated: "The book Va-yedabber is ended, 314⚠4 baraitot".
+E7: And at the end of the book of Numbers: "The book Be-midbar Sinai is ended; 'blessed is the man who trusts in the Lord' [Jer 17:7]; and they are 136 baraitot".
+E8: And both this count and the preceding count are not exact according to the number of the baraitot before us.
+E9: — And to one who studies the Sifrei it will become clear that there is one author for the Sifrei of the book of Numbers and another author for the Sifrei of the book of Deuteronomy.
+E10: The Sifrei on the book of Numbers is lengthy in the midrash of Scripture and at times follows the way of the give-and-take of the Sifra, whereas the Sifrei on the book of Deuteronomy is brief, both in the way of the give-and-take of the matter and in its deriving the halakhah from Scripture.
+E11: — An anonymous Sifrei is R. Simeon, and according to R. Akiva; so it is stated in Sanhedrin 86 in the readings before us.
+E12: But R. Samson of Chinon, in *Sefer Keritut*, *Leshon Limmudim*, gate 2, rule 13, has the reading "an anonymous Sifrei is R. Ishmael".
+E13: And it is possible that this is through the error and interchange common among the copyists between R. Simeon and R. Ishmael (see above, p. 24); but it seems more likely that both the reading R. Simeon and the reading R. Ishmael are old, and Maimonides clearly had the reading R. Ishmael.{9}
+E14: And in Part Three we shall explain that in truth there were two authors of the Sifrei: R. Ishmael (that is, the disciples of R. Ishmael; see above, p. 149) and R. Simeon; and the Sifrei that is in our hands is compounded of two compositions of two authors, and this is the source of the two readings, "an anonymous Sifrei is R. Ishmael" [and] "an anonymous Sifrei is R. Simeon".{10}
+
+======== u19  (1 H, 2 E)
+H1: עוד היה לראשונים ספרי הנקרא ספרי זוטא, ונזכר ברש"י ובר"ש ובראב"ד וכו' ואבד ברוב הימים. עיי' לקמן ח"ג.
+
+E1: The early authorities had yet another Sifrei, called Sifrei Zuta; it is mentioned in Rashi, in R. Samson of Sens, in R. Abraham ben David, etc., and it was lost in the course of time.
+E2: See below, Part Three.
+
+======== u20  (6 H, 10 E)
+H1: והג' ספרים אלה מורים שורש ההלכה או מביאין לה סעד, והם ג"כ רב התועלת לברר לפעמים נוסחת המשנה.
+H2: עיי' ערכין פ"ט מ"ח ישראל שירש אבי אמו לוי אינו גואל כסדר הזה וכן לוי שירש את אבי אמו ישראל אינו גואל כסדר הזה וכו' עד הכהנים והלוים מוכרין לעולם וגואלים לעולם שנא' גאולת עולם תהיה ללוים, והש"ס שם ל"ג נתקשה הרבה בהבנת המשנה.
+H3: ועיי' ת"כ פ' בהר פרק ו' ושם איתא בזה"ל: מתוך שנאמר לא יגאל עד מלאות לו שנה תמימה יכול אף בלוים כן ת"ל גאולת עולם תהיה ללוים (וזה הוא מה שמסיים במשנתנו הכהנים והלוים מוכרים לעולם וגואלים לעולם שנא' גאולת עולם וכו').
+H4: ואשר יגאל מן הלוים וכו' כי בתי ערי הלוים היא אחוזתם מה ת"ל מנין אתה אומר ישראל שירש את אבי אמו לוי יכול יגאל כסדר הזה ת"ל ואשר יגאל מן הלוים אי אשר יגאל מן הלוים יכול לוי שירש את אבי אמו ישראל יגאל כסדר הזה ת"ל כי בתי ערי הלוים עד שיהא לוי ובערי הלוים דברי רבי וחכ"א וכו'.
+H5: הנה מתוך המאמרים אלה של ספרא למדנו שהבבא האחרונה דמשנתנו בגמרא צ"ל בראש המשנה ועיקר נוסחא של המשנה היא: הכהנים והלוים מוכרים לעולם וגואלים לעולם שנאמר גאולת עולם תהיה ללוים ישראל שירש אבי אמו לוי אינו גואל כסדר הזה וכו'⟦11⟧.
+H6: — וכן גי' המשנה ב' נגעים פ"ז יבורר מתוך הספרא (עיי' לעיל ד' 281) וכן יבוא לנו עוד במ"א.
+
+E1: And these three books show the root of the halakhah or bring a support for it, and they are also of great use at times for clarifying the text of the Mishnah.
+E2: See Arakhin 9:8: "An Israelite who inherited from his mother's father, a Levite, does not redeem according to this order; and likewise a Levite who inherited from his mother's father, an Israelite, does not redeem according to this order, etc.", up to "The priests and the Levites sell forever and redeem forever, as it is said: 'The Levites shall have a perpetual right of redemption' [Lev 25:32]"; and the Talmud there, 33, had much difficulty in understanding the Mishnah.
+E3: And see Sifra, Behar, chapter 6, where it is stated in these words: "Since it is said, 'it shall not be redeemed until a full year is completed for it', one might think that it is so also with the Levites; Scripture says: 'The Levites shall have a perpetual right of redemption'" (and this is what our Mishnah ends with: "The priests and the Levites sell forever and redeem forever, as it is said: 'a perpetual right of redemption', etc.").
+E4: "'And what one redeems from the Levites, etc., for the houses of the cities of the Levites are their possession' [Lev 25:33]: what does Scripture teach?
+E5: Whence do you say: an Israelite who inherited from his mother's father, a Levite, one might think that he redeems according to this order?
+E6: Scripture says: 'And what one redeems from the Levites'.
+E7: If 'what one redeems from the Levites', one might think that a Levite who inherited from his mother's father, an Israelite, redeems according to this order; Scripture says: 'for the houses of the cities of the Levites', [that is,] until he is a Levite and in the cities of the Levites; the words of Rabbi.
+E8: And the Sages say, etc." Thus from these statements of the Sifra we have learned that the last clause of our Mishnah in the Gemara should stand at the head of the Mishnah, and the essential text of the Mishnah is: "The priests and the Levites sell forever and redeem forever, as it is said: 'The Levites shall have a perpetual right of redemption'.
+E9: An Israelite who inherited from his mother's father, a Levite, does not redeem according to this order, etc."{11}
+E10: — And likewise the reading of Mishnah 2 of Nega'im 7 will be clarified from the Sifra (see above, p. 281), and so it will come before us again in other places.
+
+======== u21  (12 H, 14 E)
+H1: אבל בכל זאת לא זזו הספרים אלה מעיקר ענינם: והוא המדרש.
+H2: וזה הוא אשר בינם ובין התוספתא: התוספתא כוונתה להורות ההלכה המופשטת כעין המשנה, ולכן נמצא בתוספתא אך מעט מזער מדרש המקרא ונתינת טעם להלכה מן הכתוב, והספרים אלה עיקרם להוציא ההלכה מן המקרא ולכן פותחין בהקרא או חותמין בו.
+H3: וזה ניכר לפעמים באותה הלכה עצמה הבאה בתוספתא ובאלה הספרים.
+H4: עיי' תוספתא כלים ב"ק פ"ו כלי שטף שהוא מוקף צמיד פתיל ונתון לתוך התנור הרי זה אינו מציל שכל שאינו מציל באוהל המת אינו מציל בכלי חרס.
+H5: ובספרא פ' שמיני פרק ט' מכל האוכל ולא כל האוכל פרט למוקף צמיד בכלי שטף ונתון לתוך התנור.
+H6: — תוספתא נגעים פ"א כהן שראה בתחילה נזקק לו בסוף שבוע ראשון ראהו בסוף שבוע ראשון נזקק לו בסוף שבוע שני וכו'.
+H7: ספרא פ' נגעים פ' ב' וראה הכהן אותו ביום השביעי שנית כהן שרואהו בראשונה רואהו בשנייה.
+H8: — תוספתא פרה פ"ג כל מעשה (פרה) בכהנים חוץ מאסיפת אפרה והמלוי והקידוש.
+H9: ובספרי פ' חקת פ' קכ"ד לפי שמצינו שכל מעשה הפרה בכהן שומע אני אף אסיפת אפר תהיה בכהן ת"ל ואסף איש טהור וכו'.
+H10: — ויותר מזה מצינו תוספתא נגעים פ"ב שאלו תלמידיו את ר' יוסי בהרת ובה שער שחור חוששין אנו שמא מיעט את מקום בהרת מכגריס אמר להם בהרת ובה שער לבן חוששין אנו שמא מיעט וכו' אמרו לו לא אם אמרת בשער לבן שהוא סימן טומאה וכו' עד אמר להם אף שער שחור הפוך הוא סימן טומאה.
+H11: וכל המאמר זה הובא ג"כ ת"כ פ' נגעים פרק ב' ושם מוסיף: ואומר ושערה לא הפך לבן והסגיר הא אם יש בו שער שחור אינה ממעטה ע"כ.
+H12: הנה התוספתא לא הביאה הך ואומר וכו' כי הוא מדרש המקרא ועיקר ענינה אינה לזאת המדה כ"א להלכה ולהוציא ההלכה מדרכי ההיקש, והספרא אף שהביא מקור ההלכה זאת בדרך התוספתא ראה לו מקום להוציא אותה ג"כ מהמקרא⟦12⟧.
+
+E1: But for all this, these books did not move from their essential concern, and that is midrash.
+E2: And this is what [differs] between them and the Tosefta: the Tosefta's intention is to teach the abstract halakhah, like the Mishnah, and therefore there is found in the Tosefta only very little midrash of Scripture and giving of a reason for a halakhah from the verse; whereas these books are in essence for deriving the halakhah from Scripture, and therefore they open with the verse or close with it.
+E3: And this is recognizable at times in the very same halakhah that comes in the Tosefta and in these books.
+E4: See Tosefta Kelim, Bava Kamma 6: "A rinsable vessel (*keli shetef*) that is closed with a tight-fitting cover and placed inside the oven does not protect, for whatever does not protect in the tent of the dead does not protect in an earthenware vessel."
+E5: And in the Sifra, Shemini, chapter 9: "'Of all the food' [Lev 11:34], and not all the food: excluding that which is closed with a tight cover in a rinsable vessel and placed inside the oven."
+E6: — Tosefta Nega'im 1: "A priest who saw it at the beginning attends to it at the end of the first week; if he saw it at the end of the first week, he attends to it at the end of the second week, etc." Sifra, Nega'im, section 2: "'And the priest shall look at him on the seventh day a second time' [Lev 13:6]: the priest who sees him the first time sees him the second time."
+E7: — Tosefta Parah 3: "All the procedure (of the heifer) is by priests, except the gathering of its ashes, the drawing [of the water] and the sanctification."
+E8: And in the Sifrei, Ḥukkat, section 124: "Since we find that all the procedure of the heifer is by a priest, I might understand that the gathering of the ashes too should be by a priest; Scripture says: 'And a man who is clean shall gather' [Num 19:9], etc."
+E9: — And more than this we find.
+E10: Tosefta Nega'im 2: "His disciples asked R. Yose: A bright spot with black hair in it, do we suspect that it has reduced the place of the bright spot to less than the size of a bean?
+E11: He said to them: A bright spot with white hair in it, do we suspect that it has reduced, etc.?
+E12: They said to him: No; if you said so of white hair, which is a sign of impurity, etc.", up to "He said to them: Black hair too, when it has turned, is a sign of impurity."
+E13: And this whole statement is brought also in the Sifra, Nega'im, chapter 2, and there it adds: "And it says: 'and its hair has not turned white, [the priest] shall shut up' [Lev 13:4]; thus if there is black hair in it, it does not reduce it"; thus far.
+E14: Now the Tosefta did not bring this "And it says, etc.", because it is midrash of Scripture, and its essential concern is not this method but halakhah, and deriving the halakhah by the ways of analogy; whereas the Sifra, although it brought the source of this halakhah in the way of the Tosefta, saw fit to derive it also from Scripture.{12}
+
+======== u22  (13 H, 13 E)
+H1: עוד נשארה לנו חקירה גדולה בענינה על הברייתא.
+H2: הנה מלבד התוספתא (מכילתא) ספרא ספרי הובא הרבה פעמים בש"ס ברייתא.
+H3: ומ' ברייתא אשר פתרונה חיצונה כלו' ,,משנה חיצונה“ נזכרת במקומות אין מספר על מאמרים פרטים, אבל לא באה בשום מקום על חיבור כולל כמו שמצינו נקובים בשם תוספתא ספרא ספרי.
+H4: וכבר זכרנו דעת רש"י, שהתוספתא היא הברייתא ור' חייא ור' אושעיא שנו אותה, וכן דעת הרמב"ם⟦13⟧.
+H5: לא כן דעת ר"ש הנגיד⟦14⟧, והראב"ד הלוי⟦15⟧, ור"ש מקינון⟦16⟧, וחכמים אחרים⟦17⟧, כולם יחד עונים ואומרים התוספתא לחוד והברייתא לחוד.
+H6: והנה מצינו בכמה מאמרים בבבלי וירושלמי תני ר' חייא תני ר' אושעיא והמאמרים אלה הם מהתוספתא.
+H7: עיי' בבלי שבת כ"ד דתני ר' אושעיא ימים שיש בהם קרבן מוסף וכו', והוא מהתוספתא ברכות פ"ג.
+H8: פסחים ח' ב"ה אומרים וכו' אמר רב עליונה ושלמטה הימנה וכו' ר' חייא תני כוותיה דרב, והוא בתוספתא שם פ"א.
+H9: כתובות ס"ט אילפא תלה נפשיה וכו' אמר איכא דאתי דאמר לי מילתא דבי ר' חייא ור' אושעיא וכו' אתא ההוא סבא תנא ליה האומר תנו שקל לבני בשבת וכו', והוא מהתוספתא שם פ"ו.
+H10: ירושלמי שביעית פ"י הל' א' תני ר' חייא עד שתפגום ותזקוף, והוא מהתוספתא שם פ"ה, ועיי' בבלי גיטין י"ח תניא כוותיה דרב מאימתי כתובה משמטת משתפגום ותזקוף וכו'.
+H11: תרומות פ"ה הל' ד' אמר ר' אבין יש כאן תשובה אחרת דתני ר' הושעיה ומה טהורה שהיא בעון מיתה אצל הזרים עולה טומאה שהיא בעשה אצל הכהנים לא כל שכן, והוא מהתוספתא שם פ"ו.
+H12: — וכן מצינו בהרבה מקומות נאמר ,,ברייתא“ על מאמרי התוספתא, וכן נאמר ברייתא על מאמרי המכילתא ספרא ספרי.
+H13: מכל זה נראה עיקר כי מ' ברייתא נאמרה בכלל על כל המאמרים הנמצאים בתוספתא ומכילתא וכו', כי כל מאמר מהספרים אלה הוא ברייתא כלו' משנה חיצונה נגד המשנה של רבי, והברייתא עצמה כוללת ב' חלקים: הלכה המופשטת הנוספת על המשנה והיא התוספתא ונקראת מתניתא ור' חייא ור' אושעיא סידרו אותה, ומדרש המקרא מכילתא וכו' ע"פ מסדריהם⟦18⟧.
+
+E1: A great inquiry still remains for us in the matter of the baraita.
+E2: Now besides the Tosefta, (the Mekhilta,) Sifra and Sifrei, a “baraita” is brought many times in the Talmud.
+E3: And the word *baraita*, whose meaning is “external”, that is, “an external Mishnah”, is mentioned in places without number of individual statements, but it does not come anywhere of a comprehensive composition, as we find them designated by the name Tosefta, Sifra, Sifrei.
+E4: And we have already mentioned the opinion of Rashi, that the Tosefta is the baraita and R. Ḥiyya and R. Oshaya taught it, and so is the opinion of Maimonides.{13}
+E5: Not so is the opinion of R. Samuel ha-Nagid,{14} and R. Abraham ben David ha-Levi,{15} and R. Samson of Chinon,{16} and other sages;{17} all of them together answer and say: the Tosefta is one thing and the baraita is another.
+E6: Now we find in several statements in the Bavli and the Yerushalmi “R. Ḥiyya taught”, “R. Oshaya taught”, and these statements are from the Tosefta.
+E7: See Bavli Shabbat 24: “for R. Oshaya taught: Days on which there is an additional offering” etc., and it is from Tosefta Berakhot 3.
+E8: Pesachim 8: “Beit Hillel say” etc. “Rav said: the upper one and the one below it” etc. “R. Ḥiyya taught in accordance with Rav”, and it is in the Tosefta there, chapter 1.
+E9: Ketubot 69: “Ilfa suspended himself” etc. “he said: Is there anyone who will come and say to me a matter of the school of R. Ḥiyya and R. Oshaya” etc. “a certain old man came and taught him: One who says, Give a shekel to my sons each week” etc., and it is from the Tosefta there, chapter 6.
+E10: Yerushalmi Shevi'it 10:1: “R. Ḥiyya taught: until she impairs [it] and converts [it into a loan]”, and it is from the Tosefta there, chapter 5; and see Bavli Gittin 18: “It was taught in accordance with Rav: From when does a ketubah come under remission?
+E11: From when she impairs [it] and converts [it into a loan]” etc. Terumot 5:4: “R. Avin said: There is another answer here, for R. Hoshaya taught: If the pure, which is under a sin of death for non-priests, is neutralized, the impure, which is under a positive commandment for the priests, is it not all the more so”, and it is from the Tosefta there, chapter 6.
+E12: — And likewise we find in many places “baraita” said of statements of the Tosefta, and likewise “baraita” is said of statements of the Mekhilta, Sifra, Sifrei.
+E13: From all this it appears as the main point that the word *baraita* was said in general of all the statements found in the Tosefta and the Mekhilta etc., for every statement from these books is a baraita, that is, an external Mishnah over against the Mishnah of Rabbi; and the baraita itself comprises two parts: the abstract halakhah added to the Mishnah, and it is the Tosefta and is called *matnita*, and R. Ḥiyya and R. Oshaya arranged it; and the midrash of Scripture, the Mekhilta etc., according to their arrangers.{18}
+
+======== u23  (7 H, 7 E)
+H1: והנה לא ר' חייא ור' אושעיא לבדם שנו משניות נוספות על משנת רבי כ"א גם גדולי אמוראים ראשונים כגון בר קפרא לוי שמואל, ובתוספתא אשר היום בידינו נשתקעו ברייתות של חכמים אלה.
+H2: עיי' ירושלמי ב"ק סוף פ"ה אמר ר' יוחנן ואנא דאייתיתיה מן דבית לוי תרנגול עם פסיוני ותרנגול עם הטווס אע"פ שדומין זה לזה כלאים זה בזה, והוא בתוספתא ריש כלאים.
+H3: מ"ק ג' ע"ב ואמר ר"ש בן פזי אמר ריב"ל משום בר קפרא ר"ג ובית דינו נמנו על ב' פרקים הללו וביטלום, והוא בתוספתא ריש שביעית ר"ג ובית דינו התקינו שיהו מותרין בעבודת הארץ עד ר"ה.
+H4: — וגם בפי חכמים אחרים היו מצויות משניות אשר לא נסדרו במשנה, וזה שבא לפעמים תני שילא, תני ר' יוסף וכו', אמר ר' יוחנן אמר ר"ש בן יוחי וכדומה, וכבר כתבו הראשונים שבמקום שבא תני פלוני או שאמר אמורא בשם תנא יש לפקפק בהן⟦19⟧, וזה מורה שהברייתות אשר לא נשנו בי ר' חייא ור' אושעיא לא היו מדוייקות כל הצורך.
+H5: — ומצינו שהרבה אנשים היו עוסקים בייחוד בלימוד הברייתות, והם נקראים תנאי או שוני הלכות (ונזכרו לפעמים לגנאי עיי' סוטה כ"ב), ולפעמים הן ולאו רפיא בידם אם הברייתא אשר שנו היא נכונה.
+H6: עיי' ב"ק צ"א ע"ב אמר ליה איסמייה, וכן ב"מ כ"ז ע"א, נ"ח ע"ב, קי"ד ע"ב ובמ"א.
+H7: וכן אמרו לפעמים לתנא פוק תני מתניתך לברא עיי' שבת ק"ו ובמ"א⟦20⟧.
+
+E1: Now not R. Ḥiyya and R. Oshaya alone taught Mishnahs additional to the Mishnah of Rabbi, but also the great ones of the first Amoraim, such as Bar Kappara, Levi, Samuel; and in the Tosefta that is in our hands today baraitot of these sages were absorbed.
+E2: See Yerushalmi Bava Kamma, end of chapter 5: “R. Yoḥanan said: And I am the one who brought it from the school of Levi: A cock with a pheasant, and a cock with the peacock, although they resemble one another, are kilayim one with the other”, and it is in the Tosefta, beginning of Kilayim.
+E3: Mo'ed Katan 3b: “And R. Simeon ben Pazi said, R. Joshua ben Levi said in the name of Bar Kappara: Rabban Gamaliel and his court voted on these two periods and annulled them”, and it is in the Tosefta, beginning of Shevi'it: “Rabban Gamaliel and his court ordained that they be permitted in the working of the land until Rosh Hashanah”.
+E4: — And also in the mouth of other sages Mishnahs were current that were not arranged in the Mishnah, and this is what comes sometimes: “Sheila taught”, “R. Joseph taught” etc., “R. Yoḥanan said, R. Simeon ben Yoḥai said” and the like; and the early authorities have already written that in a place where “So-and-so taught” comes, or where an Amora said in the name of a Tanna, there is room to doubt them,{19} and this shows that the baraitot that were not taught in the school of R. Ḥiyya and R. Oshaya were not exact as much as needed.
+E5: — And we find that many men occupied themselves especially with the study of the baraitot, and they are called *tanna'ei* or “reciters of halakhot” (and they are sometimes mentioned in disparagement, see Sotah 22), and sometimes it was unsure in their hands whether the baraita that they recited was correct.
+E6: See Bava Kamma 91b: “He said to him: Shall I delete it?”, and likewise Bava Metzia 27a, 58b, 114b and elsewhere.
+E7: And likewise they sometimes said to a *tanna*: “Go, recite your teaching outside”; see Shabbat 106 and elsewhere.{20}

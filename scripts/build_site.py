@@ -253,7 +253,7 @@ def toc_html():
     import toc
     items = [{"href": f"part-{k:02d}.html", "n": k, "title": e(PARTS[k][0])} for k in sorted(PARTS)]
     return toc.render([{"title": None, "sections": [{"label": "", "items": items}]}],
-                      note=f"{C.REST}: not yet translated.")
+                      note=f"{C.REST}: not yet translated." if C.REST else None)
 
 
 def index_page(counts):

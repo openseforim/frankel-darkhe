@@ -1,0 +1,30 @@
+{
+ "1": {
+  "he": "תרומות פ\"א מ\"א ו' לא יתרומו",
+  "note": "The scan reads ו' (six); the Mishnah, and Frankel himself on p. 304, has חמשה (five). Probably a printer's error for ה'. Translated as printed."
+ },
+ "2": {
+  "he": "אבל היא המשנה למאמר המשנה",
+  "note": "On p. 306 (next unit's page) the print reads המשנה; the sense requires 'continuation' (המשכה / המשך). Rendered by sense; the editor should check the Hebrew of p327."
+ },
+ "3": {
+  "he": "ור\"מ השלים על ידו המשנה",
+  "note": "על ידו: literally 'by his hand'; taken as 'on his basis / after him' (R. Meir completed the Mishnah on the basis of R. Akiva's work)."
+ },
+ "4": {
+  "he": "שו\"ח ברייתות",
+  "note": "The letters are clear in the scan but the order is unusual for a numeral (300+6+8 = 314 would normally be שי\"ד); rendered 314 by letter value. Editor to check against the colophon of the Sifrei."
+ },
+ "5": {
+  "he": "נגעים פ\"ד מי\"ד",
+  "note": "The print reads מי\"ד (4:14); Nega'im 4 has only 11 mishnayot, so possibly מי\"א (4:11). Kept as printed."
+ },
+ "6": {
+  "he": "לחבר ספרי",
+  "note": "The print reads ספרי; translated as ספר, 'a book'."
+ },
+ "7": {
+  "he": "מהרי\"ק בכללי הגמרא",
+  "note": "מהרי\"ק is here the author of Kelalei ha-Gemara, whom note 9 names מהר\"י קארו (R. Joseph Karo), not R. Joseph Colon."
+ }
+}
