@@ -30,39 +30,39 @@ PARTS = C.PARTS
 CALLS = {}  # (page stem, printed call number) -> number through the part; filled by parse_pages
 PRINTED = {}  # page file -> printed page number (filled from the checked pages' first line '@ N', if any)
 
-HEAD = """<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title}</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;1,400&family=Noto+Serif+Hebrew:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/reader.css">
-<link rel="stylesheet" href="/assets/os.css">
-<script src="/assets/os.js" defer></script>
-</head>
-<body>
-"""
+sys.path.insert(0, str(ROOT.parent / "openseforim-site" / "tools"))
+import oslib  # noqa: E402  (the shared build library: openseforim-site/tools/oslib.py)
+HEAD = oslib.HEAD
+read_blocks, split_spec, italics = oslib.read_blocks, oslib.split_spec, oslib.italics
+seg_hash, seg_split = oslib.seg_hash, oslib.seg_split
 
 
-def read_blocks(path):
-    blocks, cur = [], []
-    for raw in path.read_text(encoding="utf-8").split("\n"):
-        line = raw.strip()
-        if line:
-            cur.append(line)
-        elif cur:
-            blocks.append(" ".join(cur)); cur = []
-    if cur:
-        blocks.append(" ".join(cur))
-    return blocks
+def seg_rows(num):
+    return oslib.seg_rows(ROOT, num)
 
 
-def split_spec(spec):
-    """'p043' -> ('p043', '', 0); 'p043-1' -> the page up to its 1st heading; 'p043+1' -> from its 1st heading."""
-    m = re.match(r"(p\d{3})(?:([+-])(\d+))?$", spec)
-    return m.group(1), m.group(2) or "", int(m.group(3) or 0)
+def page_label(stem):
+    return oslib.page_label(stem, PRINTED)
+
+
+def fmt_he(text, stem_for_calls):
+    return oslib.fmt_he(text, TOK, page_label, C.scan_url, C.SCAN_NAME)
+
+
+def toc_html():
+    return oslib.toc_parts(PARTS, C.REST)
+
+
+def index_page(counts):
+    oslib.index_page(ROOT, DOCS, C, toc_html())
+
+
+def background_page():
+    oslib.background_page(ROOT, DOCS, C)
+
+
+def work_json():
+    oslib.work_json(DOCS, C.WORK)
 
 
 def parse_pages(stems):
@@ -126,41 +126,6 @@ def parse_pages(stems):
     if para:
         units.append(("p", " ".join(para)))
     return units, notes
-
-
-def seg_hash(s):
-    return hashlib.sha1(s.encode("utf-8")).hexdigest()[:12]
-
-
-def seg_rows(num):
-    """Sentence alignment of a part (data/seg/part-NN.seg.json, made by scripts/seg_align.py); {} if none."""
-    f = ROOT / "data" / "seg" / f"part-{num:02d}.seg.json"
-    return json.loads(f.read_text(encoding="utf-8"))["rows"] if f.exists() else {}
-
-
-def seg_split(text, cs):
-    b = [0] + cs + [len(text)]
-    return [text[b[k]:b[k + 1]].strip() for k in range(len(b) - 1)]
-
-
-def page_label(stem):
-    return PRINTED.get(stem) or str(int(stem[1:]))
-
-
-def fmt_he(text, stem_for_calls):
-    out = e(text, quote=False)
-    def box(m):
-        stem = m.group(1)
-        return (f'<a class="scanlink" href="{C.scan_url(stem)}" data-scan-img="scans/{stem}.jpg" '
-                f'data-scan-label="p. {page_label(stem)}" title="Page {page_label(stem)} ({C.SCAN_NAME})">p. {page_label(stem)}</a>')
-    out = TOK.sub(box, out)
-    # footnote calls, renumbered through the part by parse_pages as ⟦n⟧
-    return re.sub(r"⟦(\d+)⟧", lambda m: f'<sup class="fn"><a href="#fn-{m.group(1)}">{m.group(1)}</a></sup>', out)
-
-
-def italics(text):
-    """*word* (as the agents write titles and transliterations) becomes <i>word</i>."""
-    return re.sub(r"\*([^*\n]+)\*", r"<i>\1</i>", text)
 
 
 def fmt_en(text, before=""):
@@ -247,62 +212,6 @@ rendering. The Hebrew was checked against the scan line by line; spelling and ab
     return len(units)
 
 
-def toc_html():
-    """The contents, in the shared layout (openseforim-site/tools/toc.py): one line per translated part."""
-    sys.path.insert(0, str(ROOT.parent / "openseforim-site" / "tools"))
-    import toc
-    items = [{"href": f"part-{k:02d}.html", "n": k, "title": e(PARTS[k][0])} for k in sorted(PARTS)]
-    return toc.render([{"title": None, "sections": [{"label": "", "items": items}]}],
-                      note=f"{C.REST}: not yet translated." if C.REST else None)
-
-
-def index_page(counts):
-    bg = ('<p class="about-link"><a href="background.html">About the book →</a></p>'
-          if (ROOT / "BACKGROUND.md").exists() else "")
-    page = HEAD.format(title=f"{C.SHORT}: Hebrew and English") + f"""<header class="home">
-<h1>{C.TITLE_HTML}</h1>
-<p class="sub">{C.SUBTITLE} · <span lang="he" dir="rtl">{C.TITLE_HE}</span></p>
-</header>
-<article>
-{bg}
-{toc_html()}
-
-<details class="os-edition"><summary>About this book and edition: the author, the Hebrew text, the method, other translations</summary>
-<p>{C.ABOUT}</p>
-{C.INDEX_BODY}
-</details>
-</article>
-</body>
-</html>
-"""
-    (DOCS / "index.html").write_text(page, encoding="utf-8")
-    print("wrote docs/index.html")
-
-
-def background_page():
-    if not (ROOT / "BACKGROUND.md").exists():
-        return
-    import markdown
-    md = re.sub(r"^# .*\n", "", (ROOT / "BACKGROUND.md").read_text(encoding="utf-8"), count=1)
-    page = HEAD.format(title=f"Background for the reader — {C.SHORT}") + f"""<header class="chapter">
-<nav class="crumb" aria-label="Parts"><span><a href="index.html">All parts</a> · Background</span></nav>
-<p class="title-he" lang="he" dir="rtl">{C.TITLE_HE}</p>
-<h1>Background for the reader</h1>
-</header>
-<article class="bgnote">
-{markdown.markdown(md, extensions=["extra"])}
-</article>
-</body>
-</html>
-"""
-    (DOCS / "background.html").write_text(page, encoding="utf-8")
-    print("wrote docs/background.html")
-
-
-def work_json():
-    (DOCS / "work.json").write_text(json.dumps(C.WORK, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-
-
 def main():
     DOCS.mkdir(exist_ok=True)
     counts = {k: part_page(k) for k in sorted(PARTS)}
@@ -313,8 +222,4 @@ def main():
 
 if __name__ == "__main__":
     main()
-    import subprocess
-    tool = ROOT.parent / "openseforim-site" / "tools" / "postbuild.py"
-    if not tool.exists():
-        sys.exit(f"Open Seforim postbuild not found: {tool} (clone openseforim-site beside this repo)")
-    subprocess.run([sys.executable, str(tool), C.WORK["slug"], str(DOCS)], check=True)
+    oslib.postbuild(C.WORK["slug"], DOCS)
