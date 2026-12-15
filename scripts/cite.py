@@ -20,6 +20,8 @@ import re
 import sys
 from pathlib import Path
 
+import mt_refs  # Mishneh Torah citations ("Hilkhot Teshuvah 3:5"), linked before the rest
+
 BIBLE = {
     "Genesis": "Genesis", "Exodus": "Exodus", "Leviticus": "Leviticus", "Numbers": "Numbers",
     "Deuteronomy": "Deuteronomy", "Joshua": "Joshua", "Judges": "Judges", "Ruth": "Ruth",
@@ -290,6 +292,7 @@ def _sub(m):
 def link(text, before=""):
     """Link citations in an HTML string, but not inside tags or existing links. `before`: the plain text that comes
     before it in the same paragraph (a sentence of an aligned row), so that a work name there still counts."""
+    text = mt_refs.link(text)
     parts = re.split(r"(<a\b.*?</a>|<[^>]+>)", text)
     out, seen = [], before
     for p in parts:
@@ -337,5 +340,6 @@ if __name__ == "__main__":
                 print(kind, "|", m.group(0), "->", re.findall(r'href="[^"]+"', out))
     print(dict(c), n)
     print(f"not linked (failed the corpus check): {len(SKIPPED)}")
+    print(f"Mishneh Torah citations not linked: {len(mt_refs.SKIPPED)}", sorted(set(mt_refs.SKIPPED)))
     for x in SKIPPED:
         print("  ", x)
