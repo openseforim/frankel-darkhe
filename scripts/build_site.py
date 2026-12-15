@@ -10,7 +10,6 @@ Hebrew: checked pages data/he/pNNN.txt (page files of the scan PDF), line for li
   '---'      the footnote rule: the lines after it are the page's footnotes, each starting 'N)'
 English: data/en/part-NN.en.txt, one block per Hebrew unit, blank lines between; data/en/part-NN.fn.en.txt, one block
 per footnote ('N) ...'), in order; ⚠n uncertain, explained in part-NN.notes.json."""
-import hashlib
 import html
 import json
 import re
