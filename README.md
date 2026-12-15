@@ -1,17 +1,18 @@
 # Zacharias Frankel, *Darkhe ha-Mishnah*: Hebrew and English
 
-The pages are built by GitHub Actions on every push and once a day (`.github/workflows/build.yml`, with the shared
-build kit [openseforim/kit](https://github.com/openseforim/kit)); `docs/*.html` and `docs/work.json` are not
-committed. To preview locally: `py -3.13 scripts/build_site.py` (needs the kit:
-`py -3.13 -m pip install -e ../openseforim-kit`).
-
-Site: <https://openseforim.org/frankel-darkhe/>
-
 Zacharias Frankel (1801–1875), first head of the Jewish Theological Seminary at Breslau, published *Darkhe ha-Mishnah*
 (Leipzig 1859; Latin title *Hodegetica in Mischnam*), the first critical history of the Mishnah and its sages. Its
 historical account of the Oral Law set off one of the great controversies of nineteenth-century Judaism. It has never
 been translated into English. This repository holds a Hebrew text checked against the scan, an English translation
 paragraph by paragraph, and the scripts that build the reader.
+
+<!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
+**[Read it at openseforim.org/frankel-darkhe](https://openseforim.org/frankel-darkhe/)**
+
+- **Status:** Complete · 41 parts
+- **Cite:** Zacharias Frankel, *Darkhe ha-Mishnah*, Hebrew text with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/frankel-darkhe/>. DOI: [10.5281/zenodo.24559624](https://doi.org/10.5281/zenodo.24559624)
+- **Found a mistake?** [Open an issue](https://github.com/openseforim/frankel-darkhe/issues) on this repository.
+<!-- end of top block -->
 
 ## Status
 
@@ -66,3 +67,10 @@ The translation is complete: the preface and all 343 pages, in 41 parts (69 unit
 
 Text and translation: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The Hebrew original is in the
 public domain.
+
+## For developers
+
+The pages are built by GitHub Actions on every push and once a day (`.github/workflows/build.yml`, with the shared
+build kit [openseforim/kit](https://github.com/openseforim/kit)); `docs/*.html` and `docs/work.json` are not
+committed. To preview locally: `py -3.13 scripts/build_site.py` (needs the kit:
+`py -3.13 -m pip install -e ../openseforim-kit`).
