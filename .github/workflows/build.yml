@@ -16,10 +16,10 @@ on:
         default: false
 jobs:
   build:
-    uses: openseforim/kit/.github/workflows/build-reader.yml@v0.7.0
+    uses: openseforim/kit/.github/workflows/build-reader.yml@v0.7.1
     with:
       slug: frankel-darkhe
-      kit-ref: v0.7.0
+      kit-ref: v0.7.1
       deploy: true
       compare: false
       allow-shrink: ${{ inputs.allow-shrink == true }}
