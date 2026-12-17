@@ -185,7 +185,7 @@ def part_page(num):
 <nav class="crumb" aria-label="Parts"><span><a href="index.html">All parts</a> · Part {num}</span></nav>
 <p class="title-he" lang="he" dir="rtl">{C.TITLE_HE}</p>
 <h1>{e(title)}</h1>
-<p class="sub">{e(subtitle)}</p>
+<p class="sub">{re.sub(r"\*([^*\n]+)\*", r"<i>\1</i>", e(subtitle))}</p>
 <details class="about"><summary>About this text</summary>
 <p class="meta">Pp. {pages} ({C.EDITION}). One row is one heading or one paragraph of the print; the author's own
 footnotes, if any, follow the text. Boxes marked "p. N" in the Hebrew show where a printed page begins; they link to
