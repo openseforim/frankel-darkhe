@@ -185,6 +185,19 @@ Seminary at Breslau, published <i>Darkhe ha-Mishnah</i> (Leipzig 1859; Latin tit
 first critical history of the Mishnah and its sages. Its historical account of the Oral Law set off one of the great
 controversies of nineteenth-century Judaism. It has never been translated into English."""
 
+# A page spec 'p049-1' cuts at the 1st heading of the page. The print numbers the notes from 1 on each page; the
+# reader numbers them through the part. A call: a number and ')' right after a word; not a page reference
+# "(ד' 21)", "צד 21)", "דף 21)".
+SPLIT_AT = "heading"
+FN_SEQ = "all"
+CALL_RE = r"""(?<=[א-ת׳״'"“”„),?!])(?<!ד')(?<!צד)(?<!דף)\s?(\d{1,2})\)"""
+# The paragraph "About this text" at the top of each part page ({pages}, {edition}, {scan_name} are filled in).
+PART_ABOUT = """Pp. {pages} ({edition}). One row is one heading or one paragraph of the print; the author's own
+footnotes, if any, follow the text. Boxes marked "p. N" in the Hebrew show where a printed page begins; they link to
+{scan_name}, and the <b>Scan</b> button at the top shows the page beside the text. References in
+<span class="ref">[gray brackets]</span> are the translator's. <a class="warn" href="#notes">⚠</a> marks an uncertain
+rendering. The Hebrew was checked against the scan line by line; spelling and abbreviations are as printed."""
+
 BACKGROUND_BLURB = "Frankel, the Breslau seminary, and the controversy over the book."
 
 INDEX_BODY = """<h2>The Hebrew text</h2>
