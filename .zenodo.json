@@ -2,7 +2,7 @@
   "title": "Zacharias Frankel, Darkhe ha-Mishnah: reading edition with English translation",
   "upload_type": "publication",
   "publication_type": "book",
-  "description": "<p>The first critical history of the Mishnah and its sages, with an English translation paragraph by paragraph.</p><p>Paragraph-aligned Hebrew and English; Hebrew from Kraken OCR checked against the scan.</p><p>Read online: <a href=\"https://openseforim.org/frankel-darkhe/\">https://openseforim.org/frankel-darkhe/</a></p>",
+  "description": "<p>The first critical history of the Mishnah and its sages, with an English translation paragraph by paragraph.</p><p>Paragraph-aligned Hebrew and English; Hebrew from Kraken OCR checked against the scan.</p><p>Language: Hebrew text with an English translation (ISO 639-3: heb, eng).</p><p>Read online: <a href=\"https://openseforim.org/frankel-darkhe/\">https://openseforim.org/frankel-darkhe/</a></p>",
   "creators": [
     {
       "name": "Brand, Ezra"
@@ -15,7 +15,12 @@
     "Hebrew",
     "digital humanities",
     "translation",
-    "digital edition"
+    "digital edition",
+    "Zacharias Frankel",
+    "Mishnah",
+    "Tannaim",
+    "history of the Mishnah",
+    "Wissenschaft des Judentums"
   ],
   "language": "eng",
   "related_identifiers": [

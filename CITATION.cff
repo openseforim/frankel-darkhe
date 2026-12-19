@@ -9,10 +9,18 @@ abstract: "The first critical history of the Mishnah and its sages, with an Engl
 license: CC-BY-SA-4.0
 url: "https://openseforim.org/frankel-darkhe/"
 repository-code: "https://github.com/openseforim/frankel-darkhe"
+languages:
+  - eng
+  - heb
 keywords:
   - "Judaica"
   - "Hebrew"
   - "digital humanities"
   - "translation"
   - "digital edition"
+  - "Zacharias Frankel"
+  - "Mishnah"
+  - "Tannaim"
+  - "history of the Mishnah"
+  - "Wissenschaft des Judentums"
 doi: "10.5281/zenodo.24559624"
